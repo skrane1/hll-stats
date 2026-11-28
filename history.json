@@ -4130,6 +4130,13 @@
       "username": "GWSM | Offi",
       "value": 2,
       "source": "ocr"
+    },
+    {
+      "date": "2026-11-28T23:45:22.463Z",
+      "playerId": "649311308080087051",
+      "username": "GWSM | TomatoJoe",
+      "value": 7,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -5167,6 +5174,20 @@
       "playerId": "731267516881567745",
       "username": "GWSM | Weinÿ",
       "value": 3,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-11-28T19:06:56.765Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 2,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-11-28T23:45:20.969Z",
+      "playerId": "649311308080087051",
+      "username": "GWSM | TomatoJoe",
+      "value": 15,
       "source": "ocr"
     }
   ]
