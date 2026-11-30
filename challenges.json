@@ -1,92 +1,11 @@
 [
   {
-    "id": "1574120202084552724",
-    "name": "MATO",
-    "description": "YOU SHALL NOT PASS - Zerstörte Fahrzeuge",
-    "category": "you-shall-not-pass",
-    "categoryLabel": "YOU SHALL NOT PASS - Zerstörte Fahrzeuge",
-    "leaderboard": [
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 54
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 7
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 7
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 6
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
-      }
-    ],
-    "createdAt": "2026-11-22T17:51:41.916Z"
-  },
-  {
     "id": "1574120153736810577",
     "name": "MATO",
     "description": "KETTENBLITZ - Tötungen aus Fahrzeug",
     "category": "kettenblitz",
     "categoryLabel": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "leaderboard": [
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 0
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-22T17:51:30.389Z"
   },
   {
@@ -95,43 +14,7 @@
     "description": "SNIPERWIZARD - Längster Kopfschuss",
     "category": "sniperwizard",
     "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
-    "leaderboard": [
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 0
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-16T10:40:52.280Z"
   },
   {
@@ -140,43 +23,7 @@
     "description": "OPPENHEIMER - Sprengstofftötungen",
     "category": "Oppenheimer",
     "categoryLabel": "OPPENHEIMER - Sprengstofftötungen",
-    "leaderboard": [
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 0
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-16T10:41:03.630Z"
   },
   {
@@ -185,43 +32,7 @@
     "description": "THANATOS - Infanterieabschüsse",
     "category": "thanatos",
     "categoryLabel": "THANATOS - Infanterieabschüsse",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 76
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 43
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 0
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-29T20:33:29.330Z"
   },
   {
@@ -230,133 +41,7 @@
     "description": "WO OP? - Zerstörte Außenposten",
     "category": "WO OP?",
     "categoryLabel": "WO OP? - Zerstörte Außenposten",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 6
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 4
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 1
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 0
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-29T20:33:43.669Z"
-  },
-  {
-    "id": "1574120240579870720",
-    "name": "MATO",
-    "description": "OFFICER-DOWN - Offizierabschüsse",
-    "category": "officer-down",
-    "categoryLabel": "OFFICER-DOWN - Offizierabschüsse",
-    "leaderboard": [
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 140
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 115
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 113
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 97
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 88
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 63
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 27
-      }
-    ],
-    "createdAt": "2026-11-22T17:51:51.094Z"
-  },
-  {
-    "id": "1574120286779875358",
-    "name": "MATO",
-    "description": "HEADHUNTER - Kopfschüsse",
-    "category": "headhunter",
-    "categoryLabel": "HEADHUNTER - Kopfschüsse",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 101
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 96
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 79
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 45
-      },
-      {
-        "playerId": "649311308080087051",
-        "username": "GWSM | TomatoJoe",
-        "value": 43
-      },
-      {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 39
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 26
-      }
-    ],
-    "createdAt": "2026-11-22T17:52:02.109Z"
   }
 ]
