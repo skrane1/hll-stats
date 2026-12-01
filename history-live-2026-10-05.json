@@ -1487,6 +1487,27 @@
       "username": "GWSM | Drexus",
       "value": 2,
       "source": "ocr"
+    },
+    {
+      "date": "2026-11-30T20:42:12.795Z",
+      "playerId": "731267516881567745",
+      "username": "GWSM | Weinÿ",
+      "value": 1,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-01T10:01:46.658Z",
+      "playerId": "731267516881567745",
+      "username": "GWSM | Weinÿ",
+      "value": 12,
+      "source": "setstat"
+    },
+    {
+      "date": "2026-12-01T10:01:47.788Z",
+      "playerId": "731267516881567745",
+      "username": "GWSM | Weinÿ",
+      "value": 5,
+      "source": "ocr"
     }
   ],
   "thanatos": [
