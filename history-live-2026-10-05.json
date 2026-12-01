@@ -1741,6 +1741,13 @@
       "username": "GWSM | Weinÿ",
       "value": 76,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-01T10:04:38.098Z",
+      "playerId": "1027959050761162863",
+      "username": "GWSM | Drexus",
+      "value": 43,
+      "source": "setstat"
     }
   ],
   "commander-counter": [
