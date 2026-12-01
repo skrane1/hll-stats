@@ -10,6 +10,11 @@
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
         "value": 0
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-22T17:51:30.389Z"
@@ -24,6 +29,11 @@
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
+        "value": 0
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
         "value": 0
       }
     ],
@@ -40,6 +50,11 @@
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
         "value": 0
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-16T10:41:03.630Z"
@@ -54,6 +69,11 @@
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
+        "value": 0
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
         "value": 0
       }
     ],
@@ -70,6 +90,11 @@
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
         "value": 12
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
+        "value": 4
       }
     ],
     "createdAt": "2026-11-29T20:33:43.669Z"
