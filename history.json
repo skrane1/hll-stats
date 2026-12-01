@@ -1508,6 +1508,13 @@
       "username": "GWSM | Weinÿ",
       "value": 5,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-01T10:03:30.898Z",
+      "playerId": "731267516881567745",
+      "username": "GWSM | Weinÿ",
+      "value": 12,
+      "source": "setstat"
     }
   ],
   "thanatos": [
