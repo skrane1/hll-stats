@@ -5,18 +5,7 @@
     "description": "KETTENBLITZ - Tötungen aus Fahrzeug",
     "category": "kettenblitz",
     "categoryLabel": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "leaderboard": [
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-22T17:51:30.389Z"
   },
   {
@@ -25,18 +14,7 @@
     "description": "SNIPERWIZARD - Längster Kopfschuss",
     "category": "sniperwizard",
     "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
-    "leaderboard": [
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-16T10:40:52.280Z"
   },
   {
@@ -45,18 +23,7 @@
     "description": "OPPENHEIMER - Sprengstofftötungen",
     "category": "Oppenheimer",
     "categoryLabel": "OPPENHEIMER - Sprengstofftötungen",
-    "leaderboard": [
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-16T10:41:03.630Z"
   },
   {
@@ -65,18 +32,7 @@
     "description": "THANATOS - Infanterieabschüsse",
     "category": "thanatos",
     "categoryLabel": "THANATOS - Infanterieabschüsse",
-    "leaderboard": [
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-29T20:33:29.330Z"
   },
   {
@@ -85,18 +41,7 @@
     "description": "WO OP? - Zerstörte Außenposten",
     "category": "WO OP?",
     "categoryLabel": "WO OP? - Zerstörte Außenposten",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 17
-      },
-      {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 3
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-29T20:33:43.669Z"
   }
 ]
