@@ -1522,6 +1522,13 @@
       "username": "GWSM | Drexus",
       "value": 4,
       "source": "setstat"
+    },
+    {
+      "date": "2026-12-02T18:00:09.151Z",
+      "playerId": "715968363351769208",
+      "username": "GWSM | LEER",
+      "value": 5,
+      "source": "ocr"
     }
   ],
   "thanatos": [
