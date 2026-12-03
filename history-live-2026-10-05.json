@@ -1564,6 +1564,13 @@
       "username": "GWSM | LEER",
       "value": 2,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-03T19:35:12.170Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 3,
+      "source": "ocr"
     }
   ],
   "thanatos": [
@@ -1797,6 +1804,13 @@
       "username": "GWSM | Weinÿ",
       "value": 74,
       "source": "setstat"
+    },
+    {
+      "date": "2026-12-03T19:35:13.490Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 47,
+      "source": "ocr"
     }
   ],
   "commander-counter": [
