@@ -1592,6 +1592,13 @@
       "username": "GWSM | Mark",
       "value": 3,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-04T23:03:02.959Z",
+      "playerId": "715968363351769208",
+      "username": "GWSM | LEER",
+      "value": 3,
+      "source": "ocr"
     }
   ],
   "thanatos": [
