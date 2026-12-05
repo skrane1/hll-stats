@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:25:20.906Z",
+  "updatedAt": "2026-12-05T09:24:14.682Z",
   "players": {
     "404": {
       "id": "404",
@@ -32,6 +32,8 @@
       "epicId": "",
       "discordId": "386241651753877505",
       "stats": {
+        "kills": 0.34,
+        "teamKills": 761,
         "ratings": {
           "overall": null,
           "team": null,
@@ -40,7 +42,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -48,28 +50,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198025077857",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.34,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 761,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -78,6 +91,8 @@
       "epicId": "",
       "discordId": "487369746040356873",
       "stats": {
+        "kills": 0.59,
+        "teamKills": 1429,
         "ratings": {
           "overall": null,
           "team": null,
@@ -86,7 +101,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -94,28 +109,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198140989441",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.59,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 1429,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -124,6 +150,8 @@
       "epicId": "",
       "discordId": "638727568681336852",
       "stats": {
+        "kills": 0.27,
+        "teamKills": 67,
         "ratings": {
           "overall": null,
           "team": null,
@@ -132,7 +160,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -140,28 +168,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198143837048",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.27,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 67,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -194,6 +233,8 @@
       "epicId": "",
       "discordId": "731267516881567745",
       "stats": {
+        "kills": 0.46,
+        "teamKills": 590,
         "ratings": {
           "overall": null,
           "team": null,
@@ -202,7 +243,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -210,28 +251,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561199102486666",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.46,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 590,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -240,6 +292,8 @@
       "epicId": "",
       "discordId": "715968363351769208",
       "stats": {
+        "kills": 0.25,
+        "teamKills": 502,
         "ratings": {
           "overall": null,
           "team": null,
@@ -248,7 +302,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -256,28 +310,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198834967317",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.25,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 502,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -286,6 +351,8 @@
       "epicId": "",
       "discordId": "157888469522186240",
       "stats": {
+        "kills": 0.45,
+        "teamKills": 230,
         "ratings": {
           "overall": null,
           "team": null,
@@ -294,7 +361,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -302,28 +369,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198053767250",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.45,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 230,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -357,6 +435,8 @@
       "epicId": "",
       "discordId": "1070974910308028507",
       "stats": {
+        "kills": 0.46,
+        "teamKills": 44,
         "ratings": {
           "overall": null,
           "team": null,
@@ -365,7 +445,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -373,28 +453,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561199121789698",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.46,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 44,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -403,6 +494,8 @@
       "epicId": "",
       "discordId": "649311308080087051",
       "stats": {
+        "kills": 0.47,
+        "teamKills": 804,
         "ratings": {
           "overall": null,
           "team": null,
@@ -411,7 +504,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -419,28 +512,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198057529227",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.47,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 804,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -449,6 +553,8 @@
       "epicId": "",
       "discordId": "504270081946157057",
       "stats": {
+        "kills": 0.3,
+        "teamKills": 641,
         "ratings": {
           "overall": null,
           "team": null,
@@ -457,7 +563,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -465,28 +571,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z",
+        "_lastRefresh": "2026-12-05T09:24:14.682Z",
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561199100319875",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.3,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 641,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -495,6 +612,8 @@
       "epicId": "",
       "discordId": "1235652648305299536",
       "stats": {
+        "kills": 0.56,
+        "teamKills": 478,
         "ratings": {
           "overall": null,
           "team": null,
@@ -503,7 +622,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -511,28 +630,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561199550212124",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.56,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 478,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -541,6 +671,8 @@
       "epicId": "",
       "discordId": "76561199825097485",
       "stats": {
+        "kills": 0.38,
+        "teamKills": 156,
         "ratings": {
           "overall": null,
           "team": null,
@@ -549,7 +681,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -557,28 +689,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561199825097485",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.38,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 156,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -587,6 +730,8 @@
       "epicId": "",
       "discordId": "76561198077776075",
       "stats": {
+        "kills": 0.13,
+        "teamKills": 226,
         "ratings": {
           "overall": null,
           "team": null,
@@ -595,7 +740,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -603,28 +748,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198077776075",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.13,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 226,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -633,6 +789,8 @@
       "epicId": "",
       "discordId": "76561198144102997",
       "stats": {
+        "kills": 0.42,
+        "teamKills": 3139,
         "ratings": {
           "overall": null,
           "team": null,
@@ -641,7 +799,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -649,28 +807,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561198144102997",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.42,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 3139,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -703,6 +872,8 @@
       "epicId": "",
       "discordId": "503630162827673601",
       "stats": {
+        "kills": 0.39,
+        "teamKills": 247,
         "ratings": {
           "overall": null,
           "team": null,
@@ -711,7 +882,7 @@
         },
         "sources": {
           "hll-ratings": false,
-          "hllrecords": false,
+          "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
         }
@@ -719,28 +890,39 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "url": "https://hllrecords.com/profiles/76561197988287619",
+          "fetchedAt": "2026-12-05T09:24:14.682Z",
+          "totalMatches": null,
+          "playedMatches": null,
+          "winRate": null,
+          "kills": 0.39,
+          "deaths": null,
+          "kdr": null,
+          "kpm": null,
+          "dpm": null,
+          "teamKills": 247,
+          "level": null,
+          "hours": null
         },
         "frostbite": {
           "provider": "frostbite",
-          "error": "HTTP 401",
-          "failedAt": "2026-12-05T01:25:20.906Z"
+          "error": "Keine Frostbite Spielerdaten",
+          "failedAt": "2026-12-05T09:24:14.682Z"
         },
-        "_lastRefresh": "2026-12-05T01:25:20.906Z"
+        "_lastRefresh": "2026-12-05T09:24:14.682Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-05T01:25:20.906Z"
+      "updatedAt": "2026-12-05T09:24:14.682Z"
     }
   }
 }
