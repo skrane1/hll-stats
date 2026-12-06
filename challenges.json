@@ -105,26 +105,21 @@
     "createdAt": "2026-11-16T10:41:03.630Z"
   },
   {
-    "id": "1576697632988856320",
-    "name": "HL10",
-    "description": "THANATOS - Infanterieabschüsse",
-    "category": "thanatos",
-    "categoryLabel": "THANATOS - Infanterieabschüsse",
+    "id": "1579240561024565329",
+    "name": "Skill",
+    "description": "OFFICER-DOWN - Offizierabschüsse",
+    "category": "officer-down",
+    "categoryLabel": "OFFICER-DOWN - Offizierabschüsse",
     "leaderboard": [
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
-        "value": 74
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 47
+        "value": 0
       },
       {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
-        "value": 43
+        "value": 0
       },
       {
         "playerId": "715968363351769208",
@@ -135,43 +130,48 @@
         "playerId": "638727568681336852",
         "username": "GWSM | Dennis_Zachi",
         "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
       }
     ],
-    "createdAt": "2026-11-29T20:33:29.330Z"
+    "createdAt": "2026-12-06T20:58:10.619Z"
   },
   {
-    "id": "1576697693131116699",
-    "name": "HL10",
-    "description": "WO OP? - Zerstörte Außenposten",
-    "category": "WO OP?",
-    "categoryLabel": "WO OP? - Zerstörte Außenposten",
+    "id": "1579240597649100961",
+    "name": "Skill",
+    "description": "HEADHUNTER - Kopfschüsse",
+    "category": "headhunter",
+    "categoryLabel": "HEADHUNTER - Kopfschüsse",
     "leaderboard": [
       {
-        "playerId": "715968363351769208",
-        "username": "GWSM | LEER",
-        "value": 17
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 8
       },
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
-        "value": 13
+        "value": 0
       },
       {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
-        "value": 10
+        "value": 0
       },
       {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 10
+        "playerId": "715968363351769208",
+        "username": "GWSM | LEER",
+        "value": 0
       },
       {
         "playerId": "638727568681336852",
         "username": "GWSM | Dennis_Zachi",
-        "value": 1
+        "value": 0
       }
     ],
-    "createdAt": "2026-11-29T20:33:43.669Z"
+    "createdAt": "2026-12-06T20:58:19.351Z"
   }
 ]
