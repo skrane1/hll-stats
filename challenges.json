@@ -15,6 +15,11 @@
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
         "value": 0
+      },
+      {
+        "playerId": "649311308080087051",
+        "username": "GWSM | TomatoJoe",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-22T17:51:30.389Z"
@@ -34,6 +39,11 @@
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
+        "value": 0
+      },
+      {
+        "playerId": "649311308080087051",
+        "username": "GWSM | TomatoJoe",
         "value": 0
       }
     ],
@@ -55,6 +65,11 @@
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
         "value": 0
+      },
+      {
+        "playerId": "649311308080087051",
+        "username": "GWSM | TomatoJoe",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-16T10:41:03.630Z"
@@ -66,6 +81,11 @@
     "category": "officer-down",
     "categoryLabel": "OFFICER-DOWN - Offizierabschüsse",
     "leaderboard": [
+      {
+        "playerId": "649311308080087051",
+        "username": "GWSM | TomatoJoe",
+        "value": 15
+      },
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
@@ -95,6 +115,11 @@
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 4
+      },
+      {
+        "playerId": "649311308080087051",
+        "username": "GWSM | TomatoJoe",
+        "value": 0
       }
     ],
     "createdAt": "2026-12-06T20:58:19.351Z"
