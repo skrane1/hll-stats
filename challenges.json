@@ -25,6 +25,11 @@
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
         "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-22T17:51:30.389Z"
@@ -54,6 +59,11 @@
       {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
+        "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
         "value": 0
       }
     ],
@@ -85,6 +95,11 @@
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
         "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-16T10:41:03.630Z"
@@ -102,6 +117,11 @@
         "value": 33
       },
       {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 17
+      },
+      {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
         "value": 17
@@ -112,9 +132,9 @@
         "value": 15
       },
       {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 11
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 1
       }
     ],
     "createdAt": "2026-12-06T20:58:10.619Z"
@@ -132,18 +152,23 @@
         "value": 24
       },
       {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 17
+      },
+      {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
         "value": 11
       },
       {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 10
-      },
-      {
         "playerId": "649311308080087051",
         "username": "GWSM | TomatoJoe",
+        "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
         "value": 0
       }
     ],
