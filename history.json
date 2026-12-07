@@ -4396,6 +4396,20 @@
       "username": "GWSM | Weinÿ",
       "value": 4,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-07T17:13:29.957Z",
+      "playerId": "1027959050761162863",
+      "username": "GWSM | Drexus",
+      "value": 8,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-07T20:38:18.459Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 6,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -5510,6 +5524,13 @@
       "playerId": "1027959050761162863",
       "username": "GWSM | Drexus",
       "value": 1,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-07T20:38:20.564Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 11,
       "source": "ocr"
     }
   ]
