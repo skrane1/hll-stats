@@ -4473,6 +4473,13 @@
       "username": "GWSM | Offi",
       "value": 6,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-08T18:38:26.869Z",
+      "playerId": "1027959050761162863",
+      "username": "GWSM | Drexus",
+      "value": 2,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -5657,6 +5664,13 @@
       "playerId": "487369746040356873",
       "username": "GWSM | Offi",
       "value": 6,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-08T18:38:26.562Z",
+      "playerId": "1027959050761162863",
+      "username": "GWSM | Drexus",
+      "value": 5,
       "source": "ocr"
     }
   ]
