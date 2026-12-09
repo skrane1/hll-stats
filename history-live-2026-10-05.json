@@ -5754,6 +5754,13 @@
       "username": "GWSM | Drexus",
       "value": 1,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T20:05:31.063Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 16,
+      "source": "ocr"
     }
   ]
 }
