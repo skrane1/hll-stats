@@ -112,14 +112,14 @@
     "categoryLabel": "OFFICER-DOWN - Offizierabschüsse",
     "leaderboard": [
       {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 66
-      },
-      {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
-        "value": 62
+        "value": 77
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
+        "value": 67
       },
       {
         "playerId": "649311308080087051",
@@ -129,7 +129,7 @@
       {
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
-        "value": 17
+        "value": 20
       },
       {
         "playerId": "487369746040356873",
@@ -147,19 +147,19 @@
     "categoryLabel": "HEADHUNTER - Kopfschüsse",
     "leaderboard": [
       {
-        "playerId": "1027959050761162863",
-        "username": "GWSM | Drexus",
-        "value": 40
-      },
-      {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
-        "value": 39
+        "value": 52
+      },
+      {
+        "playerId": "1027959050761162863",
+        "username": "GWSM | Drexus",
+        "value": 41
       },
       {
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
-        "value": 17
+        "value": 19
       },
       {
         "playerId": "649311308080087051",
