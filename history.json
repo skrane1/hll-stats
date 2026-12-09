@@ -4543,6 +4543,34 @@
       "username": "GWSM | Drexus",
       "value": 8,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T21:45:08.351Z",
+      "playerId": "638727568681336852",
+      "username": "GWSM | Dennis_Zachi",
+      "value": 7,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T21:45:10.362Z",
+      "playerId": "638727568681336852",
+      "username": "GWSM | Dennis_Zachi",
+      "value": 2,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T21:45:12.153Z",
+      "playerId": "638727568681336852",
+      "username": "GWSM | Dennis_Zachi",
+      "value": 3,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T21:45:12.364Z",
+      "playerId": "638727568681336852",
+      "username": "GWSM | Dennis_Zachi",
+      "value": 2,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -5839,6 +5867,13 @@
       "playerId": "638727568681336852",
       "username": "GWSM | Dennis_Zachi",
       "value": 5,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-09T21:43:04.165Z",
+      "playerId": "638727568681336852",
+      "username": "GWSM | Dennis_Zachi",
+      "value": 3,
       "source": "ocr"
     }
   ]
