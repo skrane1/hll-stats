@@ -112,13 +112,13 @@
     "categoryLabel": "OFFICER-DOWN - Offizierabschüsse",
     "leaderboard": [
       {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 48
-      },
-      {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
+        "value": 66
+      },
+      {
+        "playerId": "731267516881567745",
+        "username": "GWSM | Weinÿ",
         "value": 48
       },
       {
@@ -149,7 +149,7 @@
       {
         "playerId": "1027959050761162863",
         "username": "GWSM | Drexus",
-        "value": 32
+        "value": 40
       },
       {
         "playerId": "731267516881567745",
