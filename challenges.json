@@ -182,6 +182,11 @@
         "value": 24
       },
       {
+        "playerId": "638727568681336852",
+        "username": "GWSM | Dennis_Zachi",
+        "value": 14
+      },
+      {
         "playerId": "649311308080087051",
         "username": "GWSM | TomatoJoe",
         "value": 13
@@ -190,11 +195,6 @@
         "playerId": "487369746040356873",
         "username": "GWSM | Offi",
         "value": 6
-      },
-      {
-        "playerId": "638727568681336852",
-        "username": "GWSM | Dennis_Zachi",
-        "value": 0
       }
     ],
     "createdAt": "2026-12-06T20:58:19.351Z"
