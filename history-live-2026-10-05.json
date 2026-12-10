@@ -5880,6 +5880,13 @@
       "username": "GWSM | LEER",
       "value": 25,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T17:36:04.669Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 6,
+      "source": "ocr"
     }
   ]
 }
