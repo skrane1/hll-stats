@@ -174,7 +174,7 @@
       {
         "playerId": "487369746040356873",
         "username": "GWSM | Offi",
-        "value": 13
+        "value": 14
       }
     ],
     "createdAt": "2026-12-06T20:58:10.619Z"
@@ -202,6 +202,11 @@
         "value": 24
       },
       {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 14
+      },
+      {
         "playerId": "638727568681336852",
         "username": "GWSM | Dennis_Zachi",
         "value": 14
@@ -210,11 +215,6 @@
         "playerId": "649311308080087051",
         "username": "GWSM | TomatoJoe",
         "value": 13
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 12
       },
       {
         "playerId": "715968363351769208",
