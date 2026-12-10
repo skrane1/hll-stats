@@ -5943,6 +5943,20 @@
       "username": "GWSM | Weinÿ",
       "value": 5,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T20:21:40.352Z",
+      "playerId": "731267516881567745",
+      "username": "GWSM | Weinÿ",
+      "value": 3,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T20:22:22.579Z",
+      "playerId": "157888469522186240",
+      "username": "GWSM | Knoblauch / Holger",
+      "value": 7,
+      "source": "ocr"
     }
   ]
 }
