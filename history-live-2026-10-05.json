@@ -4562,6 +4562,20 @@
       "username": "GWSM | Dennis_Zachi",
       "value": 2,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T17:36:09.688Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 6,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T18:34:24.864Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 2,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -5886,6 +5900,13 @@
       "playerId": "487369746040356873",
       "username": "GWSM | Offi",
       "value": 6,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-10T18:34:27.657Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 1,
       "source": "ocr"
     }
   ]
