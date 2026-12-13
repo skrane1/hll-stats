@@ -4667,6 +4667,13 @@
       "username": "GWSM | Weinÿ",
       "value": 10,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-13T11:59:11.957Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 0,
+      "source": "ocr"
     }
   ],
   "officer-down": [
@@ -6117,6 +6124,13 @@
       "playerId": "392243796076658689",
       "username": "GWSM | jæger.X",
       "value": 37,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-13T11:59:13.055Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 1,
       "source": "ocr"
     }
   ]
