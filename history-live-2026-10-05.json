@@ -6181,6 +6181,20 @@
       "username": "GWSM | Mark",
       "value": 8,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-13T12:57:35.772Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 8,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-13T13:04:39.165Z",
+      "playerId": "392243796076658689",
+      "username": "GWSM | jæger.X",
+      "value": 16,
+      "source": "ocr"
     }
   ]
 }
