@@ -6041,6 +6041,20 @@
       "username": "GWSM | TomatoJoe",
       "value": 13,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-12T23:31:11.068Z",
+      "playerId": "392243796076658689",
+      "username": "GWSM | jæger.X",
+      "value": 35,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-13T00:21:40.653Z",
+      "playerId": "392243796076658689",
+      "username": "GWSM | jæger.X",
+      "value": 15,
+      "source": "ocr"
     }
   ]
 }
