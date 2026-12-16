@@ -12,6 +12,11 @@
         "value": 3
       },
       {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 1
+      },
+      {
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
@@ -26,6 +31,11 @@
     "category": "meele-mage",
     "categoryLabel": "MEELE-MAGE - Nahkampftötungen",
     "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 1
+      },
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
@@ -55,6 +65,11 @@
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-22T17:51:30.389Z"
@@ -75,6 +90,11 @@
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
       }
     ],
     "createdAt": "2026-11-16T10:40:52.280Z"
@@ -94,6 +114,11 @@
       {
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
+        "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
         "value": 0
       }
     ],
