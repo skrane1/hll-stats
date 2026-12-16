@@ -2149,6 +2149,13 @@
       "username": "GWSM | Weinÿ",
       "value": 2,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-16T17:06:33.254Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 1,
+      "source": "ocr"
     }
   ],
   "meele-mage": [
@@ -2416,6 +2423,13 @@
       "playerId": "392243796076658689",
       "username": "GWSM | jæger.X",
       "value": 0,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-16T17:06:34.077Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 1,
       "source": "ocr"
     }
   ],
