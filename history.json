@@ -2177,6 +2177,13 @@
       "username": "GWSM | Mark",
       "value": 0,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-17T19:18:08.378Z",
+      "playerId": "157888469522186240",
+      "username": "GWSM | Knoblauch / Holger",
+      "value": 1,
+      "source": "ocr"
     }
   ],
   "meele-mage": [
@@ -2472,6 +2479,13 @@
       "playerId": "157888469522186240",
       "username": "GWSM | Knoblauch / Holger",
       "value": 1,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-17T19:47:01.185Z",
+      "playerId": "157888469522186240",
+      "username": "GWSM | Knoblauch / Holger",
+      "value": 2,
       "source": "ocr"
     }
   ],
