@@ -44,7 +44,7 @@
       {
         "playerId": "157888469522186240",
         "username": "GWSM | Knoblauch / Holger",
-        "value": 1
+        "value": 2
       },
       {
         "playerId": "731267516881567745",
@@ -88,36 +88,6 @@
       }
     ],
     "createdAt": "2026-11-22T17:51:30.389Z"
-  },
-  {
-    "id": "1571837453659013120",
-    "name": "LECK",
-    "description": "SNIPERWIZARD - Längster Kopfschuss",
-    "category": "sniperwizard",
-    "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 0
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 0
-      }
-    ],
-    "createdAt": "2026-11-16T10:40:52.280Z"
   },
   {
     "id": "1571837501264371842",
