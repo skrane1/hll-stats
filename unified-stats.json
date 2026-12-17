@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:22:18.534Z",
+  "updatedAt": "2026-12-17T08:37:36.916Z",
   "players": {
     "404": {
       "id": "404",
@@ -38,21 +38,16 @@
         "WO OP?": 1,
         "garry-grounder": 4,
         "sniperwizard": 494,
-        "kills": 10249,
-        "deaths": 7370,
-        "kd": 1.39,
-        "kpm": 0.35,
-        "scorePerMin": 35.2,
-        "winrate": 59.3,
+        "kills": 0.34,
         "teamKills": 761,
         "ratings": {
-          "overall": 3776,
-          "team": 3483,
-          "impact": 4068,
-          "comp": 2051
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -61,29 +56,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198025077857",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3776,
-          "team": 3483,
-          "impact": 4068,
-          "comp": 2051,
-          "winRate": 59.3,
-          "kdr": 1.39,
-          "kpm": 0.35,
-          "scorePerMin": 35.2,
-          "playtime": "492h 25m",
-          "kills": 10249,
-          "deaths": 7370
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198025077857",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -99,12 +83,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -123,21 +107,16 @@
         "sniperwizard": 458,
         "headhunter": 2,
         "officer-down": 12,
-        "kills": 41834,
-        "deaths": 20952,
-        "kd": 2,
-        "kpm": 0.71,
-        "scorePerMin": 33.4,
-        "winrate": 61.6,
+        "kills": 0.59,
         "teamKills": 1441,
         "ratings": {
-          "overall": 4974,
-          "team": 76561198140989440,
-          "impact": 4881,
-          "comp": 2036
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -146,29 +125,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198140989441",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 4974,
-          "team": 76561198140989440,
-          "impact": 4881,
-          "comp": 2036,
-          "winRate": 61.6,
-          "kdr": 2,
-          "kpm": 0.71,
-          "scorePerMin": 33.4,
-          "playtime": "988h 9m",
-          "kills": 41834,
-          "deaths": 20952
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198140989441",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -184,12 +152,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -208,21 +176,16 @@
         "sniperwizard": 407,
         "headhunter": 2,
         "officer-down": 3,
-        "kills": 4425,
-        "deaths": 4290,
-        "kd": 1.03,
-        "kpm": 0.27,
-        "scorePerMin": 27.6,
-        "winrate": 53.8,
+        "kills": 0.28,
         "teamKills": 69,
         "ratings": {
-          "overall": 3167,
-          "team": 76561198143837060,
-          "impact": 3840,
-          "comp": 4
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -231,29 +194,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198143837048",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3167,
-          "team": 76561198143837060,
-          "impact": 3840,
-          "comp": 4,
-          "winRate": 53.8,
-          "kdr": 1.03,
-          "kpm": 0.27,
-          "scorePerMin": 27.6,
-          "playtime": "268h 43m",
-          "kills": 4425,
-          "deaths": 4290
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198143837048",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -269,12 +221,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -319,21 +271,16 @@
         "sniperwizard": 435,
         "headhunter": 14,
         "officer-down": 13,
-        "kills": 14184,
-        "deaths": 8503,
-        "kd": 1.67,
-        "kpm": 0.5,
-        "scorePerMin": 37.5,
-        "winrate": 59.5,
+        "kills": 0.47,
         "teamKills": 597,
         "ratings": {
-          "overall": 4642,
-          "team": 76561199102486670,
-          "impact": 4930,
-          "comp": 2730
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -342,29 +289,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561199102486666",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 4642,
-          "team": 76561199102486670,
-          "impact": 4930,
-          "comp": 2730,
-          "winRate": 59.5,
-          "kdr": 1.67,
-          "kpm": 0.5,
-          "scorePerMin": 37.5,
-          "playtime": "471h 10m",
-          "kills": 14184,
-          "deaths": 8503
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199102486666",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -380,12 +316,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -401,21 +337,16 @@
         "alchemist": 5,
         "headhunter": 4,
         "officer-down": 6,
-        "kills": 11822,
-        "deaths": 11309,
-        "kd": 1.05,
-        "kpm": 0.25,
-        "scorePerMin": 28.4,
-        "winrate": 52.1,
+        "kills": 0.25,
         "teamKills": 514,
         "ratings": {
-          "overall": 3090,
-          "team": 76561198834967310,
-          "impact": 3278,
-          "comp": 5
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -424,29 +355,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198834967317",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3090,
-          "team": 76561198834967310,
-          "impact": 3278,
-          "comp": 5,
-          "winRate": 52.1,
-          "kdr": 1.05,
-          "kpm": 0.25,
-          "scorePerMin": 28.4,
-          "playtime": "778h 13m",
-          "kills": 11822,
-          "deaths": 11309
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198834967317",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -462,12 +382,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -486,21 +406,16 @@
         "sniperwizard": 450,
         "headhunter": 12,
         "officer-down": 7,
-        "kills": 11535,
-        "deaths": 7076,
-        "kd": 1.63,
-        "kpm": 0.47,
-        "scorePerMin": 27.5,
-        "winrate": 60.6,
+        "kills": 0.45,
         "teamKills": 230,
         "ratings": {
-          "overall": 4698,
-          "team": 76561198053767250,
-          "impact": 4303,
-          "comp": 2409
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -509,29 +424,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198053767250",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 4698,
-          "team": 76561198053767250,
-          "impact": 4303,
-          "comp": 2409,
-          "winRate": 60.6,
-          "kdr": 1.63,
-          "kpm": 0.47,
-          "scorePerMin": 27.5,
-          "playtime": "409h 2m",
-          "kills": 11535,
-          "deaths": 7076
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198053767250",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -547,12 +451,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -598,21 +502,16 @@
       "discordId": "1070974910308028507",
       "stats": {
         "thanatos": 85,
-        "kills": 4044,
-        "deaths": 3040,
-        "kd": 1.33,
-        "kpm": 0.5,
-        "scorePerMin": 31,
-        "winrate": 55.4,
+        "kills": 0.46,
         "teamKills": 44,
         "ratings": {
-          "overall": 3804,
-          "team": 3285,
-          "impact": 4322,
-          "comp": 4
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -621,29 +520,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561199121789698",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3804,
-          "team": 3285,
-          "impact": 4322,
-          "comp": 4,
-          "winRate": 55.4,
-          "kdr": 1.33,
-          "kpm": 0.5,
-          "scorePerMin": 31,
-          "playtime": "135h 32m",
-          "kills": 4044,
-          "deaths": 3040
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199121789698",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -659,12 +547,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -679,21 +567,16 @@
         "garry-grounder": 7,
         "headhunter": 7,
         "officer-down": 13,
-        "kills": 27005,
-        "deaths": 18311,
-        "kd": 1.47,
-        "kpm": 0.48,
-        "scorePerMin": 37.3,
-        "winrate": 57.5,
+        "kills": 0.47,
         "teamKills": 843,
         "ratings": {
-          "overall": 4448,
-          "team": 76561198057529230,
-          "impact": 4549,
-          "comp": 2117
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -702,29 +585,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198057529227",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 4448,
-          "team": 76561198057529230,
-          "impact": 4549,
-          "comp": 2117,
-          "winRate": 57.5,
-          "kdr": 1.47,
-          "kpm": 0.48,
-          "scorePerMin": 37.3,
-          "playtime": "942h 17m",
-          "kills": 27005,
-          "deaths": 18311
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198057529227",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -740,12 +612,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -759,21 +631,16 @@
         "thanatos": 41,
         "Oppenheimer": 8,
         "headhunter": 0,
-        "kills": 10957,
-        "deaths": 11833,
-        "kd": 0.93,
-        "kpm": 0.3,
-        "scorePerMin": 31.2,
-        "winrate": 55.6,
+        "kills": 0.3,
         "teamKills": 649,
         "ratings": {
-          "overall": 3820,
-          "team": 76561199100319870,
-          "impact": 3523,
-          "comp": 1844
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -782,30 +649,19 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561199100319875",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3820,
-          "team": 76561199100319870,
-          "impact": 3523,
-          "comp": 1844,
-          "winRate": 55.6,
-          "kdr": 0.93,
-          "kpm": 0.3,
-          "scorePerMin": 31.2,
-          "playtime": "598h 46m",
-          "kills": 10957,
-          "deaths": 11833
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z",
+        "_lastRefresh": "2026-12-17T08:37:36.916Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -821,11 +677,11 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -843,21 +699,16 @@
         "garry-grounder": 1,
         "headhunter": 3,
         "officer-down": 10,
-        "kills": 22120,
-        "deaths": 15721,
-        "kd": 1.41,
-        "kpm": 0.59,
-        "scorePerMin": 34.4,
-        "winrate": 60.3,
+        "kills": 0.56,
         "teamKills": 483,
         "ratings": {
-          "overall": 5119,
-          "team": 76561199550212130,
-          "impact": 5211,
-          "comp": 2118
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -866,29 +717,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561199550212124",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 5119,
-          "team": 76561199550212130,
-          "impact": 5211,
-          "comp": 2118,
-          "winRate": 60.3,
-          "kdr": 1.41,
-          "kpm": 0.59,
-          "scorePerMin": 34.4,
-          "playtime": "619h 37m",
-          "kills": 22120,
-          "deaths": 15721
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199550212124",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -904,12 +744,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -918,21 +758,16 @@
       "epicId": "",
       "discordId": "76561199825097485",
       "stats": {
-        "kills": 3928,
-        "deaths": 4203,
-        "kd": 0.93,
-        "kpm": 0.37,
-        "scorePerMin": 27.4,
-        "winrate": 52.8,
+        "kills": 0.38,
         "teamKills": 164,
         "ratings": {
-          "overall": 3348,
-          "team": 76561199825097490,
-          "impact": 4078,
-          "comp": 1
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -941,29 +776,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561199825097485",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 3348,
-          "team": 76561199825097490,
-          "impact": 4078,
-          "comp": 1,
-          "winRate": 52.8,
-          "kdr": 0.93,
-          "kpm": 0.37,
-          "scorePerMin": 27.4,
-          "playtime": "174h 44m",
-          "kills": 3928,
-          "deaths": 4203
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199825097485",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -979,12 +803,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -993,21 +817,16 @@
       "epicId": "",
       "discordId": "76561198077776075",
       "stats": {
-        "kills": 1816,
-        "deaths": 3207,
-        "kd": 0.57,
-        "kpm": 0.15,
-        "scorePerMin": 36.3,
-        "winrate": 45.5,
+        "kills": 0.13,
         "teamKills": 242,
         "ratings": {
-          "overall": 1960,
-          "team": 76561198077776080,
-          "impact": 2209,
-          "comp": 1
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -1016,29 +835,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198077776075",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 1960,
-          "team": 76561198077776080,
-          "impact": 2209,
-          "comp": 1,
-          "winRate": 45.5,
-          "kdr": 0.57,
-          "kpm": 0.15,
-          "scorePerMin": 36.3,
-          "playtime": "208h 43m",
-          "kills": 1816,
-          "deaths": 3207
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198077776075",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -1054,12 +862,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -1068,21 +876,16 @@
       "epicId": "",
       "discordId": "76561198144102997",
       "stats": {
-        "kills": 68144,
-        "deaths": 50930,
-        "kd": 1.34,
-        "kpm": 0.47,
-        "scorePerMin": 46.1,
-        "winrate": 61,
+        "kills": 0.42,
         "teamKills": 3160,
         "ratings": {
-          "overall": 5284,
-          "team": 76561198144102990,
-          "impact": 5044,
-          "comp": 5
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -1091,29 +894,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561198144102997",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 5284,
-          "team": 76561198144102990,
-          "impact": 5044,
-          "comp": 5,
-          "winRate": 61,
-          "kdr": 1.34,
-          "kpm": 0.47,
-          "scorePerMin": 46.1,
-          "playtime": "2433h 10m",
-          "kills": 68144,
-          "deaths": 50930
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198144102997",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -1129,12 +921,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1173,21 +965,16 @@
       "discordId": "503630162827673601",
       "stats": {
         "commander-counter": 10,
-        "kills": 16076,
-        "deaths": 13277,
-        "kd": 1.21,
-        "kpm": 0.43,
-        "scorePerMin": 27.4,
-        "winrate": 56.8,
+        "kills": 0.39,
         "teamKills": 247,
         "ratings": {
-          "overall": 4374,
-          "team": 76561197988287620,
-          "impact": 4236,
-          "comp": 2070
+          "overall": null,
+          "team": null,
+          "impact": null,
+          "comp": null
         },
         "sources": {
-          "hll-ratings": true,
+          "hll-ratings": false,
           "hllrecords": true,
           "frostbite": false,
           "hllstats.dev": false
@@ -1196,29 +983,18 @@
       "external": {
         "hll-ratings": {
           "provider": "hll-ratings",
-          "url": "https://hellor.pro/player/76561197988287619",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
-          "overall": 4374,
-          "team": 76561197988287620,
-          "impact": 4236,
-          "comp": 2070,
-          "winRate": 56.8,
-          "kdr": 1.21,
-          "kpm": 0.43,
-          "scorePerMin": 27.4,
-          "playtime": "625h 10m",
-          "kills": 16076,
-          "deaths": 13277
+          "error": "Zugriffsschutz",
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561197988287619",
-          "fetchedAt": "2026-12-17T02:22:18.534Z",
+          "fetchedAt": "2026-12-17T08:37:36.916Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -1234,12 +1010,12 @@
         "frostbite": {
           "provider": "frostbite",
           "error": "Keine Frostbite Spielerdaten",
-          "failedAt": "2026-12-17T02:22:18.534Z"
+          "failedAt": "2026-12-17T08:37:36.916Z"
         },
-        "_lastRefresh": "2026-12-17T02:22:18.534Z"
+        "_lastRefresh": "2026-12-17T08:37:36.916Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-17T02:22:18.534Z"
+      "updatedAt": "2026-12-17T08:37:36.916Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
