@@ -25,6 +25,11 @@
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 0
       }
     ],
     "createdAt": "2026-12-13T19:16:06.039Z"
@@ -45,6 +50,11 @@
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 8
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 1
       },
       {
         "playerId": "731267516881567745",
@@ -84,6 +94,11 @@
       {
         "playerId": "157888469522186240",
         "username": "GWSM | Knoblauch / Holger",
+        "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
         "value": 0
       }
     ],
