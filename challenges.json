@@ -5,33 +5,7 @@
     "description": "GARRY GROUNDER - Zerstörte Garnisonen",
     "category": "garry-grounder",
     "categoryLabel": "GARRY GROUNDER - Zerstörte Garnisonen",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 0
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-12-20T20:04:11.246Z"
   },
   {
@@ -40,33 +14,7 @@
     "description": "ALCHEMIST - Gebaute Knotenpunkte",
     "category": "alchemist",
     "categoryLabel": "ALCHEMIST - Gebaute Knotenpunkte",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 0
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-12-20T20:04:00.221Z"
   },
   {
@@ -75,33 +23,7 @@
     "description": "KETTENBLITZ - Tötungen aus Fahrzeug",
     "category": "kettenblitz",
     "categoryLabel": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "leaderboard": [
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 0
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 0
-      },
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 0
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-11-22T17:51:30.389Z"
   }
 ]
