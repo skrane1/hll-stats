@@ -1,61 +1,46 @@
 [
   {
-    "id": "1581751587733250048",
-    "name": "DOOM",
-    "description": "COMMANDER CREMATOR - Kommandantenabschüsse",
-    "category": "commander-counter",
-    "categoryLabel": "COMMANDER CREMATOR - Kommandantenabschüsse",
+    "id": "1584300404227965088",
+    "name": "SNUS",
+    "description": "GARRY GROUNDER - Zerstörte Garnisonen",
+    "category": "garry-grounder",
+    "categoryLabel": "GARRY GROUNDER - Zerstörte Garnisonen",
     "leaderboard": [
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 6
-      },
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
-        "value": 5
-      },
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 2
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 1
+        "value": 0
       },
       {
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
+      },
+      {
+        "playerId": "157888469522186240",
+        "username": "GWSM | Knoblauch / Holger",
+        "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 0
       }
     ],
-    "createdAt": "2026-12-13T19:16:06.039Z"
+    "createdAt": "2026-12-20T20:04:11.246Z"
   },
   {
-    "id": "1581751519231877200",
-    "name": "DOOM",
-    "description": "MEELE-MAGE - Nahkampftötungen",
-    "category": "meele-mage",
-    "categoryLabel": "MEELE-MAGE - Nahkampftötungen",
+    "id": "1584300357985632308",
+    "name": "SNUS",
+    "description": "ALCHEMIST - Gebaute Knotenpunkte",
+    "category": "alchemist",
+    "categoryLabel": "ALCHEMIST - Gebaute Knotenpunkte",
     "leaderboard": [
-      {
-        "playerId": "157888469522186240",
-        "username": "GWSM | Knoblauch / Holger",
-        "value": 11
-      },
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 8
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 4
-      },
       {
         "playerId": "731267516881567745",
         "username": "GWSM | Weinÿ",
@@ -65,9 +50,24 @@
         "playerId": "392243796076658689",
         "username": "GWSM | jæger.X",
         "value": 0
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
+      },
+      {
+        "playerId": "157888469522186240",
+        "username": "GWSM | Knoblauch / Holger",
+        "value": 0
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 0
       }
     ],
-    "createdAt": "2026-12-13T19:15:49.707Z"
+    "createdAt": "2026-12-20T20:04:00.221Z"
   },
   {
     "id": "1574120153736810577",
