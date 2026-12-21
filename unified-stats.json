@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:55:21.999Z",
+  "updatedAt": "2026-12-21T22:59:37.992Z",
   "players": {
     "404": {
       "id": "404",
@@ -93,12 +93,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -159,12 +159,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -225,12 +225,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -330,12 +330,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -393,12 +393,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -459,12 +459,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -565,12 +565,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -627,12 +627,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -673,7 +673,7 @@
       "compStats": null,
       "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-21T22:55:21.999Z",
+        "_lastRefresh": "2026-12-21T22:59:37.992Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -689,11 +689,11 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -752,13 +752,13 @@
           "teamKills": 485,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastError": "ChromeDriver startet nicht",
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -809,12 +809,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -865,12 +865,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -921,12 +921,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1020,12 +1020,12 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:55:21.999Z"
+          "lastFailedAt": "2026-12-21T22:59:37.992Z"
         },
-        "_lastRefresh": "2026-12-21T22:55:21.999Z"
+        "_lastRefresh": "2026-12-21T22:59:37.992Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:55:21.999Z"
+      "updatedAt": "2026-12-21T22:59:37.992Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
