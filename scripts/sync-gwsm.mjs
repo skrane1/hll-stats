@@ -463,15 +463,64 @@ const fetchHllStatsDev = async steamId => {
 };
 
 
-const fetchRawHtml = async url => {
-  const response = await fetch(url, { headers: {
-    "User-Agent": "Mozilla/5.0 (compatible; GWSM-HLL-Stats/2.0; +https://gwsm-hll.de/)",
-    "Accept": "text/html,application/xhtml+xml"
-  }, redirect: "follow" });
-  if (!response.ok) throw new Error("HLLRecords HTML HTTP " + response.status);
-  const html = await response.text();
-  if (!/<html|<!doctype/i.test(html)) throw new Error("HLLRecords lieferte kein HTML");
-  return html;
+const fetchBrowserHtml = async url => {
+  const { spawn } = await import("node:child_process");
+  const candidates = [process.env.CHROMEDRIVER || "chromedriver", "/usr/bin/chromedriver", "/usr/local/bin/chromedriver"];
+  let driver = null;
+  for (const executable of candidates) {
+    try {
+      driver = spawn(executable, ["--port=9516"], { stdio: ["ignore", "pipe", "pipe"] });
+      await new Promise((resolve, reject) => {
+        const timer = setTimeout(resolve, 5000);
+        driver.once("error", error => { clearTimeout(timer); reject(error); });
+        driver.once("spawn", () => { clearTimeout(timer); resolve(); });
+      });
+      if (driver.exitCode === null) break;
+      driver = null;
+    } catch { driver = null; }
+  }
+  if (!driver) throw new Error("Kein ChromeDriver für HLLRecords verfügbar");
+  const request = async (path, options = {}) => {
+    const response = await fetch("http://127.0.0.1:9516" + path, {
+      ...options, headers: { "Content-Type": "application/json", ...(options.headers || {}) }
+    });
+    const body = await response.text();
+    if (!response.ok) throw new Error("ChromeDriver HTTP " + response.status + ": " + body.slice(0, 250));
+    const json = JSON.parse(body);
+    if (json.value?.error) throw new Error("ChromeDriver " + json.value.error + ": " + (json.value.message || ""));
+    return json.value;
+  };
+  let sessionId = null;
+  try {
+    for (let attempt = 0; attempt < 20; attempt++) {
+      try {
+        const status = await fetch("http://127.0.0.1:9516/status");
+        if (status.ok) break;
+      } catch {}
+      await new Promise(resolve => setTimeout(resolve, 250));
+      if (attempt === 19) throw new Error("ChromeDriver startet nicht");
+    }
+    const session = await request("/session", { method:"POST", body:JSON.stringify({
+      capabilities:{alwaysMatch:{browserName:"chrome","goog:chromeOptions":{args:[
+        "--headless=new","--no-sandbox","--disable-dev-shm-usage","--disable-gpu","--window-size=1440,2400"
+      ]}}}
+    })});
+    sessionId = session.sessionId;
+    await request("/session/"+sessionId+"/url",{method:"POST",body:JSON.stringify({url})});
+    await new Promise(resolve=>setTimeout(resolve,5000));
+    const result = await request("/session/"+sessionId+"/execute/sync",{method:"POST",body:JSON.stringify({
+      script:"return document.documentElement ? document.documentElement.outerHTML : '';",
+      args:[]
+    })});
+    const html = typeof result === "string" ? result : "";
+    if (!html || /Just a moment\\.\\.\\.|enable javascript and cookies|access denied/i.test(html)) {
+      throw new Error("HLLRecords Browser liefert keine Profilseite (Challenge/Access denied)");
+    }
+    return html;
+  } finally {
+    if (sessionId) { try { await request("/session/"+sessionId,{method:"DELETE"}); } catch {} }
+    try { driver.kill("SIGTERM"); } catch {}
+  }
 };
 const htmlText = html => decodeHtml(String(html || "")
   .replace(/<script[\s\S]*?<\/script>/gi, " ")
@@ -505,7 +554,7 @@ const fetchHllRecords = async steamId => {
   const compUrl = url + "?period=lifetime&comp=only";
   const matchesUrl = url + "/matches?comp=only&activity=all";
   const [normalText, compText, matchesHtml] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchRawHtml(matchesUrl)
+    fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
   ]);
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
