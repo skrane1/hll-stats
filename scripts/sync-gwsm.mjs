@@ -597,7 +597,12 @@ const fetchHllRecords = async steamId => {
     compStats.losses = compStats.matches - compStats.wins;
   }
   if (kills === null && deaths === null && totalMatches === null) throw new Error("HLLRecords-Profil ohne verwertbare Statistiken");
-  if (!compRows.length) throw new Error("HLLRecords-Comp-Abfrage lieferte keine Match-Historie");
+  if (!compRows.length) {
+    const title = matchesHtml.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "(kein title)";
+    const rowCount = [...String(matchesHtml).matchAll(/<tr\b/gi)].length;
+    const body = htmlToText(matchesHtml).slice(0, 320);
+    throw new Error("HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=" + matchesUrl + "; title=" + title + "; html=" + matchesHtml.length + "; tr=" + rowCount + "; body=" + body);
+  }
   return {
     provider: "hllrecords", url, fetchedAt: now, totalMatches, winRate,
     kills, deaths, kdr, kpm, dpm, teamKills, level: null, hours: playtimeHours,
