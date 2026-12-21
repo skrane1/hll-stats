@@ -478,7 +478,7 @@ const htmlText = html => decodeHtml(String(html || "")
   .replace(/<style[\s\S]*?<\/style>/gi, " ")
   .replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 const cellText = (row, column) => {
-  const re = new RegExp('<(?:td|th)\\b(?=[^>]*data-column=["\\']' + column + '["\\'])[^>]*>([\\s\\S]*?)<\\/(?:td|th)>', "i");
+  const re = new RegExp("<(?:td|th)\\b(?=[^>]*data-column=[\"']" + column + "[\"'])[^>]*>([\\s\\S]*?)<\\/(?:td|th)>", "i");
   const m = String(row || "").match(re);
   return m ? htmlText(m[1]) : "";
 };
