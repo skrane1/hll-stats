@@ -538,9 +538,9 @@ const parseCompMatches = html => {
     const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
     const ariaMap = row.match(/aria-label=["']([^"']+?)\s*(?:·| - )\s*[\d:]/i);
     const href = row.match(/href=["'](?:https:\/\/hllrecords\.com)?\/matches\/([^"'?#]+)/i);
-    const killsText = cellText(row, "kills").replace(/,/g, "").trim();
-    const deathsText = cellText(row, "deaths").replace(/,/g, "").trim();
-    const kdText = cellText(row, "kd").replace(/,/g, "").trim();
+    const killsText = cellText(row, "kills").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const deathsText = cellText(row, "deaths").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const kdText = cellText(row, "kd").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
     const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
     const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
     const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths != null && deaths > 0 ? Number((kills / deaths).toFixed(2)) : null);
@@ -556,7 +556,7 @@ const parseCompMatches = html => {
 };
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
-  const compUrl = url + "?period=lifetime&comp=only";
+  const compUrl = url + "?comp=only";
   const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, matchesHtml] = await Promise.all([
     fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
