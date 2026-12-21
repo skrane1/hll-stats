@@ -724,7 +724,7 @@ function showPlayer(id, options = {}) {
 }
 
 const RAW_BASE = "https://raw.githubusercontent.com/skrane1/hll-stats/main/";
-const DATA_VERSION = "2026-10-05-chronik-3";
+const DATA_VERSION = "2026-12-21-player-comp-tabs-1";
 
 async function fetchJsonWithFallback(file, fallback = null) {
   // GitHub Pages can serve the repository copy from its own cache.
