@@ -527,7 +527,7 @@ function renderDetailedUnified(u) {
   ];
   const compSummary = renderStatSection('COMP PERFORMANCE',compMetrics);
   const compHistory = compMatches.length
-    ? `<div class="stats-panel"><div class="subsection-title">COMP MATCHES</div><div class="match-table-wrap"><table><thead><tr><th>DATUM</th><th>MAP</th><th>SERVER</th><th>ERGEBNIS</th><th>K/D</th><th>KPM</th><th>SCORE</th></tr></thead><tbody>${compMatches.slice(0,100).map(m=>`<tr><td>${dateLabel(m.startAt || m.startedAt)}</td><td>${esc(m.map || '—')}</td><td>${esc(m.server || '—')}</td><td>${esc(m.result || m.resultat || '—')}</td><td>${fmtStat(m.kd)}</td><td>${fmtStat(m.kpm)}</td><td>${fmtStat(m.score)}</td></tr>`).join('')}</tbody></table></div></div>`
+    ? `<div class="stats-panel"><div class="subsection-title">COMP MATCHES</div><div class="match-table-wrap"><table><thead><tr><th>DATUM</th><th>MAP</th><th>SERVER</th><th>ERGEBNIS</th><th>K/D</th><th>KPM</th><th>SCORE</th></tr></thead><tbody>${compMatches.map(m=>`<tr><td>${dateLabel(m.startAt || m.startedAt)}</td><td>${esc(m.map || '—')}</td><td>${esc(m.server || '—')}</td><td>${esc(m.result || m.resultat || '—')}</td><td>${fmtStat(m.kd)}</td><td>${fmtStat(m.kpm)}</td><td>${fmtStat(m.score)}</td></tr>`).join('')}</tbody></table></div></div>`
     : '<div class="empty">Noch keine als COMP markierten Matches synchronisiert.</div>';
   const compHtml = (compSummary || '<div class="empty">Noch keine COMP-Statistiken verfügbar.</div>') + compHistory;
 
