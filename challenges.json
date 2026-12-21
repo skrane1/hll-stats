@@ -5,7 +5,13 @@
     "description": "GARRY GROUNDER - Zerstörte Garnisonen",
     "category": "garry-grounder",
     "categoryLabel": "GARRY GROUNDER - Zerstörte Garnisonen",
-    "leaderboard": [],
+    "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 1
+      }
+    ],
     "createdAt": "2026-12-20T20:04:11.246Z"
   },
   {
@@ -14,7 +20,13 @@
     "description": "ALCHEMIST - Gebaute Knotenpunkte",
     "category": "alchemist",
     "categoryLabel": "ALCHEMIST - Gebaute Knotenpunkte",
-    "leaderboard": [],
+    "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
+      }
+    ],
     "createdAt": "2026-12-20T20:04:00.221Z"
   },
   {
@@ -23,7 +35,13 @@
     "description": "KETTENBLITZ - Tötungen aus Fahrzeug",
     "category": "kettenblitz",
     "categoryLabel": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "leaderboard": [],
+    "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
+      }
+    ],
     "createdAt": "2026-11-22T17:51:30.389Z"
   }
 ]
