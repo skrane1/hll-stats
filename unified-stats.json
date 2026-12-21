@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:42:56.797Z",
+  "updatedAt": "2026-12-21T22:35:07.209Z",
   "players": {
     "404": {
       "id": "404",
@@ -33,9 +33,11 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {},
       "coverage": "Discord",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198025077857": {
       "id": "76561198025077857",
@@ -73,6 +75,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -87,12 +91,14 @@
           "dpm": 0.25,
           "teamKills": 763,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -135,6 +141,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -149,12 +157,14 @@
           "dpm": 0.35,
           "teamKills": 1450,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -197,6 +207,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -211,12 +223,14 @@
           "dpm": 0.27,
           "teamKills": 71,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -249,9 +263,11 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {},
       "coverage": "Discord",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561199102486666": {
       "id": "76561199102486666",
@@ -296,6 +312,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -310,12 +328,14 @@
           "dpm": 0.33,
           "teamKills": 597,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -355,6 +375,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -369,12 +391,14 @@
           "dpm": 0.25,
           "teamKills": 516,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -417,6 +441,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -431,12 +457,14 @@
           "dpm": 0.3,
           "teamKills": 231,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -481,9 +509,11 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {},
       "coverage": "Discord + EpicID",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561199121789698": {
       "id": "76561199121789698",
@@ -517,6 +547,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -531,12 +563,14 @@
           "dpm": 0.38,
           "teamKills": 44,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "HLLRecords HTML HTTP 403",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -575,6 +609,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -589,12 +625,14 @@
           "dpm": 0.33,
           "teamKills": 856,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -632,8 +670,10 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-21T20:42:56.797Z",
+        "_lastRefresh": "2026-12-21T22:35:07.209Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -647,11 +687,13 @@
           "dpm": 0.34,
           "teamKills": 659,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -693,6 +735,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -707,12 +751,14 @@
           "dpm": 0.44,
           "teamKills": 485,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -745,6 +791,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -759,12 +807,14 @@
           "dpm": 0.4,
           "teamKills": 164,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -797,6 +847,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -811,12 +863,14 @@
           "dpm": 0.23,
           "teamKills": 261,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -849,6 +903,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -863,12 +919,14 @@
           "dpm": 0.35,
           "teamKills": 3177,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -906,9 +964,11 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {},
       "coverage": "Discord",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "76561197988287619": {
       "id": "76561197988287619",
@@ -942,6 +1002,8 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {
         "hllrecords": {
           "provider": "hllrecords",
@@ -956,12 +1018,14 @@
           "dpm": 0.37,
           "teamKills": 249,
           "level": null,
-          "hours": null
+          "hours": null,
+          "lastError": "fetch failed",
+          "lastFailedAt": "2026-12-21T22:35:07.209Z"
         },
-        "_lastRefresh": "2026-12-21T20:42:56.797Z"
+        "_lastRefresh": "2026-12-21T22:35:07.209Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
@@ -995,9 +1059,11 @@
           "hllstats.dev": false
         }
       },
+      "compStats": null,
+      "matches": [],
       "external": {},
       "coverage": "Discord",
-      "updatedAt": "2026-12-21T20:42:56.797Z"
+      "updatedAt": "2026-12-21T22:35:07.209Z"
     }
   }
 }
