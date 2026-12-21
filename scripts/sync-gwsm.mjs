@@ -519,15 +519,8 @@ const fetchFrostbite = async steamId => {
 };
 
 const SOURCE_REFRESH_MS = {
-  // HLL Ratings is currently protected by Cloudflare from GitHub Actions.
-  // Retry it independently so it never blocks the other providers.
-  "hll-ratings": 30 * 60 * 1000,
-  // If these sources do not know the player yet, retry them on every
-  // scheduled workflow run (currently every 5 minutes).
   "hllstats.dev": 0,
-  frostbite: 0,
-  // HLL Records already works reliably; refresh it every 30 minutes.
-  hllrecords: 30 * 60 * 1000
+  hllrecords: 0
 };
 
 const refreshExternal = async (player, previousExternal) => {
@@ -539,10 +532,8 @@ const refreshExternal = async (player, previousExternal) => {
   let attempted = 0;
 
   for (const [key, loader] of [
-    ["hll-ratings", fetchHllRatings],
     ["hllstats.dev", fetchHllStatsDev],
-    ["hllrecords", fetchHllRecords],
-    ["frostbite", fetchFrostbite]
+    ["hllrecords", fetchHllRecords]
   ]) {
     const previous = external[key] || {};
     const lastAttempt = previous.fetchedAt || previous.failedAt;
