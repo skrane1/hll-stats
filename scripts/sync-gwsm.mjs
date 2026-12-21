@@ -465,56 +465,46 @@ const fetchHllStatsDev = async steamId => {
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
   const text = await fetchText(url);
-  if (/player not found|profile not found|page not found/i.test(text)) throw new Error("Spieler nicht in HLL Records gefunden");
+  if (/player not found|profile not found|page not found|404 not found/i.test(text)) {
+    throw new Error("Spielerprofil nicht gefunden");
+  }
 
-  const totalMatchBlock = text.match(/(?:Total on servers|Matches seen)[\s\S]{0,80}?([0-9,]+)\+?\s+matches\s*\/\s*([0-9,]+)\+?\s*hours/i);
-  const playedMatchBlock = text.match(/Matches[\s\S]{0,100}?played[\s\S]{0,60}?([0-9,]+)\+?\s+matches/i);
-  const totalMatches = totalMatchBlock?.[1]?.replace(/,/g, "");
-  const hours = totalMatchBlock?.[2]?.replace(/,/g, "") || null;
-  const playedMatches = playedMatchBlock?.[1]?.replace(/,/g, "");
-  const winRate = loosePercentAfterLabel(text, "Win rate");
-  const kills = looseNumberAfterLabel(text, "Enemy kills") ?? looseNumberAfterLabel(text, "Total kills");
-  const deaths = looseNumberAfterLabel(text, "Total deaths");
-  const kdr = looseNumberAfterLabel(text, "Overall K/D ratio");
-  const kpm = text.match(/(?:Enemy|Total) kills[\s\S]{0,60}?\(([0-9.]+)\s*KPM\)/i)?.[1];
-  const dpm = text.match(/Total deaths[\s\S]{0,60}?\(([0-9.]+)\s*DPM\)/i)?.[1];
+  // Current HLLRecords profile layout (Dec 2026):
+  // "Matches played", "Hours played", "Enemy kills · x KPM",
+  // "Deaths · x DPM", "Overall K/D", and "Team kills".
+  const matches = text.match(/Matches played[\\s\\S]{0,60}?([0-9,]+)\\+?/i);
+  const hours = text.match(/Hours played[\\s\\S]{0,60}?([0-9,]+)\\+?/i);
+  const killsCard = text.match(/Enemy kills[\\s\\S]{0,50}?([0-9.]+)\\s*KPM[\\s\\S]{0,30}?([0-9,]+)/i);
+  const deathsCard = text.match(/Deaths[\\s\\S]{0,50}?([0-9.]+)\\s*DPM[\\s\\S]{0,30}?([0-9,]+)/i);
+  const kills = killsCard ? Number(killsCard[2].replace(/,/g, "")) : looseNumberAfterLabel(text, "Enemy kills");
+  const deaths = deathsCard ? Number(deathsCard[2].replace(/,/g, "")) : looseNumberAfterLabel(text, "Deaths");
+  const kpm = killsCard ? Number(killsCard[1]) : null;
+  const dpm = deathsCard ? Number(deathsCard[1]) : null;
+  const kdr = looseNumberAfterLabel(text, "Overall K/D") ?? looseNumberAfterLabel(text, "Overall K/D ratio");
   const teamKills = looseNumberAfterLabel(text, "Team kills");
+  const winRate = loosePercentAfterLabel(text, "Win rate");
   const level = looseNumberAfterLabel(text, "Level");
+  const totalMatches = matches ? Number(matches[1].replace(/,/g, "")) : null;
+  const playtimeHours = hours ? Number(hours[1].replace(/,/g, "")) : null;
 
-  if (kills === null && deaths === null && !totalMatches) throw new Error("Keine HLL Records Spielerdaten");
-
-  return {
-    provider: "hllrecords", url, fetchedAt: now,
-    totalMatches: totalMatches ? Number(totalMatches) : null,
-    playedMatches: playedMatches ? Number(playedMatches) : null,
-    winRate, kills, deaths, kdr,
-    kpm: kpm ? Number(kpm) : null,
-    dpm: dpm ? Number(dpm) : null,
-    teamKills, level, hours: hours ? Number(hours) : null
-  };
-};
-
-const fetchFrostbite = async steamId => {
-  const url = "https://frostbite.bifrostgaming.com/hll/player/" + steamId;
-  const text = await fetchText(url);
-  const matches = numberAfterLabel(text, "Matches");
-  const hours = text.match(/([0-9]+(?:\.[0-9]+)?)\s*hours played/i)?.[1];
-  const winRate = percentAfterLabel(text, "Win Rate");
-  const wins = text.match(/([0-9,]+)\s+wins/i)?.[1];
-  const kdMatch = text.match(/K\/D Ratio\s+([0-9.]+)\s+([0-9,]+)\s*K\s*\/\s*([0-9,]+)\s*D/i);
-  const kills = kdMatch ? Number(kdMatch[2].replace(/,/g, "")) : numberAfterLabel(text, "Total Kills");
-  const deaths = kdMatch ? Number(kdMatch[3].replace(/,/g, "")) : null;
-  const kdr = kdMatch ? Number(kdMatch[1]) : numberAfterLabel(text, "K/D Ratio");
-  const level = numberAfterLabel(text, "Level");
-  const teamkills = numberAfterLabel(text, "Teamkills");
-
-  if (kills === null && matches === null) throw new Error("Keine Frostbite Spielerdaten");
+  if (kills === null && deaths === null && totalMatches === null) {
+    throw new Error("HLLRecords-Profil geladen, aber keine verwertbaren Statistiken erkannt");
+  }
 
   return {
-    provider: "frostbite", url, fetchedAt: now,
-    level, matches, hours: hours ? Number(hours) : null,
-    winRate, wins: wins ? Number(wins.replace(/,/g, "")) : null,
-    kills, deaths, kdr, teamkills
+    provider: "hllrecords",
+    url,
+    fetchedAt: now,
+    totalMatches,
+    winRate,
+    kills,
+    deaths,
+    kdr,
+    kpm,
+    dpm,
+    teamKills,
+    level,
+    hours: playtimeHours
   };
 };
 
