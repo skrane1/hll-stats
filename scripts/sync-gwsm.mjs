@@ -462,48 +462,91 @@ const fetchHllStatsDev = async steamId => {
   };
 };
 
+
+const fetchRawHtml = async url => {
+  const response = await fetch(url, { headers: {
+    "User-Agent": "Mozilla/5.0 (compatible; GWSM-HLL-Stats/2.0; +https://gwsm-hll.de/)",
+    "Accept": "text/html,application/xhtml+xml"
+  }, redirect: "follow" });
+  if (!response.ok) throw new Error("HLLRecords HTML HTTP " + response.status);
+  const html = await response.text();
+  if (!/<html|<!doctype/i.test(html)) throw new Error("HLLRecords lieferte kein HTML");
+  return html;
+};
+const htmlText = html => decodeHtml(String(html || "")
+  .replace(/<script[\s\S]*?<\/script>/gi, " ")
+  .replace(/<style[\s\S]*?<\/style>/gi, " ")
+  .replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+const cellText = (row, column) => {
+  const re = new RegExp('<(?:td|th)\\b(?=[^>]*data-column=["\\']' + column + '["\\'])[^>]*>([\\s\\S]*?)<\\/(?:td|th)>', "i");
+  const m = String(row || "").match(re);
+  return m ? htmlText(m[1]) : "";
+};
+const parseCompMatches = html => [...String(html || "").matchAll(/<tr\b[^>]*class=["'][^"']*MeIxWG_matchRow[^"']*["'][^>]*>[\s\S]*?<\/tr>/gi)].map(m => {
+  const row = m[0];
+  const dateCell = row.match(/data-column=["']date["'][^>]*>[\s\S]*?<time[^>]*datetime=["']([^"']+)/i);
+  const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/[^>]+>/i);
+  const fallbackMap = row.match(/class=["'][^"']*yzGTrq_map[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
+  const href = row.match(/href=["']https:\/\/hllrecords\.com\/matches\/([^"']+)/i);
+  const killsText = cellText(row, "kills").replace(/,/g, "");
+  const deathsText = cellText(row, "deaths").replace(/,/g, "");
+  const kdText = cellText(row, "kd");
+  const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
+  const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
+  const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths ? Number((kills / deaths).toFixed(2)) : null);
+  return {
+    id: href?.[1] || null, startAt: dateCell?.[1] || null,
+    map: htmlText(title?.[1] || fallbackMap?.[1] || "").replace(/\s*[·|].*$/, "").trim() || "—",
+    result: cellText(row, "result") || "—", kills, deaths, kd, comp: true, source: "hllrecords"
+  };
+}).filter(m => m.id || m.startAt);
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
-  const text = await fetchText(url);
-  if (/player not found|profile not found|page not found|404 not found/i.test(text)) {
-    throw new Error("Spielerprofil nicht gefunden");
-  }
+  const compUrl = url + "?period=lifetime&comp=only";
+  const matchesUrl = url + "/matches?comp=only&activity=all";
+  const [normalText, compText, matchesHtml] = await Promise.all([
+    fetchText(url), fetchText(compUrl), fetchRawHtml(matchesUrl)
+  ]);
+  if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
-  // Read only values that are actually present in the current HLLRecords profile.
-  const matches = text.match(/Matches played[\s\S]{0,60}?([0-9,]+)\+?/i);
-  const hours = text.match(/Hours played[\s\S]{0,60}?([0-9,]+)\+?/i);
-  const killsCard = text.match(/Enemy kills[\s\S]{0,50}?([0-9.]+)\s*KPM[\s\S]{0,30}?([0-9,]+)/i);
-  const deathsCard = text.match(/Deaths[\s\S]{0,50}?([0-9.]+)\s*DPM[\s\S]{0,30}?([0-9,]+)/i);
+  const matches = normalText.match(/Matches played[\s\S]{0,60}?([0-9,]+)\+?/i);
+  const hours = normalText.match(/Hours played[\s\S]{0,60}?([0-9,]+)\+?/i);
+  const killsCard = normalText.match(/Enemy kills[\s\S]{0,50}?([0-9.]+)\s*KPM[\s\S]{0,30}?([0-9,]+)/i);
+  const deathsCard = normalText.match(/Deaths[\s\S]{0,50}?([0-9.]+)\s*DPM[\s\S]{0,30}?([0-9,]+)/i);
   const kills = killsCard ? Number(killsCard[2].replace(/,/g, "")) : null;
   const deaths = deathsCard ? Number(deathsCard[2].replace(/,/g, "")) : null;
   const kpm = killsCard ? Number(killsCard[1]) : null;
   const dpm = deathsCard ? Number(deathsCard[1]) : null;
-  const kdrMatch = text.match(/Overall K\/D\s+([0-9.]+)/i);
+  const kdrMatch = normalText.match(/Overall K\/D\s+([0-9.]+)/i);
   const kdr = kdrMatch ? Number(kdrMatch[1]) : null;
-  const teamKillsMatch = text.match(/Team kills\s+([0-9,]+)/i);
+  const teamKillsMatch = normalText.match(/Team kills\s+([0-9,]+)/i);
   const teamKills = teamKillsMatch ? Number(teamKillsMatch[1].replace(/,/g, "")) : null;
-  const winRate = loosePercentAfterLabel(text, "Win rate");
+  const winRate = loosePercentAfterLabel(normalText, "Win rate");
   const totalMatches = matches ? Number(matches[1].replace(/,/g, "")) : null;
   const playtimeHours = hours ? Number(hours[1].replace(/,/g, "")) : null;
 
-  if (kills === null && deaths === null && totalMatches === null) {
-    throw new Error("HLLRecords-Profil geladen, aber keine verwertbaren Statistiken erkannt");
+  const compNumber = label => looseNumberAfterLabel(compText, label);
+  const compPercent = label => loosePercentAfterLabel(compText, label);
+  const compRows = parseCompMatches(matchesHtml);
+  const archiveCount = compText.match(/Match archive[\s\S]{0,100}?([0-9,]+)\s*[–-]\s*[0-9,]+\s+of\s+([0-9,]+)/i);
+  const compStats = {
+    matches: archiveCount ? Number(archiveCount[2].replace(/,/g, "")) : compRows.length,
+    wins: null, losses: null, winrate: compPercent("Win rate"),
+    kills: compNumber("Enemy kills"), deaths: compNumber("Deaths"),
+    kd: compNumber("Overall K/D"), kpm: compNumber("KPM"), dpm: compNumber("DPM"),
+    elo: compNumber("Warfare Win ELO"), infantryKillElo: compNumber("Infantry Kill ELO"),
+    duelStrength: compNumber("Duel Strength"), scorePerMin: compNumber("Combat Score/min")
+  };
+  if (compStats.winrate != null) {
+    compStats.wins = Math.round(compStats.matches * compStats.winrate / 100);
+    compStats.losses = compStats.matches - compStats.wins;
   }
-
+  if (kills === null && deaths === null && totalMatches === null) throw new Error("HLLRecords-Profil ohne verwertbare Statistiken");
+  if (!compRows.length) throw new Error("HLLRecords-Comp-Abfrage lieferte keine Match-Historie");
   return {
-    provider: "hllrecords",
-    url,
-    fetchedAt: now,
-    totalMatches,
-    winRate,
-    kills,
-    deaths,
-    kdr,
-    kpm,
-    dpm,
-    teamKills,
-    level: null,
-    hours: playtimeHours
+    provider: "hllrecords", url, fetchedAt: now, totalMatches, winRate,
+    kills, deaths, kdr, kpm, dpm, teamKills, level: null, hours: playtimeHours,
+    compStats, compMatches: compRows
   };
 };
 
@@ -665,6 +708,8 @@ for (const [discordId, managed] of Object.entries(registry.players || {})) {
     epicId: managed.epicId || "",
     discordId,
     stats: values,
+    compStats: records?.compStats || previous.compStats || null,
+    matches: records?.compMatches || previous.matches || [],
     external: externalResult.external,
     coverage: managed.steamId
       ? "Discord + Steam + externe Stats"
