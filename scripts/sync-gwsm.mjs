@@ -476,11 +476,11 @@ const fetchHllRecords = async steamId => {
   const hours = text.match(/Hours played[\\s\\S]{0,60}?([0-9,]+)\\+?/i);
   const killsCard = text.match(/Enemy kills[\\s\\S]{0,50}?([0-9.]+)\\s*KPM[\\s\\S]{0,30}?([0-9,]+)/i);
   const deathsCard = text.match(/Deaths[\\s\\S]{0,50}?([0-9.]+)\\s*DPM[\\s\\S]{0,30}?([0-9,]+)/i);
-  const kills = killsCard ? Number(killsCard[2].replace(/,/g, "")) : looseNumberAfterLabel(text, "Enemy kills");
-  const deaths = deathsCard ? Number(deathsCard[2].replace(/,/g, "")) : looseNumberAfterLabel(text, "Deaths");
+  const kills = killsCard ? Number(killsCard[2].replace(/,/g, "")) : null;
+  const deaths = deathsCard ? Number(deathsCard[2].replace(/,/g, "")) : null;
   const kpm = killsCard ? Number(killsCard[1]) : null;
   const dpm = deathsCard ? Number(deathsCard[1]) : null;
-  const kdr = looseNumberAfterLabel(text, "Overall K/D") ?? looseNumberAfterLabel(text, "Overall K/D ratio");
+  const kdr = Number(text.match(/Overall K\\/D\\s+([0-9.]+)/i)?.[1]) || null;
   const teamKills = Number(text.match(/Team kills\\s+([0-9,]+)/i)?.[1]?.replace(/,/g, "")) || null;
   const winRate = loosePercentAfterLabel(text, "Win rate");
   const level = null;
@@ -843,8 +843,8 @@ if (playersChanged || sourcesChanged || !Array.isArray(meta.logs) || meta.logs.l
       " Spieler, " +
       steamPlayers.length +
       " mit SteamID64, " +
-      (successfulRatings + successfulHllStats) +
-      " externe Spielerabfragen erfolgreich."
+      successfulHllStats +
+      " HLLStats.dev-Abfragen erfolgreich."
   };
   nextMeta.logs = [runLog, ...(Array.isArray(meta.logs) ? meta.logs : [])].slice(0, 50);
 }
@@ -856,6 +856,5 @@ await fs.writeFile("sync-meta.json", JSON.stringify(nextMeta, null, 2) + "\n");
 console.log(
   "Synced " + Object.keys(nextPlayers).length +
   " players; " + steamPlayers.length +
-  " Steam players; " + successfulRatings +
-  " HLL Ratings; " + successfulHllStats + " HLLStats.dev."
+  " Steam players; " + successfulHllStats + " HLLStats.dev."
 );
