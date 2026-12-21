@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:59:37.992Z",
+  "updatedAt": "2026-12-21T23:00:21.186Z",
   "players": {
     "404": {
       "id": "404",
@@ -92,13 +92,13 @@
           "teamKills": 763,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198025077857/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: adc6df459d75abcb4b8352fbea48285e",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -158,13 +158,13 @@
           "teamKills": 1450,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198140989441/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: f609aade7a84e16bbffa669c80ab0b53",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -224,13 +224,13 @@
           "teamKills": 71,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198143837048/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 9a6e00d9058d49c2db7e39c23b7badd6",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -329,13 +329,13 @@
           "teamKills": 597,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199102486666/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 347f222d9ef52ad0b0c1e112f71648ce",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -392,13 +392,13 @@
           "teamKills": 516,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198834967317/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 3f1f5180b442dee2e03147b3f6bf69a4",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -458,13 +458,13 @@
           "teamKills": 231,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198053767250/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 27ff213c81efb85c400e61ecf2217000",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -564,13 +564,13 @@
           "teamKills": 44,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199121789698/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 7476f5a632f53fc201b1efde3717b8f7",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -626,13 +626,13 @@
           "teamKills": 856,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198057529227/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: de008eb89575828da40bc18fac425e52",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -673,7 +673,7 @@
       "compStats": null,
       "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-21T22:59:37.992Z",
+        "_lastRefresh": "2026-12-21T23:00:21.186Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -688,12 +688,12 @@
           "teamKills": 659,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199100319875/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 0dcbfd08bce1588342c39122cbc951b0",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -752,13 +752,13 @@
           "teamKills": 485,
           "level": null,
           "hours": null,
-          "lastError": "ChromeDriver startet nicht",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199550212124/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: ed0265b0b66ecfa952323d4b2d86ceb2",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -808,13 +808,13 @@
           "teamKills": 164,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199825097485/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: da510eff99d9df73a46ad8596f8e74f9",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -864,13 +864,13 @@
           "teamKills": 261,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198077776075/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 7c2d7268e8d10b1de11981a739b02556",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -920,13 +920,13 @@
           "teamKills": 3177,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198144102997/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 59a9b10c64dcceb9ecb7688c4026e305",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1019,13 +1019,13 @@
           "teamKills": 249,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage lieferte keine Match-Historie",
-          "lastFailedAt": "2026-12-21T22:59:37.992Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561197988287619/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 8ad1a9c6c3adae8fbe12856940cfe99d",
+          "lastFailedAt": "2026-12-21T23:00:21.186Z"
         },
-        "_lastRefresh": "2026-12-21T22:59:37.992Z"
+        "_lastRefresh": "2026-12-21T23:00:21.186Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T22:59:37.992Z"
+      "updatedAt": "2026-12-21T23:00:21.186Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
