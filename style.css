@@ -837,3 +837,14 @@ main:before{display:none}
 .player-nav .detail-tab.active i{opacity:1}
 .profile-hero-stats,.performance-grid,.career-roles,.faction-strip{contain:layout paint}
 .player-dashboard-content{contain:layout}
+
+
+/* Player profile: switch between complete career data and competitive data. */
+.player-mode-tabs{margin-top:14px}
+.player-mode-nav{display:flex;gap:8px;border-bottom:1px solid #303632;margin-bottom:12px}
+.player-mode-tab{appearance:none;border:1px solid #303632;background:#0d1211;color:#aeb8b1;padding:12px 20px;font:inherit;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.player-mode-tab.active{color:#ead9af;border-color:rgba(201,154,72,.5);background:linear-gradient(180deg,rgba(201,154,72,.16),rgba(201,154,72,.04));box-shadow:inset 0 -2px #c99a48}
+.player-mode-content{display:none}
+.player-mode-content.active{display:block}
+.player-mode-content[data-mode-content="comp"]{min-height:300px;padding:12px 0}
+.player-mode-content[data-mode-content="comp"] .stats-panel{margin:12px 0;border:1px solid #303632;background:linear-gradient(145deg,#141918,#0c1010)}
