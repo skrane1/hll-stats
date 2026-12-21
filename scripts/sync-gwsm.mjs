@@ -562,14 +562,23 @@ const refreshExternal = async (player, previousExternal) => {
       external[key] = await loader(steamId);
       success++;
     } catch (error) {
-      // A provider failure is isolated to that provider. It must never
-      // prevent another source from being queried or overwrite valid data
-      // from another provider.
-      external[key] = {
-        provider: key,
-        error: error instanceof Error ? error.message : String(error),
-        failedAt: now
-      };
+      // Keep the last successful snapshot when a provider is temporarily
+      // unavailable. Otherwise one failed request would erase valid player
+      // history from the website on every scheduled sync.
+      const message = error instanceof Error ? error.message : String(error);
+      if (previous.fetchedAt) {
+        external[key] = {
+          ...previous,
+          lastError: message,
+          lastFailedAt: now
+        };
+      } else {
+        external[key] = {
+          provider: key,
+          error: message,
+          failedAt: now
+        };
+      }
     }
   }
 
