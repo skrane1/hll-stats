@@ -32,7 +32,7 @@ const htmlToText = html => decodeHtml(
 ).replace(/\s+/g, " ").trim();
 
 const numberAfterLabel = (text, label, occurrence = 0) => {
-  const exact = new RegExp("(^|\\n)\\s*" + escapeRegex(label) + "\\s*(?:\\n|$)\\s*([0-9][0-9,]*(?:\\.[0-9]+)?)", "gi");
+  const exact = new RegExp("(^|\\n)\\s*" + escapeRegex(label) + "\\s*(?:\\n|$)\\s*([0-9][0-9,]*(?:\.[0-9]+)?)", "gi");
   let m;
   let index = 0;
   while ((m = exact.exec(String(text || "")))) {
@@ -42,7 +42,7 @@ const numberAfterLabel = (text, label, occurrence = 0) => {
     }
   }
 
-  const re = new RegExp("\\b" + escapeRegex(label) + "\\b\\s*[:\\-]?\\s*([0-9][0-9,]*(?:\\.[0-9]+)?)", "i");
+  const re = new RegExp("\\b" + escapeRegex(label) + "\\b\\s*[:\\-]?\\s*([0-9][0-9,]*(?:\.[0-9]+)?)", "i");
   const fallback = text.match(re);
   if (!fallback) return null;
   const n = Number(fallback[1].replace(/,/g, ""));
@@ -50,7 +50,7 @@ const numberAfterLabel = (text, label, occurrence = 0) => {
 };
 
 const percentAfterLabel = (text, label) => {
-  const re = new RegExp("\\b" + escapeRegex(label) + "\\b\\s*[:\\-]?\\s*([0-9]+(?:\\.[0-9]+)?)\\s*%", "i");
+  const re = new RegExp("\\b" + escapeRegex(label) + "\\b\\s*[:\\-]?\\s*([0-9]+(?:\.[0-9]+)?)\\s*%", "i");
   const m = text.match(re);
   if (!m) return null;
   const n = Number(m[1]);
@@ -85,7 +85,7 @@ const fetchText = async url => {
 };
 
 const looseNumberAfterLabel = (text, label) => {
-  const re = new RegExp(escapeRegex(label) + "[\\s\\S]{0,80}?([0-9][0-9,]*(?:\\.[0-9]+)?)", "i");
+  const re = new RegExp(escapeRegex(label) + "[\\s\\S]{0,80}?([0-9][0-9,]*(?:\.[0-9]+)?)", "i");
   const m = text.match(re);
   if (!m) return null;
   const n = Number(m[1].replace(/,/g, ""));
@@ -93,7 +93,7 @@ const looseNumberAfterLabel = (text, label) => {
 };
 
 const loosePercentAfterLabel = (text, label) => {
-  const re = new RegExp(escapeRegex(label) + "[\\s\\S]{0,80}?([0-9]+(?:\\.[0-9]+)?)\\s*%", "i");
+  const re = new RegExp(escapeRegex(label) + "[\\s\\S]{0,80}?([0-9]+(?:\.[0-9]+)?)\\s*%", "i");
   const m = text.match(re);
   if (!m) return null;
   const n = Number(m[1]);
@@ -207,7 +207,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
           };
           const numberText = value => {
             const s = clean(value).replace(/,/g, '');
-            return /^\\d+(?:\\.\\d+)?$/.test(s) ? Number(s) : null;
+            return /^\\d+(?:\.\\d+)?$/.test(s) ? Number(s) : null;
           };
 
           const capture = () => {
@@ -513,7 +513,7 @@ const fetchBrowserHtml = async url => {
       args:[]
     })});
     const html = typeof result === "string" ? result : "";
-    if (!html || /Just a moment\\.\\.\\.|enable javascript and cookies|access denied/i.test(html)) {
+    if (!html || /Just a moment\.\.\.|enable javascript and cookies|access denied/i.test(html)) {
       throw new Error("HLLRecords Browser liefert keine Profilseite (Challenge/Access denied)");
     }
     return html;
@@ -538,9 +538,9 @@ const parseCompMatches = html => {
     const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
     const ariaMap = row.match(/aria-label=["']([^"']+?)\s*(?:·| - )\s*[\d:]/i);
     const href = row.match(/href=["'](?:https:\/\/hllrecords\.com)?\/matches\/([^"'?#]+)/i);
-    const killsText = cellText(row, "kills").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
-    const deathsText = cellText(row, "deaths").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
-    const kdText = cellText(row, "kd").match(/[0-9,]+(?:\\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const killsText = cellText(row, "kills").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const deathsText = cellText(row, "deaths").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const kdText = cellText(row, "kd").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
     const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
     const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
     const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths != null && deaths > 0 ? Number((kills / deaths).toFixed(2)) : null);
