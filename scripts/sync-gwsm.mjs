@@ -501,13 +501,14 @@ const fetchBrowserHtml = async url => {
       if (attempt === 19) throw new Error("ChromeDriver startet nicht");
     }
     const session = await request("/session", { method:"POST", body:JSON.stringify({
-      capabilities:{alwaysMatch:{browserName:"chrome","goog:chromeOptions":{args:[
+      capabilities:{alwaysMatch:{browserName:"chrome",pageLoadStrategy:"eager","goog:chromeOptions":{args:[
         "--headless=new","--no-sandbox","--disable-dev-shm-usage","--disable-gpu","--window-size=1440,2400"
       ]}}}
     })});
     sessionId = session.sessionId;
+    await request("/session/"+sessionId+"/timeouts",{method:"POST",body:JSON.stringify({pageLoad:20000,script:10000,implicit:0})});
     await request("/session/"+sessionId+"/url",{method:"POST",body:JSON.stringify({url})});
-    await new Promise(resolve=>setTimeout(resolve,5000));
+    await new Promise(resolve=>setTimeout(resolve,2000));
     const result = await request("/session/"+sessionId+"/execute/sync",{method:"POST",body:JSON.stringify({
       script:"return document.documentElement ? document.documentElement.outerHTML : '';",
       args:[]
