@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:31:30.968Z",
+  "updatedAt": "2026-12-21T20:39:03.253Z",
   "players": {
     "404": {
       "id": "404",
@@ -62,12 +62,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198025077857",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -85,10 +85,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -131,12 +131,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198140989441",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -154,10 +154,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -200,12 +200,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198143837048",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -223,10 +223,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -295,12 +295,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199102486666",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -318,10 +318,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -361,12 +361,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198834967317",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -384,10 +384,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -430,12 +430,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198053767250",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -453,10 +453,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -526,12 +526,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199121789698",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -549,10 +549,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -591,12 +591,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198057529227",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -614,10 +614,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -655,13 +655,13 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z",
+        "_lastRefresh": "2026-12-21T20:39:03.253Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -681,7 +681,7 @@
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -723,12 +723,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199550212124",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -746,10 +746,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -782,12 +782,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199825097485",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -805,10 +805,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -841,12 +841,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198077776075",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -864,10 +864,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -900,12 +900,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198144102997",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -923,10 +923,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -989,12 +989,12 @@
         "hllstats.dev": {
           "provider": "hllstats.dev",
           "error": "HTTP 402",
-          "failedAt": "2026-12-21T20:31:30.968Z"
+          "failedAt": "2026-12-21T20:39:03.253Z"
         },
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561197988287619",
-          "fetchedAt": "2026-12-21T20:31:30.968Z",
+          "fetchedAt": "2026-12-21T20:39:03.253Z",
           "totalMatches": null,
           "playedMatches": null,
           "winRate": null,
@@ -1012,10 +1012,10 @@
           "error": "Keine Frostbite Spielerdaten",
           "failedAt": "2026-12-21T20:31:30.968Z"
         },
-        "_lastRefresh": "2026-12-21T20:31:30.968Z"
+        "_lastRefresh": "2026-12-21T20:39:03.253Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-21T20:31:30.968Z"
+      "updatedAt": "2026-12-21T20:39:03.253Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
