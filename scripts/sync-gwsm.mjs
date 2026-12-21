@@ -481,9 +481,9 @@ const fetchHllRecords = async steamId => {
   const kpm = killsCard ? Number(killsCard[1]) : null;
   const dpm = deathsCard ? Number(deathsCard[1]) : null;
   const kdr = looseNumberAfterLabel(text, "Overall K/D") ?? looseNumberAfterLabel(text, "Overall K/D ratio");
-  const teamKills = looseNumberAfterLabel(text, "Team kills");
+  const teamKills = Number(text.match(/Team kills\\s+([0-9,]+)/i)?.[1]?.replace(/,/g, "")) || null;
   const winRate = loosePercentAfterLabel(text, "Win rate");
-  const level = looseNumberAfterLabel(text, "Level");
+  const level = null;
   const totalMatches = matches ? Number(matches[1].replace(/,/g, "")) : null;
   const playtimeHours = hours ? Number(hours[1].replace(/,/g, "")) : null;
 
@@ -518,6 +518,8 @@ const refreshExternal = async (player, previousExternal) => {
   if (!steamIdValid(steamId)) return { external: previousExternal || {}, ok: false, skipped: true, success: 0 };
 
   const external = { ...(previousExternal || {}) };
+  delete external["hll-ratings"];
+  delete external.frostbite;
   let success = 0;
   let attempted = 0;
 
