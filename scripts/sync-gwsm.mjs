@@ -529,30 +529,35 @@ const htmlText = html => decodeHtml(String(html || "")
 const cellText = (row, column) => {
   const re = new RegExp("<(?:td|th)\\b(?=[^>]*data-column=[\"']" + column + "[\"'])[^>]*>([\\s\\S]*?)<\\/(?:td|th)>", "i");
   const m = String(row || "").match(re);
-  return m ? htmlText(m[1]) : "";
+  return m ? htmlToText(m[1]) : "";
 };
-const parseCompMatches = html => [...String(html || "").matchAll(/<tr\b[^>]*class=["'][^"']*MeIxWG_matchRow[^"']*["'][^>]*>[\s\S]*?<\/tr>/gi)].map(m => {
-  const row = m[0];
-  const dateCell = row.match(/data-column=["']date["'][^>]*>[\s\S]*?<time[^>]*datetime=["']([^"']+)/i);
-  const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/[^>]+>/i);
-  const fallbackMap = row.match(/class=["'][^"']*yzGTrq_map[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
-  const href = row.match(/href=["']https:\/\/hllrecords\.com\/matches\/([^"']+)/i);
-  const killsText = cellText(row, "kills").replace(/,/g, "");
-  const deathsText = cellText(row, "deaths").replace(/,/g, "");
-  const kdText = cellText(row, "kd");
-  const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
-  const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
-  const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths ? Number((kills / deaths).toFixed(2)) : null);
-  return {
-    id: href?.[1] || null, startAt: dateCell?.[1] || null,
-    map: htmlText(title?.[1] || fallbackMap?.[1] || "").replace(/\s*[·|].*$/, "").trim() || "—",
-    result: cellText(row, "result") || "—", kills, deaths, kd, comp: true, source: "hllrecords"
-  };
-}).filter(m => m.id || m.startAt);
+const parseCompMatches = html => {
+  const rows = [...String(html || "").matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)].map(m => m[0]);
+  return rows.filter(row => /data-column=["']date["']/i.test(row) && /\/matches\//i.test(row)).map(row => {
+    const dateCell = row.match(/data-column=["']date["'][^>]*>[\s\S]*?<time[^>]*datetime=["']([^"']+)/i);
+    const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
+    const ariaMap = row.match(/aria-label=["']([^"']+?)\s*(?:·| - )\s*[\d:]/i);
+    const href = row.match(/href=["'](?:https:\/\/hllrecords\.com)?\/matches\/([^"'?#]+)/i);
+    const killsText = cellText(row, "kills").replace(/,/g, "").trim();
+    const deathsText = cellText(row, "deaths").replace(/,/g, "").trim();
+    const kdText = cellText(row, "kd").replace(/,/g, "").trim();
+    const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
+    const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
+    const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths != null && deaths > 0 ? Number((kills / deaths).toFixed(2)) : null);
+    const mapText = htmlToText(title?.[1] || ariaMap?.[1] || "").replace(/\s*[·|].*$/, "").trim();
+    return {
+      id: href?.[1] || null,
+      startAt: dateCell?.[1] || null,
+      map: mapText || "—",
+      result: cellText(row, "result") || "—",
+      kills, deaths, kd, comp: true, source: "hllrecords"
+    };
+  }).filter(match => match.startAt || match.id);
+};
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
   const compUrl = url + "?period=lifetime&comp=only";
-  const matchesUrl = url + "/matches?comp=only&activity=all";
+  const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, matchesHtml] = await Promise.all([
     fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
   ]);
