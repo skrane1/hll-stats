@@ -516,7 +516,28 @@ function renderDetailedUnified(u) {
     ? `<div class="stats-panel"><div class="subsection-title">MATCH HISTORY</div><div class="match-table-wrap"><table><thead><tr><th>DATUM</th><th>MAP</th><th>SERVER</th><th>MODUS</th><th>RESULTAT</th><th>K/D</th><th>KPM</th><th>SCORE</th></tr></thead><tbody>${matchRows.slice(0,50).map(m=>`<tr><td>${dateLabel(m.startAt || m.startedAt)}</td><td>${esc(m.map || '—')}</td><td>${esc(m.server || '—')}</td><td>${esc(m.mode || m.gamemode || '—')}</td><td>${esc(m.result || m.resultat || '—')}</td><td>${fmtStat(m.kd)}</td><td>${fmtStat(m.kpm)}</td><td>${fmtStat(m.score)}</td></tr>`).join('')}</tbody></table></div></div>`
     : '';
 
-  return `<div class="player-dashboard" data-detail-tabs>
+  const compStats = u.compStats || s.compStats || {};
+  const compMatches = matchRows.filter(m => m.comp === true || m.isComp === true || m.competitive === true || m.type === 'comp' || m.category === 'comp');
+  const compElo = compStats.elo ?? compStats.rating ?? ratings.comp ?? s.compElo ?? null;
+  const compMetrics = [
+    ['COMP-ELO',compElo],['COMP-SPIELE',compStats.matches ?? compMatches.length],
+    ['SIEGE',compStats.wins],['NIEDERLAGEN',compStats.losses],['SIEGQUOTE',compStats.winrate,'%'],
+    ['KILLS',compStats.kills],['DEATHS',compStats.deaths],['K/D',compStats.kd],
+    ['KPM',compStats.kpm],['DPM',compStats.dpm],['SCORE/MIN',compStats.scorePerMin]
+  ];
+  const compSummary = renderStatSection('COMP PERFORMANCE',compMetrics);
+  const compHistory = compMatches.length
+    ? `<div class="stats-panel"><div class="subsection-title">COMP MATCHES</div><div class="match-table-wrap"><table><thead><tr><th>DATUM</th><th>MAP</th><th>SERVER</th><th>ERGEBNIS</th><th>K/D</th><th>KPM</th><th>SCORE</th></tr></thead><tbody>${compMatches.slice(0,100).map(m=>`<tr><td>${dateLabel(m.startAt || m.startedAt)}</td><td>${esc(m.map || '—')}</td><td>${esc(m.server || '—')}</td><td>${esc(m.result || m.resultat || '—')}</td><td>${fmtStat(m.kd)}</td><td>${fmtStat(m.kpm)}</td><td>${fmtStat(m.score)}</td></tr>`).join('')}</tbody></table></div></div>`
+    : '<div class="empty">Noch keine als COMP markierten Matches synchronisiert.</div>';
+  const compHtml = (compSummary || '<div class="empty">Noch keine COMP-Statistiken verfügbar.</div>') + compHistory;
+
+  return `<div class="player-mode-tabs" data-player-mode-tabs>
+    <div class="player-mode-nav">
+      <button class="player-mode-tab active" data-mode-tab="all">Alle Stats</button>
+      <button class="player-mode-tab" data-mode-tab="comp">Comp Stats</button>
+    </div>
+    <div class="player-mode-content active" data-mode-content="all">
+  <div class="player-dashboard" data-detail-tabs>
     <aside class="player-nav">
       <div class="player-nav-title">FIELD MENU</div>
       <button class="detail-tab active" data-tab="overview"><i>⌂</i><span>ÜBERSICHT</span><small>01</small></button>
@@ -534,6 +555,9 @@ function renderDetailedUnified(u) {
       <div class="detail-tab-content" data-content="maps">${mapHtml || '<div class="empty">Noch keine Mapdaten synchronisiert.</div>'}</div>
       <div class="detail-tab-content" data-content="history">${modeHtml}${trendHtml}${matchHtml || '<div class="empty">Noch keine Match-Historie synchronisiert.</div>'}</div>
     </div>
+  </div>
+  </div>
+  <div class="player-mode-content" data-mode-content="comp">${compHtml}</div>
   </div>`;
 }
 function renderPlayers() {
@@ -668,6 +692,12 @@ function showPlayer(id, options = {}) {
     activeDetailTab = "overview";
     renderPlayers();
   });
+
+  const modeRoot = document.querySelector('[data-player-mode-tabs]');
+  modeRoot?.querySelectorAll('[data-mode-tab]').forEach(btn => btn.addEventListener('click', () => {
+    modeRoot.querySelectorAll('[data-mode-tab]').forEach(x => x.classList.toggle('active', x === btn));
+    modeRoot.querySelectorAll('[data-mode-content]').forEach(x => x.classList.toggle('active', x.dataset.modeContent === btn.dataset.modeTab));
+  }));
 
   const tabs = document.querySelectorAll('[data-detail-tabs] .detail-tab');
   const contents = document.querySelectorAll('[data-detail-tabs] .detail-tab-content');
