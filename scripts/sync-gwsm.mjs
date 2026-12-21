@@ -469,21 +469,20 @@ const fetchHllRecords = async steamId => {
     throw new Error("Spielerprofil nicht gefunden");
   }
 
-  // Current HLLRecords profile layout (Dec 2026):
-  // "Matches played", "Hours played", "Enemy kills · x KPM",
-  // "Deaths · x DPM", "Overall K/D", and "Team kills".
-  const matches = text.match(/Matches played[\\s\\S]{0,60}?([0-9,]+)\\+?/i);
-  const hours = text.match(/Hours played[\\s\\S]{0,60}?([0-9,]+)\\+?/i);
-  const killsCard = text.match(/Enemy kills[\\s\\S]{0,50}?([0-9.]+)\\s*KPM[\\s\\S]{0,30}?([0-9,]+)/i);
-  const deathsCard = text.match(/Deaths[\\s\\S]{0,50}?([0-9.]+)\\s*DPM[\\s\\S]{0,30}?([0-9,]+)/i);
+  // Read only values that are actually present in the current HLLRecords profile.
+  const matches = text.match(/Matches played[\s\S]{0,60}?([0-9,]+)\+?/i);
+  const hours = text.match(/Hours played[\s\S]{0,60}?([0-9,]+)\+?/i);
+  const killsCard = text.match(/Enemy kills[\s\S]{0,50}?([0-9.]+)\s*KPM[\s\S]{0,30}?([0-9,]+)/i);
+  const deathsCard = text.match(/Deaths[\s\S]{0,50}?([0-9.]+)\s*DPM[\s\S]{0,30}?([0-9,]+)/i);
   const kills = killsCard ? Number(killsCard[2].replace(/,/g, "")) : null;
   const deaths = deathsCard ? Number(deathsCard[2].replace(/,/g, "")) : null;
   const kpm = killsCard ? Number(killsCard[1]) : null;
   const dpm = deathsCard ? Number(deathsCard[1]) : null;
-  const kdr = Number(text.match(/Overall K\\/D\\s+([0-9.]+)/i)?.[1]) || null;
-  const teamKills = Number(text.match(/Team kills\\s+([0-9,]+)/i)?.[1]?.replace(/,/g, "")) || null;
+  const kdrMatch = text.match(/Overall K\/D\s+([0-9.]+)/i);
+  const kdr = kdrMatch ? Number(kdrMatch[1]) : null;
+  const teamKillsMatch = text.match(/Team kills\s+([0-9,]+)/i);
+  const teamKills = teamKillsMatch ? Number(teamKillsMatch[1].replace(/,/g, "")) : null;
   const winRate = loosePercentAfterLabel(text, "Win rate");
-  const level = null;
   const totalMatches = matches ? Number(matches[1].replace(/,/g, "")) : null;
   const playtimeHours = hours ? Number(hours[1].replace(/,/g, "")) : null;
 
@@ -503,7 +502,7 @@ const fetchHllRecords = async steamId => {
     kpm,
     dpm,
     teamKills,
-    level,
+    level: null,
     hours: playtimeHours
   };
 };
