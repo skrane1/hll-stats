@@ -523,8 +523,10 @@ const refreshExternal = async (player, previousExternal) => {
   let success = 0;
   let attempted = 0;
 
+  // Until HLLStats.dev is reachable again, HLLRecords is the sole
+  // external profile provider. Do not query or merge stale Dev snapshots.
+  delete external["hllstats.dev"];
   for (const [key, loader] of [
-    ["hllstats.dev", fetchHllStatsDev],
     ["hllrecords", fetchHllRecords]
   ]) {
     const previous = external[key] || {};
@@ -622,59 +624,33 @@ for (const [discordId, managed] of Object.entries(registry.players || {})) {
   externalResults.push({ player: managed, ...externalResult });
 
   const ext = externalResult.external || {};
-  const ratings = ext["hll-ratings"]?.fetchedAt &&
-    [ext["hll-ratings"]?.overall, ext["hll-ratings"]?.team, ext["hll-ratings"]?.impact,
-      ext["hll-ratings"]?.kdr, ext["hll-ratings"]?.kpm, ext["hll-ratings"]?.scorePerMin]
-      .some(value => Number.isFinite(value))
-    ? ext["hll-ratings"] : null;
   const records = ext.hllrecords?.fetchedAt ? ext.hllrecords : null;
-  const frostbite = ext.frostbite?.fetchedAt ? ext.frostbite : null;
-  const hllStats = ext["hllstats.dev"]?.fetchedAt ? ext["hllstats.dev"] : null;
 
   // Generic stats are merged without overwriting the existing Discord
   // challenge values. Public sources fill the missing global HLL metrics.
   const generic = {
-    kills: ratings?.kills ?? records?.kills ?? frostbite?.kills ?? hllStats?.stats?.Kills,
-    deaths: ratings?.deaths ?? records?.deaths ?? frostbite?.deaths,
-    kd: ratings?.kdr ?? records?.kdr ?? frostbite?.kdr,
-    kpm: ratings?.kpm ?? records?.kpm,
+    kills: records?.kills,
+    deaths: records?.deaths,
+    kd: records?.kdr,
+    kpm: records?.kpm,
     dpm: records?.dpm,
-    scorePerMin: ratings?.scorePerMin,
-    wins: hllStats?.stats?.Wins ?? (
-      records?.winRate != null && records?.totalMatches != null
-        ? Math.round(records.totalMatches * records.winRate / 100)
-        : null
-    ),
-    losses: hllStats?.stats?.["Estimated Loss"] ?? (
-      records?.winRate != null && records?.totalMatches != null
-        ? records.totalMatches - Math.round(records.totalMatches * records.winRate / 100)
-        : null
-    ),
-    matches: hllStats?.stats?.["Estimated Total Games"] ?? records?.totalMatches ?? frostbite?.matches,
-    playtimeHours: records?.hours ?? frostbite?.hours,
-    winrate: hllStats?.stats?.["Estimated Total Games"] > 0
-      ? (hllStats.stats.Wins / hllStats.stats["Estimated Total Games"]) * 100
-      : (ratings?.winRate ?? records?.winRate ?? frostbite?.winRate),
-    teamKills: records?.teamKills ?? frostbite?.teamkills,
-    headshots: hllStats?.stats?.Headshots,
-    vehicleDestroyed: hllStats?.stats?.["Vehicle Destroyed"],
-    tanksDestroyed: hllStats?.stats?.["Tanks Destroyed"],
-    jeepsDestroyed: hllStats?.stats?.["Jeeps Destroyed"],
-    capturedSectors: hllStats?.stats?.["Captured Sectors"],
+    wins: records?.winRate != null && records?.totalMatches != null
+      ? Math.round(records.totalMatches * records.winRate / 100) : null,
+    losses: records?.winRate != null && records?.totalMatches != null
+      ? records.totalMatches - Math.round(records.totalMatches * records.winRate / 100) : null,
+    matches: records?.totalMatches,
+    playtimeHours: records?.hours,
+    winrate: records?.winRate,
+    teamKills: records?.teamKills,
+    headshots: null,
+    vehicleDestroyed: null,
+    tanksDestroyed: null,
+    jeepsDestroyed: null,
+    capturedSectors: null,
     longestKillstreak: null,
-    ratings: {
-      overall: ratings?.overall ?? null,
-      team: ratings?.team ?? null,
-      impact: ratings?.impact ?? null,
-      comp: ratings?.comp ?? null
-    },
-    hllstats: hllStats?.stats ?? null,
-    sources: {
-      "hll-ratings": Boolean(ratings),
-      hllrecords: Boolean(records),
-      frostbite: Boolean(frostbite),
-      "hllstats.dev": Boolean(hllStats)
-    }
+    ratings: null,
+    hllstats: null,
+    sources: { hllrecords: Boolean(records), "hllstats.dev": false }
   };
 
   for (const [key, value] of Object.entries(generic)) {
@@ -728,7 +704,7 @@ unified.players = nextPlayers;
 const steamPlayers = Object.values(registry.players).filter(p => steamIdValid(p.steamId));
 console.log("SteamID64-Spieler:", steamPlayers.map(p => `${p.username}=${p.steamId}`).join(", ") || "keine");
 const successfulRatings = externalResults.filter(x => x.external?.["hll-ratings"]?.fetchedAt).length;
-const successfulHllStats = externalResults.filter(x => x.external?.["hllstats.dev"]?.fetchedAt).length;
+const successfulHllRecords = externalResults.filter(x => x.external?.hllrecords?.fetchedAt).length;
 const previousMetaSources = meta.sources || {};
 const currentDiscordMatches = Object.keys(stats).length;
 const source = (key, fallback) => previousMetaSources[key] || fallback;
@@ -736,18 +712,9 @@ const source = (key, fallback) => previousMetaSources[key] || fallback;
 const storedRatings = Object.values(unified.players || {}).filter(
   player => player?.external?.["hll-ratings"]?.fetchedAt
 );
-const storedHllStats = Object.values(unified.players || {}).filter(
-  player => player?.external?.["hllstats.dev"]?.fetchedAt
+const storedHllRecords = Object.values(unified.players || {}).filter(
+  player => player?.external?.hllrecords?.fetchedAt
 );
-
-const latestFetchedAt = list => {
-  const times = list
-    .map(player => player?.external?.["hll-ratings"]?.fetchedAt || player?.external?.["hllstats.dev"]?.fetchedAt)
-    .filter(Boolean)
-    .map(value => new Date(value).getTime())
-    .filter(Number.isFinite);
-  return times.length ? new Date(Math.max(...times)).toISOString() : null;
-};
 
 const sourceStats = key => {
   const list = Object.values(unified.players || {}).filter(
@@ -763,10 +730,7 @@ const sourceStats = key => {
   };
 };
 
-const hllStatsSource = sourceStats("hllstats.dev");
-const ratingsSource = sourceStats("hll-ratings");
 const recordsSource = sourceStats("hllrecords");
-const frostbiteSource = sourceStats("frostbite");
 
 const providerError = key => {
   const errors = Object.values(unified.players || {})
@@ -776,37 +740,19 @@ const providerError = key => {
 };
 
 const externalSources = {
-  "hllstats.dev": {
-    status: hllStatsSource.matches
-      ? "ok"
-      : (providerError("hllstats.dev") || (steamPlayers.length ? "Wird gesucht" : "SteamID erforderlich")),
-    updatedAt: hllStatsSource.updatedAt,
-    matches: hllStatsSource.matches
-  },
-  "hll-ratings": {
-    status: ratingsSource.matches
-      ? "ok"
-      : (providerError("hll-ratings") || "Zugriffsschutz"),
-    updatedAt: ratingsSource.updatedAt,
-    matches: ratingsSource.matches
-  },
+  "hllstats.dev": { status: "vorübergehend deaktiviert", updatedAt: null, matches: 0 },
+  "hll-ratings": { status: "entfernt", updatedAt: null, matches: 0 },
   "hllrecords": {
     status: recordsSource.matches ? "ok" : (steamPlayers.length ? "Wird gesucht" : "SteamID erforderlich"),
     updatedAt: recordsSource.updatedAt,
     matches: recordsSource.matches
   },
   "crcon": {
-    status: recordsSource.matches ? "indirekt über HLL Records" : "Über HLL Records verfügbar",
+    status: recordsSource.matches ? "über HLL Records" : "HLL Records noch nicht verfügbar",
     updatedAt: recordsSource.updatedAt,
     matches: recordsSource.matches
   },
-  "frostbite": {
-    status: frostbiteSource.matches
-      ? "ok"
-      : (providerError("frostbite") || "Spieler noch nicht erfasst"),
-    updatedAt: frostbiteSource.updatedAt,
-    matches: frostbiteSource.matches
-  }
+  "frostbite": { status: "entfernt", updatedAt: null, matches: 0 }
 };
 
 const previousDiscord = previousMetaSources.discord || {};
@@ -843,8 +789,8 @@ if (playersChanged || sourcesChanged || !Array.isArray(meta.logs) || meta.logs.l
       " Spieler, " +
       steamPlayers.length +
       " mit SteamID64, " +
-      successfulHllStats +
-      " HLLStats.dev-Abfragen erfolgreich."
+      successfulHllRecords +
+      " HLLRecords-Abfragen erfolgreich."
   };
   nextMeta.logs = [runLog, ...(Array.isArray(meta.logs) ? meta.logs : [])].slice(0, 50);
 }
@@ -856,5 +802,5 @@ await fs.writeFile("sync-meta.json", JSON.stringify(nextMeta, null, 2) + "\n");
 console.log(
   "Synced " + Object.keys(nextPlayers).length +
   " players; " + steamPlayers.length +
-  " Steam players; " + successfulHllStats + " HLLStats.dev."
+  " Steam players; " + successfulHllRecords + " HLLRecords."
 );
