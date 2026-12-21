@@ -653,8 +653,10 @@ for (const [discordId, managed] of Object.entries(registry.players || {})) {
     sources: { hllrecords: Boolean(records), "hllstats.dev": false }
   };
 
+  // Explicit nulls clear stale values that were previously imported from
+  // HLLStats.dev; challenge/category counters remain untouched.
   for (const [key, value] of Object.entries(generic)) {
-    if (value !== null && value !== undefined) values[key] = value;
+    values[key] = value ?? null;
   }
 
   nextPlayers[id] = {
