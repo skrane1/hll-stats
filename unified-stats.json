@@ -670,8 +670,435 @@
           "hllstats.dev": false
         }
       },
-      "compStats": null,
-      "matches": [],
+      "compStats": {
+        "matches": 46,
+        "wins": 18,
+        "losses": 28,
+        "winrate": 39.13,
+        "kills": 981,
+        "deaths": 1745,
+        "kd": 0.56,
+        "kpm": 0.46,
+        "dpm": 0.51,
+        "elo": 2059,
+        "infantryKillElo": 1413
+      },
+      "matches": [
+        {
+          "id": "lemming-vs-buckle-81",
+          "startAt": "2026-11-30T19:01:15.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Win 4 – 1",
+          "kd": 0.74,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "sandpiper-vs-belfry-60",
+          "startAt": "2026-11-15T19:11:05.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Win 2 – 3",
+          "kd": 0,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "starfish-vs-slug-47",
+          "startAt": "2026-10-06T18:31:34.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 0.7,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "canteen-vs-hatchet-54",
+          "startAt": "2026-10-05T18:00:55.000Z",
+          "map": "Omaha Beach Warfare",
+          "result": "Win 0 – 5",
+          "kd": 0.68,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "rocket-vs-wombat-37",
+          "startAt": "2026-09-15T18:32:26.000Z",
+          "map": "Carentan Warfare",
+          "result": "Win 1 – 4",
+          "kd": 0.6,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "harp-vs-oar-44",
+          "startAt": "2026-09-07T18:00:21.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Win 3 – 2",
+          "kd": 0.61,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "calf-vs-curtain-7",
+          "startAt": "2026-07-12T18:05:17.000Z",
+          "map": "Carentan Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.41,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "tuna-vs-bailiff-93",
+          "startAt": "2026-06-21T18:09:09.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Win 4 – 1",
+          "kd": 0.56,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "drawer-vs-jackdaw-47",
+          "startAt": "2026-06-15T18:00:08.000Z",
+          "map": "Omaha Beach Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.68,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "cuckoo-vs-newt-61",
+          "startAt": "2026-05-17T18:07:06.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Loss 0 – 5",
+          "kd": 0.62,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "leopard-vs-millipede-81",
+          "startAt": "2026-05-11T18:11:15.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 1 – 4",
+          "kd": 0.52,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "rat-vs-stingray-90",
+          "startAt": "2026-05-10T18:12:04.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 5 – 0",
+          "kd": 1.13,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "eel-vs-wolf-84",
+          "startAt": "2026-03-29T18:34:41.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 5 – 0",
+          "kd": 0.95,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "gecko-vs-viaduct-76",
+          "startAt": "2026-03-20T20:00:04.000Z",
+          "map": "Carentan Skirmish",
+          "result": "Loss 1 – 0",
+          "kd": 1.25,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "nightingale-vs-cloak-68",
+          "startAt": "2026-03-20T19:21:27.000Z",
+          "map": "Carentan Skirmish",
+          "result": "Win 1 – 0",
+          "kd": 2,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "husky-vs-clownfish-30",
+          "startAt": "2026-03-15T19:05:36.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 1 – 4",
+          "kd": 0.35,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "lantern-vs-leopard-32",
+          "startAt": "2026-03-03T19:32:37.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Win 0 – 5",
+          "kd": 0.59,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "cap-vs-sparrow-47",
+          "startAt": "2026-03-01T19:15:45.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.68,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "wagtail-vs-kitten-22",
+          "startAt": "2026-02-20T19:41:47.000Z",
+          "map": "Driel Warfare",
+          "result": "Loss 5 – 0",
+          "kd": 0.86,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "quail-vs-violin-11",
+          "startAt": "2026-02-15T19:33:04.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 1.17,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "mussel-vs-piston-1",
+          "startAt": "2026-02-06T21:01:23.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 0 – 5",
+          "kd": 1.15,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "spire-vs-heron-49",
+          "startAt": "2026-02-06T19:16:35.000Z",
+          "map": "Driel Warfare",
+          "result": "Loss 5 – 0",
+          "kd": 1.03,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "helm-vs-minnow-54",
+          "startAt": "2026-02-01T19:17:51.000Z",
+          "map": "Hill 400 Warfare",
+          "result": "Loss 4 – 1",
+          "kd": 0.53,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "slug-vs-ibex-99",
+          "startAt": "2026-01-27T19:32:03.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 0.6,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "snipe-vs-maple-36",
+          "startAt": "2026-01-20T19:35:40.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 4 – 1",
+          "kd": 0.66,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "windmill-vs-manta-9",
+          "startAt": "2026-01-19T19:01:10.000Z",
+          "map": "Carentan Warfare",
+          "result": "Win 3 – 2",
+          "kd": 0.36,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "oar-vs-lens-51",
+          "startAt": "2026-01-18T19:12:36.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 5 – 0",
+          "kd": 0.36,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "lever-vs-castle-49",
+          "startAt": "2026-01-13T19:31:15.000Z",
+          "map": "Carentan Warfare",
+          "result": "Win 2 – 3",
+          "kd": 0.77,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "pipit-vs-baton-45",
+          "startAt": "2026-01-06T19:33:14.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Win 2 – 3",
+          "kd": 0.82,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "millstone-vs-kettle-35",
+          "startAt": "2025-12-14T19:07:10.000Z",
+          "map": "Remagen Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 0.63,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "parsnip-vs-loon-1",
+          "startAt": "2025-11-18T19:31:58.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Win 3 – 2",
+          "kd": 0.42,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "minnow-vs-badge-3",
+          "startAt": "2025-11-04T19:32:22.000Z",
+          "map": "Carentan Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 0.56,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "barge-vs-shaft-76",
+          "startAt": "2025-10-28T19:32:06.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.47,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "yoke-vs-possum-1",
+          "startAt": "2025-10-17T19:20:20.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Loss 1 – 4",
+          "kd": 0.41,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "capybara-vs-gyroscope-35",
+          "startAt": "2025-10-17T18:18:40.000Z",
+          "map": "Stalingrad Warfare",
+          "result": "Win 0 – 5",
+          "kd": 0.19,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "spark-vs-cormorant-24",
+          "startAt": "2025-10-03T19:47:59.000Z",
+          "map": "Carentan Warfare",
+          "result": "Loss 0 – 5",
+          "kd": 0.33,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "jaguar-vs-gable-32",
+          "startAt": "2025-10-03T18:26:04.000Z",
+          "map": "Driel Warfare",
+          "result": "Win 0 – 5",
+          "kd": 0.38,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "trowel-vs-berry-81",
+          "startAt": "2025-09-12T20:03:12.000Z",
+          "map": "St. Mere Eglise Warfare",
+          "result": "Loss 0 – 5",
+          "kd": 0.28,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "coyote-vs-mayfly-82",
+          "startAt": "2025-09-12T18:17:21.000Z",
+          "map": "Driel Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.37,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "moth-vs-spider-91",
+          "startAt": "2025-06-13T18:16:12.000Z",
+          "map": "Carentan Warfare",
+          "result": "Loss 2 – 3",
+          "kd": 0.42,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "kennel-vs-wing-80",
+          "startAt": "2025-06-06T20:03:29.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Loss 3 – 2",
+          "kd": 0.39,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "cricket-vs-padlock-44",
+          "startAt": "2025-06-06T18:16:50.000Z",
+          "map": "Utah Beach Warfare",
+          "result": "Win 3 – 2",
+          "kd": 0.19,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "earthworm-vs-shrike-98",
+          "startAt": "2025-05-30T20:01:11.000Z",
+          "map": "Stalingrad Off. GER",
+          "result": "Loss 2 – 3",
+          "kd": 0.49,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "spool-vs-ghost-56",
+          "startAt": "2025-05-30T18:17:28.000Z",
+          "map": "Stalingrad Off. GER",
+          "result": "Win 1 – 4",
+          "kd": 0.52,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "wagtail-vs-socket-20",
+          "startAt": "2025-05-02T19:25:17.000Z",
+          "map": "Carentan Warfare",
+          "result": "Win 3 – 2",
+          "kd": 0.19,
+          "comp": true,
+          "source": "hllrecords"
+        },
+        {
+          "id": "kingfisher-vs-hyena-35",
+          "startAt": "2025-05-02T18:16:01.000Z",
+          "map": "St. Marie Du Mont Warfare",
+          "result": "Win 0 – 5",
+          "kd": 0.21,
+          "comp": true,
+          "source": "hllrecords"
+        }
+      ],
       "external": {
         "_lastRefresh": "2026-12-21T23:00:21.186Z",
         "hllrecords": {
@@ -689,7 +1116,436 @@
           "level": null,
           "hours": null,
           "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199100319875/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 0dcbfd08bce1588342c39122cbc951b0",
-          "lastFailedAt": "2026-12-21T23:00:21.186Z"
+          "lastFailedAt": "2026-12-21T23:00:21.186Z",
+          "compStats": {
+            "matches": 46,
+            "wins": 18,
+            "losses": 28,
+            "winrate": 39.13,
+            "kills": 981,
+            "deaths": 1745,
+            "kd": 0.56,
+            "kpm": 0.46,
+            "dpm": 0.51,
+            "elo": 2059,
+            "infantryKillElo": 1413
+          },
+          "compMatches": [
+            {
+              "id": "lemming-vs-buckle-81",
+              "startAt": "2026-11-30T19:01:15.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Win 4 – 1",
+              "kd": 0.74,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "sandpiper-vs-belfry-60",
+              "startAt": "2026-11-15T19:11:05.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Win 2 – 3",
+              "kd": 0,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "starfish-vs-slug-47",
+              "startAt": "2026-10-06T18:31:34.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 0.7,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "canteen-vs-hatchet-54",
+              "startAt": "2026-10-05T18:00:55.000Z",
+              "map": "Omaha Beach Warfare",
+              "result": "Win 0 – 5",
+              "kd": 0.68,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "rocket-vs-wombat-37",
+              "startAt": "2026-09-15T18:32:26.000Z",
+              "map": "Carentan Warfare",
+              "result": "Win 1 – 4",
+              "kd": 0.6,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "harp-vs-oar-44",
+              "startAt": "2026-09-07T18:00:21.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Win 3 – 2",
+              "kd": 0.61,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "calf-vs-curtain-7",
+              "startAt": "2026-07-12T18:05:17.000Z",
+              "map": "Carentan Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.41,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "tuna-vs-bailiff-93",
+              "startAt": "2026-06-21T18:09:09.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Win 4 – 1",
+              "kd": 0.56,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "drawer-vs-jackdaw-47",
+              "startAt": "2026-06-15T18:00:08.000Z",
+              "map": "Omaha Beach Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.68,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "cuckoo-vs-newt-61",
+              "startAt": "2026-05-17T18:07:06.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Loss 0 – 5",
+              "kd": 0.62,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "leopard-vs-millipede-81",
+              "startAt": "2026-05-11T18:11:15.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 1 – 4",
+              "kd": 0.52,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "rat-vs-stingray-90",
+              "startAt": "2026-05-10T18:12:04.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 5 – 0",
+              "kd": 1.13,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "eel-vs-wolf-84",
+              "startAt": "2026-03-29T18:34:41.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 5 – 0",
+              "kd": 0.95,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "gecko-vs-viaduct-76",
+              "startAt": "2026-03-20T20:00:04.000Z",
+              "map": "Carentan Skirmish",
+              "result": "Loss 1 – 0",
+              "kd": 1.25,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "nightingale-vs-cloak-68",
+              "startAt": "2026-03-20T19:21:27.000Z",
+              "map": "Carentan Skirmish",
+              "result": "Win 1 – 0",
+              "kd": 2,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "husky-vs-clownfish-30",
+              "startAt": "2026-03-15T19:05:36.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 1 – 4",
+              "kd": 0.35,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "lantern-vs-leopard-32",
+              "startAt": "2026-03-03T19:32:37.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Win 0 – 5",
+              "kd": 0.59,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "cap-vs-sparrow-47",
+              "startAt": "2026-03-01T19:15:45.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.68,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "wagtail-vs-kitten-22",
+              "startAt": "2026-02-20T19:41:47.000Z",
+              "map": "Driel Warfare",
+              "result": "Loss 5 – 0",
+              "kd": 0.86,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "quail-vs-violin-11",
+              "startAt": "2026-02-15T19:33:04.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 1.17,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "mussel-vs-piston-1",
+              "startAt": "2026-02-06T21:01:23.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 0 – 5",
+              "kd": 1.15,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "spire-vs-heron-49",
+              "startAt": "2026-02-06T19:16:35.000Z",
+              "map": "Driel Warfare",
+              "result": "Loss 5 – 0",
+              "kd": 1.03,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "helm-vs-minnow-54",
+              "startAt": "2026-02-01T19:17:51.000Z",
+              "map": "Hill 400 Warfare",
+              "result": "Loss 4 – 1",
+              "kd": 0.53,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "slug-vs-ibex-99",
+              "startAt": "2026-01-27T19:32:03.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 0.6,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "snipe-vs-maple-36",
+              "startAt": "2026-01-20T19:35:40.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 4 – 1",
+              "kd": 0.66,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "windmill-vs-manta-9",
+              "startAt": "2026-01-19T19:01:10.000Z",
+              "map": "Carentan Warfare",
+              "result": "Win 3 – 2",
+              "kd": 0.36,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "oar-vs-lens-51",
+              "startAt": "2026-01-18T19:12:36.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 5 – 0",
+              "kd": 0.36,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "lever-vs-castle-49",
+              "startAt": "2026-01-13T19:31:15.000Z",
+              "map": "Carentan Warfare",
+              "result": "Win 2 – 3",
+              "kd": 0.77,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "pipit-vs-baton-45",
+              "startAt": "2026-01-06T19:33:14.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Win 2 – 3",
+              "kd": 0.82,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "millstone-vs-kettle-35",
+              "startAt": "2025-12-14T19:07:10.000Z",
+              "map": "Remagen Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 0.63,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "parsnip-vs-loon-1",
+              "startAt": "2025-11-18T19:31:58.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Win 3 – 2",
+              "kd": 0.42,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "minnow-vs-badge-3",
+              "startAt": "2025-11-04T19:32:22.000Z",
+              "map": "Carentan Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 0.56,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "barge-vs-shaft-76",
+              "startAt": "2025-10-28T19:32:06.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.47,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "yoke-vs-possum-1",
+              "startAt": "2025-10-17T19:20:20.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Loss 1 – 4",
+              "kd": 0.41,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "capybara-vs-gyroscope-35",
+              "startAt": "2025-10-17T18:18:40.000Z",
+              "map": "Stalingrad Warfare",
+              "result": "Win 0 – 5",
+              "kd": 0.19,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "spark-vs-cormorant-24",
+              "startAt": "2025-10-03T19:47:59.000Z",
+              "map": "Carentan Warfare",
+              "result": "Loss 0 – 5",
+              "kd": 0.33,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "jaguar-vs-gable-32",
+              "startAt": "2025-10-03T18:26:04.000Z",
+              "map": "Driel Warfare",
+              "result": "Win 0 – 5",
+              "kd": 0.38,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "trowel-vs-berry-81",
+              "startAt": "2025-09-12T20:03:12.000Z",
+              "map": "St. Mere Eglise Warfare",
+              "result": "Loss 0 – 5",
+              "kd": 0.28,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "coyote-vs-mayfly-82",
+              "startAt": "2025-09-12T18:17:21.000Z",
+              "map": "Driel Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.37,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "moth-vs-spider-91",
+              "startAt": "2025-06-13T18:16:12.000Z",
+              "map": "Carentan Warfare",
+              "result": "Loss 2 – 3",
+              "kd": 0.42,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "kennel-vs-wing-80",
+              "startAt": "2025-06-06T20:03:29.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Loss 3 – 2",
+              "kd": 0.39,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "cricket-vs-padlock-44",
+              "startAt": "2025-06-06T18:16:50.000Z",
+              "map": "Utah Beach Warfare",
+              "result": "Win 3 – 2",
+              "kd": 0.19,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "earthworm-vs-shrike-98",
+              "startAt": "2025-05-30T20:01:11.000Z",
+              "map": "Stalingrad Off. GER",
+              "result": "Loss 2 – 3",
+              "kd": 0.49,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "spool-vs-ghost-56",
+              "startAt": "2025-05-30T18:17:28.000Z",
+              "map": "Stalingrad Off. GER",
+              "result": "Win 1 – 4",
+              "kd": 0.52,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "wagtail-vs-socket-20",
+              "startAt": "2025-05-02T19:25:17.000Z",
+              "map": "Carentan Warfare",
+              "result": "Win 3 – 2",
+              "kd": 0.19,
+              "comp": true,
+              "source": "hllrecords"
+            },
+            {
+              "id": "kingfisher-vs-hyena-35",
+              "startAt": "2025-05-02T18:16:01.000Z",
+              "map": "St. Marie Du Mont Warfare",
+              "result": "Win 0 – 5",
+              "kd": 0.21,
+              "comp": true,
+              "source": "hllrecords"
+            }
+          ]
         }
       },
       "coverage": "Discord + Steam + externe Stats",
