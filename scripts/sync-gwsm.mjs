@@ -560,7 +560,7 @@ const fetchHllRecords = async steamId => {
   const compUrl = url + "?comp=only";
   const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, matchesHtml] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchText(matchesUrl)
+    fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
   ]);
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
@@ -587,9 +587,9 @@ const fetchHllRecords = async steamId => {
   // HLLRecords renders the lifetime combat cards as:
   // "Enemy kills · 0.59 KPM 3,017 Deaths · 0.53 DPM 2,751 Overall K/D 1.10".
   // Capture counts after KPM/DPM; the first number is the rate, not the count.
-  const compKillsCard = compText.match(/Enemy kills\\s*[·•]\\s*([0-9.]+)\\s*KPM\\s*([0-9,]+)/i);
-  const compDeathsCard = compText.match(/Deaths\\s*[·•]\\s*([0-9.]+)\\s*DPM\\s*([0-9,]+)/i);
-  const compKdMatch = compText.match(/Overall K\/D\\s*([0-9.]+)/i);
+  const compKillsCard = compText.match(/Enemy kills[\s·•]*([0-9.]+)\s*KPM\s*([0-9,]+)/i);
+  const compDeathsCard = compText.match(/Deaths[\s·•]*([0-9.]+)\s*DPM\s*([0-9,]+)/i);
+  const compKdMatch = compText.match(/Overall K\/D\s*([0-9.]+)/i);
   const compStats = {
     matches: archiveCount ? Number(archiveCount[2].replace(/,/g, "")) : compRows.length,
     wins: null, losses: null, winrate: compPercent("Win rate"),
