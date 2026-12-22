@@ -570,7 +570,7 @@ const fetchHllRecords = async steamId => {
     const rowCount = matchesHtml.split("<tr").length - 1;
     const linkCount = matchesHtml.split("/matches/").length - 1;
     const bodyText = htmlToText(matchesHtml);
-    const matchUrls = [...compText.matchAll(/\]\((https?:\\/\\/hllrecords\\.com)?(\\/matches\\/[^)]+)\\)/gi)].map(m => (m[1] || "https://hllrecords.com") + m[2]);
+    const matchUrls = compText.split("](").map(part => part.split(")")[0]).filter(value => value.includes("hllrecords.com/matches/") || value.startsWith("/matches/")).map(value => value.startsWith("/") ? "https://hllrecords.com" + value : value);
     const firstMatchText = matchUrls[0] ? await fetchText(matchUrls[0]) : "";
     console.log("[COMP DEBUG]", JSON.stringify({ steamId, matchUrls: matchUrls.slice(0, 10), firstMatchText: firstMatchText.slice(0, 9000), compTextLength: compText.length, archiveText: compText.slice(Math.max(0, compText.toLowerCase().indexOf("match archive") - 500), compText.toLowerCase().indexOf("match archive") + 7000), htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length, bodyText: bodyText.slice(0, 5000), htmlStart: matchesHtml.slice(0, 2500) }));
   }
