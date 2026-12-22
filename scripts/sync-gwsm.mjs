@@ -589,7 +589,7 @@ const fetchHllRecords = async steamId => {
   // Capture counts after KPM/DPM; the first number is the rate, not the count.
   const compKillsCard = compText.match(/Enemy kills\\s*[·•]\\s*([0-9.]+)\\s*KPM\\s*([0-9,]+)/i);
   const compDeathsCard = compText.match(/Deaths\\s*[·•]\\s*([0-9.]+)\\s*DPM\\s*([0-9,]+)/i);
-  const compKdMatch = compText.match(/Overall K\\/D\\s*([0-9.]+)/i);
+  const compKdMatch = compText.match(/Overall K\/D\\s*([0-9.]+)/i);
   const compStats = {
     matches: archiveCount ? Number(archiveCount[2].replace(/,/g, "")) : compRows.length,
     wins: null, losses: null, winrate: compPercent("Win rate"),
