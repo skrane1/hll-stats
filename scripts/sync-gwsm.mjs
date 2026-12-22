@@ -170,7 +170,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
       body: JSON.stringify({ url })
     });
 
-    await new Promise(resolve => setTimeout(resolve, 1200));
+    await new Promise(resolve => setTimeout(resolve, labels.includes("__HTML__") ? 1800 : 1200));
 
     await request("/session/" + sessionId + "/execute/sync", {
       method: "POST",
