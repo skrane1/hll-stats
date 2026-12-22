@@ -539,9 +539,9 @@ const parseCompMatches = html => {
     const title = row.match(/class=["'][^"']*yzGTrq_matchTitle[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
     const ariaMap = row.match(/aria-label=["']([^"']+?)\s*(?:·| - )\s*[\d:]/i);
     const href = row.match(/href=["'](?:https:\/\/hllrecords\.com)?\/matches\/([^"'?#]+)/i);
-    const killsText = cellText(row, "kills").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
-    const deathsText = cellText(row, "deaths").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
-    const kdText = cellText(row, "kd").match(/[0-9,]+(?:\.[0-9]+)?(?=\\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const killsText = cellText(row, "kills").match(/[0-9,]+(?:\.[0-9]+)?(?=\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const deathsText = cellText(row, "deaths").match(/[0-9,]+(?:\.[0-9]+)?(?=\s*$)/)?.[0]?.replace(/,/g, "") || "";
+    const kdText = cellText(row, "kd").match(/[0-9,]+(?:\.[0-9]+)?(?=\s*$)/)?.[0]?.replace(/,/g, "") || "";
     const kills = /^\d+$/.test(killsText) ? Number(killsText) : null;
     const deaths = /^\d+$/.test(deathsText) ? Number(deathsText) : null;
     const kd = /^\d+(?:\.\d+)?$/.test(kdText) ? Number(kdText) : (kills != null && deaths != null && deaths > 0 ? Number((kills / deaths).toFixed(2)) : null);
@@ -560,7 +560,7 @@ const fetchHllRecords = async steamId => {
   const compUrl = url + "?comp=only";
   const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, matchesHtml] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
+    fetchText(url), fetchText(compUrl), fetchText(matchesUrl)
   ]);
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
