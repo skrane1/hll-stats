@@ -582,14 +582,22 @@ const fetchHllRecords = async steamId => {
 
   const compNumber = label => looseNumberAfterLabel(compText, label);
   const compPercent = label => loosePercentAfterLabel(compText, label);
-  if (process.env.DEBUG_COMP === "1") console.log("[COMP DEBUG]", steamId, JSON.stringify({compText:compText.slice(0,9000),archiveText:matchesHtml.slice(0,2500)}));
   const compRows = parseCompMatches(matchesHtml);
   const archiveCount = compText.match(/Match archive[\s\S]{0,100}?([0-9,]+)\s*[–-]\s*[0-9,]+\s+of\s+([0-9,]+)/i);
+  // HLLRecords renders the lifetime combat cards as:
+  // "Enemy kills · 0.59 KPM 3,017 Deaths · 0.53 DPM 2,751 Overall K/D 1.10".
+  // Capture counts after KPM/DPM; the first number is the rate, not the count.
+  const compKillsCard = compText.match(/Enemy kills\\s*[·•]\\s*([0-9.]+)\\s*KPM\\s*([0-9,]+)/i);
+  const compDeathsCard = compText.match(/Deaths\\s*[·•]\\s*([0-9.]+)\\s*DPM\\s*([0-9,]+)/i);
+  const compKdMatch = compText.match(/Overall K\\/D\\s*([0-9.]+)/i);
   const compStats = {
     matches: archiveCount ? Number(archiveCount[2].replace(/,/g, "")) : compRows.length,
     wins: null, losses: null, winrate: compPercent("Win rate"),
-    kills: compNumber("Enemy kills"), deaths: compNumber("Deaths"),
-    kd: compNumber("Overall K/D"), kpm: compNumber("KPM"), dpm: compNumber("DPM"),
+    kills: compKillsCard ? Number(compKillsCard[2].replace(/,/g, "")) : null,
+    deaths: compDeathsCard ? Number(compDeathsCard[2].replace(/,/g, "")) : null,
+    kd: compKdMatch ? Number(compKdMatch[1]) : null,
+    kpm: compKillsCard ? Number(compKillsCard[1]) : null,
+    dpm: compDeathsCard ? Number(compDeathsCard[1]) : null,
     elo: compNumber("Warfare Win ELO"), infantryKillElo: compNumber("Infantry Kill ELO"),
     duelStrength: compNumber("Duel Strength"), scorePerMin: compNumber("Combat Score/min")
   };
