@@ -582,6 +582,7 @@ const fetchHllRecords = async steamId => {
 
   const compNumber = label => looseNumberAfterLabel(compText, label);
   const compPercent = label => loosePercentAfterLabel(compText, label);
+  if (process.env.DEBUG_COMP === "1") console.log("[COMP DEBUG]", steamId, JSON.stringify({compText:compText.slice(0,9000),archiveText:matchesHtml.slice(0,2500)}));
   const compRows = parseCompMatches(matchesHtml);
   const archiveCount = compText.match(/Match archive[\s\S]{0,100}?([0-9,]+)\s*[–-]\s*[0-9,]+\s+of\s+([0-9,]+)/i);
   const compStats = {
