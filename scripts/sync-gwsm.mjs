@@ -211,6 +211,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
           };
 
           const capture = () => {
+            if (labels.includes("__HTML__")) return { html: document.documentElement ? document.documentElement.outerHTML : '' };
             const out = {};
             for (const label of labels) {
               const wanted = clean(label);
@@ -559,9 +560,10 @@ const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
   const compUrl = url + "?comp=only";
   const matchesUrl = url + "/matches?comp=only";
-  const [normalText, compText, matchesHtml] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchText(matchesUrl)
+  const [normalText, compText, archiveSnapshots] = await Promise.all([
+    fetchText(url), fetchText(compUrl), fetchBrowserText(matchesUrl, steamId, ["__HTML__"])
   ]);
+  const matchesHtml = archiveSnapshots[0]?.html || "";
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
   const matches = normalText.match(/Matches played[\s\S]{0,60}?([0-9,]+)\+?/i);
