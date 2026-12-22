@@ -156,6 +156,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
         capabilities: {
           alwaysMatch: {
             browserName: "chrome",
+            pageLoadStrategy: "none",
             "goog:chromeOptions": {
               args: ["--headless=new","--no-sandbox","--disable-dev-shm-usage","--disable-gpu","--window-size=1440,2400"]
             }
