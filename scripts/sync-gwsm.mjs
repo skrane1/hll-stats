@@ -560,7 +560,7 @@ const fetchHllRecords = async steamId => {
   const compUrl = url + "?comp=only";
   const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, matchesHtml] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchBrowserHtml(matchesUrl)
+    fetchText(url), fetchText(compUrl), fetchText(matchesUrl)
   ]);
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
@@ -597,12 +597,9 @@ const fetchHllRecords = async steamId => {
     compStats.losses = compStats.matches - compStats.wins;
   }
   if (kills === null && deaths === null && totalMatches === null) throw new Error("HLLRecords-Profil ohne verwertbare Statistiken");
-  if (!compRows.length) {
-    const title = matchesHtml.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "(kein title)";
-    const rowCount = [...String(matchesHtml).matchAll(/<tr\b/gi)].length;
-    const body = htmlToText(matchesHtml).slice(0, 320);
-    throw new Error("HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=" + matchesUrl + "; title=" + title + "; html=" + matchesHtml.length + "; tr=" + rowCount + "; body=" + body);
-  }
+  // Match archive parsing is best-effort; do not discard valid lifetime
+  // Comp metrics when HLLRecords returns a text-rendered archive.
+
   return {
     provider: "hllrecords", url, fetchedAt: now, totalMatches, winRate,
     kills, deaths, kdr, kpm, dpm, teamKills, level: null, hours: playtimeHours,
