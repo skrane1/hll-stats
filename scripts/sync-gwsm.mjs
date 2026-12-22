@@ -572,7 +572,7 @@ const fetchHllRecords = async steamId => {
     const bodyText = htmlToText(matchesHtml);
     const matchUrls = compText.split("](").map(part => part.split(")")[0]).filter(value => value.includes("hllrecords.com/matches/") || value.startsWith("/matches/")).map(value => value.startsWith("/") ? "https://hllrecords.com" + value : value);
     const firstMatchText = matchUrls[0] ? await fetchText(matchUrls[0]) : "";
-    console.log("[COMP DEBUG]", JSON.stringify({ steamId, matchUrls: matchUrls.slice(0, 10), firstMatchText: firstMatchText.slice(0, 9000), compTextLength: compText.length, archiveText: compText.slice(Math.max(0, compText.toLowerCase().indexOf("match archive") - 500), compText.toLowerCase().indexOf("match archive") + 7000), htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length, bodyText: bodyText.slice(0, 5000), htmlStart: matchesHtml.slice(0, 2500) }));
+    const playerIndex = firstMatchText.indexOf(steamId); console.log("[COMP DEBUG]", JSON.stringify({ steamId, matchUrls: matchUrls.slice(0, 10), playerRow: playerIndex >= 0 ? firstMatchText.slice(Math.max(0, playerIndex - 500), playerIndex + 1800) : "PLAYER_NOT_IN_FIRST_MATCH", compTextLength: compText.length, htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length }));
   }
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
