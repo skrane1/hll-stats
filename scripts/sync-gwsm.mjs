@@ -567,9 +567,9 @@ const fetchHllRecords = async steamId => {
   ]);
   const matchesHtml = archiveSnapshots[0]?.html || "";
   if (process.env.DEBUG_COMP === "1" && steamId === "76561198140989441") {
-    const rowCount = [...matchesHtml.matchAll(/<tr\\b/gi)].length;
-    const linkCount = [...matchesHtml.matchAll(/href=["'][^"']*\\/matches\\//gi)].length;
-    const bodyText = matchesHtml.replace(/<script[\\s\\S]*?<\\/script>/gi, " ").replace(/<style[\\s\\S]*?<\\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\\s+/g, " ").trim();
+    const rowCount = matchesHtml.split("<tr").length - 1;
+    const linkCount = matchesHtml.split("/matches/").length - 1;
+    const bodyText = htmlToText(matchesHtml);
     console.log("[COMP DEBUG]", JSON.stringify({ steamId, htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length, bodyText: bodyText.slice(0, 5000), htmlStart: matchesHtml.slice(0, 2500) }));
   }
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
