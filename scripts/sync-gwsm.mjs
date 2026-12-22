@@ -562,9 +562,10 @@ const parseCompMatches = html => {
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
   const compUrl = url + "?comp=only";
-  const [normalText, compText, archiveSnapshots] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchBrowserText(compUrl, steamId, ["__HTML__"])
+  const [normalText, compText] = await Promise.all([
+    fetchText(url), fetchText(compUrl)
   ]);
+  const archiveSnapshots = [];
   const matchesHtml = archiveSnapshots[0]?.html || "";
   if (process.env.DEBUG_COMP === "1" && steamId === "76561198140989441") {
     const rowCount = matchesHtml.split("<tr").length - 1;
