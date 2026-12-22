@@ -570,7 +570,7 @@ const fetchHllRecords = async steamId => {
     const rowCount = matchesHtml.split("<tr").length - 1;
     const linkCount = matchesHtml.split("/matches/").length - 1;
     const bodyText = htmlToText(matchesHtml);
-    console.log("[COMP DEBUG]", JSON.stringify({ steamId, htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length, bodyText: bodyText.slice(0, 5000), htmlStart: matchesHtml.slice(0, 2500) }));
+    console.log("[COMP DEBUG]", JSON.stringify({ steamId, compTextLength: compText.length, archiveText: compText.slice(Math.max(0, compText.toLowerCase().indexOf("match archive") - 500), compText.toLowerCase().indexOf("match archive") + 7000), htmlLength: matchesHtml.length, rowCount, linkCount, compRows: parseCompMatches(matchesHtml).length, bodyText: bodyText.slice(0, 5000), htmlStart: matchesHtml.slice(0, 2500) }));
   }
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
 
