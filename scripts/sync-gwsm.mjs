@@ -560,9 +560,8 @@ const parseCompMatches = html => {
 const fetchHllRecords = async steamId => {
   const url = "https://hllrecords.com/profiles/" + steamId;
   const compUrl = url + "?comp=only";
-  const matchesUrl = url + "/matches?comp=only";
   const [normalText, compText, archiveSnapshots] = await Promise.all([
-    fetchText(url), fetchText(compUrl), fetchBrowserText(matchesUrl, steamId, ["__HTML__"])
+    fetchText(url), fetchText(compUrl), fetchBrowserText(compUrl, steamId, ["__HTML__"])
   ]);
   const matchesHtml = archiveSnapshots[0]?.html || "";
   if (/player not found|profile not found|page not found|404 not found/i.test(normalText)) throw new Error("Spielerprofil nicht gefunden");
