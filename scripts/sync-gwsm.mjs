@@ -64,7 +64,7 @@ const fetchText = async url => {
   };
 
   try {
-    const response = await fetch(url, { headers, redirect: "follow" });
+    const response = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(12000) });
     if (response.ok) return htmlToText(await response.text());
     if (![403, 429, 451, 500, 502, 503, 504].includes(response.status)) {
       throw new Error("HTTP " + response.status);
@@ -78,7 +78,8 @@ const fetchText = async url => {
   const proxyUrl = "https://r.jina.ai/http://" + url.replace(/^https?:\/\//, "");
   const proxyResponse = await fetch(proxyUrl, {
     headers: { "User-Agent": "GWSM-HLL-Stats/2.0" },
-    redirect: "follow"
+    redirect: "follow",
+    signal: AbortSignal.timeout(20000)
   });
   if (!proxyResponse.ok) throw new Error("HTTP " + proxyResponse.status);
   return htmlToText(await proxyResponse.text());
