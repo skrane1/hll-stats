@@ -173,6 +173,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
 
     await new Promise(resolve => setTimeout(resolve, labels.includes("__HTML__") ? 1800 : 1200));
 
+    if (!labels.includes("__HTML__")) {
     await request("/session/" + sessionId + "/execute/sync", {
       method: "POST",
       body: JSON.stringify({
@@ -191,7 +192,8 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
       })
     });
 
-    await new Promise(resolve => setTimeout(resolve, 5000));
+    await new Promise(resolve => setTimeout(resolve, labels.includes("__HTML__") ? 1800 : 5000));
+    }
 
     const extracted = await request("/session/" + sessionId + "/execute/async", {
       method: "POST",
@@ -243,7 +245,7 @@ const fetchBrowserText = async (url, steamId, labels = []) => {
           };
 
           const snapshots = [capture()];
-          const tabNames = ['Games','Career','Kills','Other'];
+          const tabNames = labels.includes("__HTML__") ? [] : ['Games','Career','Kills','Other'];
 
           for (const tabName of tabNames) {
             const tab = [...document.querySelectorAll('button,a,[role="tab"]')]
