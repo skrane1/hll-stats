@@ -33,8 +33,6 @@ jobs:
           chromeapp: google-chrome-stable
 
       - name: Sync GWSM stats
-        env:
-          DEBUG_COMP: '1'
         run: node scripts/sync-gwsm.mjs
 
       - name: Commit updated stats
