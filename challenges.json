@@ -10,6 +10,11 @@
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 2
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 1
       }
     ],
     "createdAt": "2026-12-20T20:04:11.246Z"
@@ -25,23 +30,13 @@
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 0
-      }
-    ],
-    "createdAt": "2026-12-20T20:04:00.221Z"
-  },
-  {
-    "id": "1574120153736810577",
-    "name": "MATO",
-    "description": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "category": "kettenblitz",
-    "categoryLabel": "KETTENBLITZ - Tötungen aus Fahrzeug",
-    "leaderboard": [
+      },
       {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
         "value": 0
       }
     ],
-    "createdAt": "2026-11-22T17:51:30.389Z"
+    "createdAt": "2026-12-20T20:04:00.221Z"
   }
 ]
