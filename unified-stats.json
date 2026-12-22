@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:03:39.784Z",
+  "updatedAt": "2026-12-22T17:12:57.829Z",
   "players": {
     "404": {
       "id": "404",
@@ -80,11 +80,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.32,
-        "deaths": 0.41,
-        "kd": 0.77,
-        "kpm": 0.32,
-        "dpm": 650,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -95,7 +95,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198025077857",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 18028,
@@ -111,11 +111,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.32,
-            "deaths": 0.41,
-            "kd": 0.77,
-            "kpm": 0.32,
-            "dpm": 650,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -123,10 +123,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -174,11 +174,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.59,
-        "deaths": 0.53,
-        "kd": 1.1,
-        "kpm": 0.59,
-        "dpm": 2751,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -189,7 +189,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198140989441",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 21,
           "winRate": null,
           "kills": 72746,
@@ -205,11 +205,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.59,
-            "deaths": 0.53,
-            "kd": 1.1,
-            "kpm": 0.59,
-            "dpm": 2751,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -217,10 +217,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -268,11 +268,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.3,
-        "deaths": 0.39,
-        "kd": 0.78,
-        "kpm": 0.3,
-        "dpm": 160,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -283,7 +283,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198143837048",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 5705,
@@ -299,11 +299,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.3,
-            "deaths": 0.39,
-            "kd": 0.78,
-            "kpm": 0.3,
-            "dpm": 160,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -311,10 +311,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -401,11 +401,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.45,
-        "deaths": 0.5,
-        "kd": 0.9,
-        "kpm": 0.45,
-        "dpm": 1826,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -416,7 +416,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199102486666",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 23337,
@@ -432,11 +432,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.45,
-            "deaths": 0.5,
-            "kd": 0.9,
-            "kpm": 0.45,
-            "dpm": 1826,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -444,10 +444,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -492,11 +492,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.06,
-        "deaths": 0.19,
-        "kd": 0.31,
-        "kpm": 0.06,
-        "dpm": 86,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -507,7 +507,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198834967317",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 22,
           "winRate": null,
           "kills": 14419,
@@ -523,11 +523,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.06,
-            "deaths": 0.19,
-            "kd": 0.31,
-            "kpm": 0.06,
-            "dpm": 86,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -535,10 +535,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -586,11 +586,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.39,
-        "deaths": 0.43,
-        "kd": 0.9,
-        "kpm": 0.39,
-        "dpm": 1244,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -601,7 +601,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198053767250",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 20,
           "winRate": null,
           "kills": 16128,
@@ -617,11 +617,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.39,
-            "deaths": 0.43,
-            "kd": 0.9,
-            "kpm": 0.39,
-            "dpm": 1244,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -629,10 +629,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -720,11 +720,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.39,
-        "deaths": 0.52,
-        "kd": 0.76,
-        "kpm": 0.39,
-        "dpm": 167,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -735,7 +735,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199121789698",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 5293,
@@ -751,11 +751,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.39,
-            "deaths": 0.52,
-            "kd": 0.76,
-            "kpm": 0.39,
-            "dpm": 167,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -763,10 +763,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -810,11 +810,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.38,
-        "deaths": 0.5,
-        "kd": 0.77,
-        "kpm": 0.38,
-        "dpm": 1338,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -825,7 +825,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198057529227",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 33541,
@@ -841,11 +841,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.38,
-            "deaths": 0.5,
-            "kd": 0.77,
-            "kpm": 0.38,
-            "dpm": 1338,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -853,10 +853,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -870,8 +870,8 @@
         "thanatos": 41,
         "Oppenheimer": 8,
         "headhunter": 0,
-        "kills": 16095,
-        "deaths": 18138,
+        "kills": 16117,
+        "deaths": 18145,
         "kd": 0.89,
         "kpm": 0.3,
         "dpm": 0.34,
@@ -880,7 +880,7 @@
         "matches": null,
         "playtimeHours": null,
         "winrate": null,
-        "teamKills": 659,
+        "teamKills": 660,
         "headshots": null,
         "vehicleDestroyed": null,
         "tanksDestroyed": null,
@@ -895,885 +895,57 @@
         }
       },
       "compStats": {
-        "matches": 46,
-        "wins": 18,
-        "losses": 28,
-        "winrate": 39.13,
-        "kills": 981,
-        "deaths": 1745,
-        "kd": 0.56,
-        "kpm": 0.46,
-        "dpm": 0.51,
-        "elo": 2059,
-        "infantryKillElo": 1413
+        "matches": 0,
+        "wins": null,
+        "losses": null,
+        "winrate": null,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
+        "elo": null,
+        "infantryKillElo": null,
+        "duelStrength": null,
+        "scorePerMin": null
       },
-      "matches": [
-        {
-          "id": "lemming-vs-buckle-81",
-          "startAt": "2026-11-30T19:01:15.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Win 4 – 1",
-          "kd": 0.74,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "sandpiper-vs-belfry-60",
-          "startAt": "2026-11-15T19:11:05.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Win 2 – 3",
-          "kd": 0,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "starfish-vs-slug-47",
-          "startAt": "2026-10-06T18:31:34.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 0.7,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "canteen-vs-hatchet-54",
-          "startAt": "2026-10-05T18:00:55.000Z",
-          "map": "Omaha Beach Warfare",
-          "result": "Win 0 – 5",
-          "kd": 0.68,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "rocket-vs-wombat-37",
-          "startAt": "2026-09-15T18:32:26.000Z",
-          "map": "Carentan Warfare",
-          "result": "Win 1 – 4",
-          "kd": 0.6,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "harp-vs-oar-44",
-          "startAt": "2026-09-07T18:00:21.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Win 3 – 2",
-          "kd": 0.61,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "calf-vs-curtain-7",
-          "startAt": "2026-07-12T18:05:17.000Z",
-          "map": "Carentan Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.41,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "tuna-vs-bailiff-93",
-          "startAt": "2026-06-21T18:09:09.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Win 4 – 1",
-          "kd": 0.56,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "drawer-vs-jackdaw-47",
-          "startAt": "2026-06-15T18:00:08.000Z",
-          "map": "Omaha Beach Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.68,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "cuckoo-vs-newt-61",
-          "startAt": "2026-05-17T18:07:06.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Loss 0 – 5",
-          "kd": 0.62,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "leopard-vs-millipede-81",
-          "startAt": "2026-05-11T18:11:15.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 1 – 4",
-          "kd": 0.52,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "rat-vs-stingray-90",
-          "startAt": "2026-05-10T18:12:04.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 5 – 0",
-          "kd": 1.13,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "eel-vs-wolf-84",
-          "startAt": "2026-03-29T18:34:41.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 5 – 0",
-          "kd": 0.95,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "gecko-vs-viaduct-76",
-          "startAt": "2026-03-20T20:00:04.000Z",
-          "map": "Carentan Skirmish",
-          "result": "Loss 1 – 0",
-          "kd": 1.25,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "nightingale-vs-cloak-68",
-          "startAt": "2026-03-20T19:21:27.000Z",
-          "map": "Carentan Skirmish",
-          "result": "Win 1 – 0",
-          "kd": 2,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "husky-vs-clownfish-30",
-          "startAt": "2026-03-15T19:05:36.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 1 – 4",
-          "kd": 0.35,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "lantern-vs-leopard-32",
-          "startAt": "2026-03-03T19:32:37.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Win 0 – 5",
-          "kd": 0.59,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "cap-vs-sparrow-47",
-          "startAt": "2026-03-01T19:15:45.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.68,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "wagtail-vs-kitten-22",
-          "startAt": "2026-02-20T19:41:47.000Z",
-          "map": "Driel Warfare",
-          "result": "Loss 5 – 0",
-          "kd": 0.86,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "quail-vs-violin-11",
-          "startAt": "2026-02-15T19:33:04.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 1.17,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "mussel-vs-piston-1",
-          "startAt": "2026-02-06T21:01:23.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 0 – 5",
-          "kd": 1.15,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "spire-vs-heron-49",
-          "startAt": "2026-02-06T19:16:35.000Z",
-          "map": "Driel Warfare",
-          "result": "Loss 5 – 0",
-          "kd": 1.03,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "helm-vs-minnow-54",
-          "startAt": "2026-02-01T19:17:51.000Z",
-          "map": "Hill 400 Warfare",
-          "result": "Loss 4 – 1",
-          "kd": 0.53,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "slug-vs-ibex-99",
-          "startAt": "2026-01-27T19:32:03.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 0.6,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "snipe-vs-maple-36",
-          "startAt": "2026-01-20T19:35:40.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 4 – 1",
-          "kd": 0.66,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "windmill-vs-manta-9",
-          "startAt": "2026-01-19T19:01:10.000Z",
-          "map": "Carentan Warfare",
-          "result": "Win 3 – 2",
-          "kd": 0.36,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "oar-vs-lens-51",
-          "startAt": "2026-01-18T19:12:36.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 5 – 0",
-          "kd": 0.36,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "lever-vs-castle-49",
-          "startAt": "2026-01-13T19:31:15.000Z",
-          "map": "Carentan Warfare",
-          "result": "Win 2 – 3",
-          "kd": 0.77,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "pipit-vs-baton-45",
-          "startAt": "2026-01-06T19:33:14.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Win 2 – 3",
-          "kd": 0.82,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "millstone-vs-kettle-35",
-          "startAt": "2025-12-14T19:07:10.000Z",
-          "map": "Remagen Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 0.63,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "parsnip-vs-loon-1",
-          "startAt": "2025-11-18T19:31:58.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Win 3 – 2",
-          "kd": 0.42,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "minnow-vs-badge-3",
-          "startAt": "2025-11-04T19:32:22.000Z",
-          "map": "Carentan Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 0.56,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "barge-vs-shaft-76",
-          "startAt": "2025-10-28T19:32:06.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.47,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "yoke-vs-possum-1",
-          "startAt": "2025-10-17T19:20:20.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Loss 1 – 4",
-          "kd": 0.41,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "capybara-vs-gyroscope-35",
-          "startAt": "2025-10-17T18:18:40.000Z",
-          "map": "Stalingrad Warfare",
-          "result": "Win 0 – 5",
-          "kd": 0.19,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "spark-vs-cormorant-24",
-          "startAt": "2025-10-03T19:47:59.000Z",
-          "map": "Carentan Warfare",
-          "result": "Loss 0 – 5",
-          "kd": 0.33,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "jaguar-vs-gable-32",
-          "startAt": "2025-10-03T18:26:04.000Z",
-          "map": "Driel Warfare",
-          "result": "Win 0 – 5",
-          "kd": 0.38,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "trowel-vs-berry-81",
-          "startAt": "2025-09-12T20:03:12.000Z",
-          "map": "St. Mere Eglise Warfare",
-          "result": "Loss 0 – 5",
-          "kd": 0.28,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "coyote-vs-mayfly-82",
-          "startAt": "2025-09-12T18:17:21.000Z",
-          "map": "Driel Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.37,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "moth-vs-spider-91",
-          "startAt": "2025-06-13T18:16:12.000Z",
-          "map": "Carentan Warfare",
-          "result": "Loss 2 – 3",
-          "kd": 0.42,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "kennel-vs-wing-80",
-          "startAt": "2025-06-06T20:03:29.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Loss 3 – 2",
-          "kd": 0.39,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "cricket-vs-padlock-44",
-          "startAt": "2025-06-06T18:16:50.000Z",
-          "map": "Utah Beach Warfare",
-          "result": "Win 3 – 2",
-          "kd": 0.19,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "earthworm-vs-shrike-98",
-          "startAt": "2025-05-30T20:01:11.000Z",
-          "map": "Stalingrad Off. GER",
-          "result": "Loss 2 – 3",
-          "kd": 0.49,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "spool-vs-ghost-56",
-          "startAt": "2025-05-30T18:17:28.000Z",
-          "map": "Stalingrad Off. GER",
-          "result": "Win 1 – 4",
-          "kd": 0.52,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "wagtail-vs-socket-20",
-          "startAt": "2025-05-02T19:25:17.000Z",
-          "map": "Carentan Warfare",
-          "result": "Win 3 – 2",
-          "kd": 0.19,
-          "comp": true,
-          "source": "hllrecords"
-        },
-        {
-          "id": "kingfisher-vs-hyena-35",
-          "startAt": "2025-05-02T18:16:01.000Z",
-          "map": "St. Marie Du Mont Warfare",
-          "result": "Win 0 – 5",
-          "kd": 0.21,
-          "comp": true,
-          "source": "hllrecords"
-        }
-      ],
+      "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-22T17:03:39.784Z",
+        "_lastRefresh": "2026-12-22T17:12:57.829Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
-          "fetchedAt": "2026-12-21T20:42:56.797Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
-          "kills": 16095,
-          "deaths": 18138,
+          "kills": 16117,
+          "deaths": 18145,
           "kdr": 0.89,
           "kpm": 0.3,
           "dpm": 0.34,
-          "teamKills": 659,
+          "teamKills": 660,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Profil ohne verwertbare Statistiken",
-          "lastFailedAt": "2026-12-22T17:03:39.784Z",
           "compStats": {
-            "matches": 46,
-            "wins": 18,
-            "losses": 28,
-            "winrate": 39.13,
-            "kills": 981,
-            "deaths": 1745,
-            "kd": 0.56,
-            "kpm": 0.46,
-            "dpm": 0.51,
-            "elo": 2059,
-            "infantryKillElo": 1413
+            "matches": 0,
+            "wins": null,
+            "losses": null,
+            "winrate": null,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
+            "elo": null,
+            "infantryKillElo": null,
+            "duelStrength": null,
+            "scorePerMin": null
           },
-          "compMatches": [
-            {
-              "id": "lemming-vs-buckle-81",
-              "startAt": "2026-11-30T19:01:15.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Win 4 – 1",
-              "kd": 0.74,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "sandpiper-vs-belfry-60",
-              "startAt": "2026-11-15T19:11:05.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Win 2 – 3",
-              "kd": 0,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "starfish-vs-slug-47",
-              "startAt": "2026-10-06T18:31:34.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 0.7,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "canteen-vs-hatchet-54",
-              "startAt": "2026-10-05T18:00:55.000Z",
-              "map": "Omaha Beach Warfare",
-              "result": "Win 0 – 5",
-              "kd": 0.68,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "rocket-vs-wombat-37",
-              "startAt": "2026-09-15T18:32:26.000Z",
-              "map": "Carentan Warfare",
-              "result": "Win 1 – 4",
-              "kd": 0.6,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "harp-vs-oar-44",
-              "startAt": "2026-09-07T18:00:21.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Win 3 – 2",
-              "kd": 0.61,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "calf-vs-curtain-7",
-              "startAt": "2026-07-12T18:05:17.000Z",
-              "map": "Carentan Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.41,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "tuna-vs-bailiff-93",
-              "startAt": "2026-06-21T18:09:09.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Win 4 – 1",
-              "kd": 0.56,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "drawer-vs-jackdaw-47",
-              "startAt": "2026-06-15T18:00:08.000Z",
-              "map": "Omaha Beach Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.68,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "cuckoo-vs-newt-61",
-              "startAt": "2026-05-17T18:07:06.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Loss 0 – 5",
-              "kd": 0.62,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "leopard-vs-millipede-81",
-              "startAt": "2026-05-11T18:11:15.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 1 – 4",
-              "kd": 0.52,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "rat-vs-stingray-90",
-              "startAt": "2026-05-10T18:12:04.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 5 – 0",
-              "kd": 1.13,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "eel-vs-wolf-84",
-              "startAt": "2026-03-29T18:34:41.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 5 – 0",
-              "kd": 0.95,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "gecko-vs-viaduct-76",
-              "startAt": "2026-03-20T20:00:04.000Z",
-              "map": "Carentan Skirmish",
-              "result": "Loss 1 – 0",
-              "kd": 1.25,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "nightingale-vs-cloak-68",
-              "startAt": "2026-03-20T19:21:27.000Z",
-              "map": "Carentan Skirmish",
-              "result": "Win 1 – 0",
-              "kd": 2,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "husky-vs-clownfish-30",
-              "startAt": "2026-03-15T19:05:36.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 1 – 4",
-              "kd": 0.35,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "lantern-vs-leopard-32",
-              "startAt": "2026-03-03T19:32:37.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Win 0 – 5",
-              "kd": 0.59,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "cap-vs-sparrow-47",
-              "startAt": "2026-03-01T19:15:45.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.68,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "wagtail-vs-kitten-22",
-              "startAt": "2026-02-20T19:41:47.000Z",
-              "map": "Driel Warfare",
-              "result": "Loss 5 – 0",
-              "kd": 0.86,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "quail-vs-violin-11",
-              "startAt": "2026-02-15T19:33:04.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 1.17,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "mussel-vs-piston-1",
-              "startAt": "2026-02-06T21:01:23.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 0 – 5",
-              "kd": 1.15,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "spire-vs-heron-49",
-              "startAt": "2026-02-06T19:16:35.000Z",
-              "map": "Driel Warfare",
-              "result": "Loss 5 – 0",
-              "kd": 1.03,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "helm-vs-minnow-54",
-              "startAt": "2026-02-01T19:17:51.000Z",
-              "map": "Hill 400 Warfare",
-              "result": "Loss 4 – 1",
-              "kd": 0.53,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "slug-vs-ibex-99",
-              "startAt": "2026-01-27T19:32:03.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 0.6,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "snipe-vs-maple-36",
-              "startAt": "2026-01-20T19:35:40.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 4 – 1",
-              "kd": 0.66,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "windmill-vs-manta-9",
-              "startAt": "2026-01-19T19:01:10.000Z",
-              "map": "Carentan Warfare",
-              "result": "Win 3 – 2",
-              "kd": 0.36,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "oar-vs-lens-51",
-              "startAt": "2026-01-18T19:12:36.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 5 – 0",
-              "kd": 0.36,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "lever-vs-castle-49",
-              "startAt": "2026-01-13T19:31:15.000Z",
-              "map": "Carentan Warfare",
-              "result": "Win 2 – 3",
-              "kd": 0.77,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "pipit-vs-baton-45",
-              "startAt": "2026-01-06T19:33:14.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Win 2 – 3",
-              "kd": 0.82,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "millstone-vs-kettle-35",
-              "startAt": "2025-12-14T19:07:10.000Z",
-              "map": "Remagen Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 0.63,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "parsnip-vs-loon-1",
-              "startAt": "2025-11-18T19:31:58.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Win 3 – 2",
-              "kd": 0.42,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "minnow-vs-badge-3",
-              "startAt": "2025-11-04T19:32:22.000Z",
-              "map": "Carentan Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 0.56,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "barge-vs-shaft-76",
-              "startAt": "2025-10-28T19:32:06.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.47,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "yoke-vs-possum-1",
-              "startAt": "2025-10-17T19:20:20.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Loss 1 – 4",
-              "kd": 0.41,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "capybara-vs-gyroscope-35",
-              "startAt": "2025-10-17T18:18:40.000Z",
-              "map": "Stalingrad Warfare",
-              "result": "Win 0 – 5",
-              "kd": 0.19,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "spark-vs-cormorant-24",
-              "startAt": "2025-10-03T19:47:59.000Z",
-              "map": "Carentan Warfare",
-              "result": "Loss 0 – 5",
-              "kd": 0.33,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "jaguar-vs-gable-32",
-              "startAt": "2025-10-03T18:26:04.000Z",
-              "map": "Driel Warfare",
-              "result": "Win 0 – 5",
-              "kd": 0.38,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "trowel-vs-berry-81",
-              "startAt": "2025-09-12T20:03:12.000Z",
-              "map": "St. Mere Eglise Warfare",
-              "result": "Loss 0 – 5",
-              "kd": 0.28,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "coyote-vs-mayfly-82",
-              "startAt": "2025-09-12T18:17:21.000Z",
-              "map": "Driel Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.37,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "moth-vs-spider-91",
-              "startAt": "2025-06-13T18:16:12.000Z",
-              "map": "Carentan Warfare",
-              "result": "Loss 2 – 3",
-              "kd": 0.42,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "kennel-vs-wing-80",
-              "startAt": "2025-06-06T20:03:29.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Loss 3 – 2",
-              "kd": 0.39,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "cricket-vs-padlock-44",
-              "startAt": "2025-06-06T18:16:50.000Z",
-              "map": "Utah Beach Warfare",
-              "result": "Win 3 – 2",
-              "kd": 0.19,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "earthworm-vs-shrike-98",
-              "startAt": "2025-05-30T20:01:11.000Z",
-              "map": "Stalingrad Off. GER",
-              "result": "Loss 2 – 3",
-              "kd": 0.49,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "spool-vs-ghost-56",
-              "startAt": "2025-05-30T18:17:28.000Z",
-              "map": "Stalingrad Off. GER",
-              "result": "Win 1 – 4",
-              "kd": 0.52,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "wagtail-vs-socket-20",
-              "startAt": "2025-05-02T19:25:17.000Z",
-              "map": "Carentan Warfare",
-              "result": "Win 3 – 2",
-              "kd": 0.19,
-              "comp": true,
-              "source": "hllrecords"
-            },
-            {
-              "id": "kingfisher-vs-hyena-35",
-              "startAt": "2025-05-02T18:16:01.000Z",
-              "map": "St. Marie Du Mont Warfare",
-              "result": "Win 0 – 5",
-              "kd": 0.21,
-              "comp": true,
-              "source": "hllrecords"
-            }
-          ]
+          "compMatches": []
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -1820,11 +992,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.48,
-        "deaths": 0.62,
-        "kd": 0.78,
-        "kpm": 0.48,
-        "dpm": 3412,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -1835,7 +1007,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199550212124",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 22,
           "winRate": null,
           "kills": 31427,
@@ -1851,11 +1023,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.48,
-            "deaths": 0.62,
-            "kd": 0.78,
-            "kpm": 0.48,
-            "dpm": 3412,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -1863,10 +1035,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -1904,11 +1076,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.32,
-        "deaths": 0.64,
-        "kd": 0.5,
-        "kpm": 0.32,
-        "dpm": 56,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -1919,7 +1091,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199825097485",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 6,
           "winRate": null,
           "kills": 5851,
@@ -1935,11 +1107,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.32,
-            "deaths": 0.64,
-            "kd": 0.5,
-            "kpm": 0.32,
-            "dpm": 56,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -1947,10 +1119,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -1988,11 +1160,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.17,
-        "deaths": 0.38,
-        "kd": 0.43,
-        "kpm": 0.17,
-        "dpm": 23,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -2003,7 +1175,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198077776075",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 4327,
@@ -2019,11 +1191,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.17,
-            "deaths": 0.38,
-            "kd": 0.43,
-            "kpm": 0.17,
-            "dpm": 23,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -2031,10 +1203,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -2072,11 +1244,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.26,
-        "deaths": 0.65,
-        "kd": 0.41,
-        "kpm": 0.26,
-        "dpm": 208,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -2087,7 +1259,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198144102997",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": 22,
           "winRate": null,
           "kills": 93786,
@@ -2103,11 +1275,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.26,
-            "deaths": 0.65,
-            "kd": 0.41,
-            "kpm": 0.26,
-            "dpm": 208,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -2115,10 +1287,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -2199,11 +1371,11 @@
         "wins": null,
         "losses": null,
         "winrate": null,
-        "kills": 0.33,
-        "deaths": 0.5,
-        "kd": 0.66,
-        "kpm": 0.33,
-        "dpm": 3634,
+        "kills": null,
+        "deaths": null,
+        "kd": null,
+        "kpm": null,
+        "dpm": null,
         "elo": null,
         "infantryKillElo": null,
         "duelStrength": null,
@@ -2214,7 +1386,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561197988287619",
-          "fetchedAt": "2026-12-22T17:03:39.784Z",
+          "fetchedAt": "2026-12-22T17:12:57.829Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 23317,
@@ -2230,11 +1402,11 @@
             "wins": null,
             "losses": null,
             "winrate": null,
-            "kills": 0.33,
-            "deaths": 0.5,
-            "kd": 0.66,
-            "kpm": 0.33,
-            "dpm": 3634,
+            "kills": null,
+            "deaths": null,
+            "kd": null,
+            "kpm": null,
+            "dpm": null,
             "elo": null,
             "infantryKillElo": null,
             "duelStrength": null,
@@ -2242,10 +1414,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-22T17:03:39.784Z"
+        "_lastRefresh": "2026-12-22T17:12:57.829Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T17:03:39.784Z"
+      "updatedAt": "2026-12-22T17:12:57.829Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
