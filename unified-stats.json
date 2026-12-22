@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:32:03.883Z",
+  "updatedAt": "2026-12-22T10:40:53.575Z",
   "players": {
     "404": {
       "id": "404",
@@ -92,13 +92,13 @@
           "teamKills": 763,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198025077857/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: e323a5025070e565fcbc0233610ce3fe",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198025077857/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 5aa8fe88e01a0400d3994148d3207153",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -158,13 +158,13 @@
           "teamKills": 1450,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198140989441/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: e1f85690697e877b2d024df43b1a8cc0",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198140989441/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: c5815ebc80e17c29481d30768dae6f6d",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -224,13 +224,13 @@
           "teamKills": 71,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198143837048/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 5b0b2fe11966ee2029ddb2a11d89d0cc",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198143837048/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: d7f923ff332b6ca0d52649b335963839",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -329,13 +329,13 @@
           "teamKills": 597,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199102486666/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: f80263961ec0cb8b693330e56e03b6ec",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199102486666/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 3e02f71c287617c7f420dd28cb4b06fc",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -392,13 +392,13 @@
           "teamKills": 516,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198834967317/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 5ca95b00f3e03f15b381b14a6f68d33d",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198834967317/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 2332a9ed8c9f871df4d6b94ed30d5c20",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -458,13 +458,13 @@
           "teamKills": 231,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198053767250/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 3a8499fdff9c2f575d31d758debd496c",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198053767250/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 5978ea1df789d8ef21eeb4820426c5f0",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -564,13 +564,13 @@
           "teamKills": 44,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199121789698/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 1f7702c1c6edf801a55642b58b7a32fc",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199121789698/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: e53937926c4b61b36b084b5d43b5d7ce",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -626,13 +626,13 @@
           "teamKills": 856,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198057529227/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: f634c7fdc757694cdf6d422edc840e95",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198057529227/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: c2b8519398a8289216dde1a0f6877934",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -1100,7 +1100,7 @@
         }
       ],
       "external": {
-        "_lastRefresh": "2026-12-22T03:32:03.883Z",
+        "_lastRefresh": "2026-12-22T10:40:53.575Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -1115,8 +1115,8 @@
           "teamKills": 659,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199100319875/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 99bbabc98a81f1e44d568a4e8ca87bb5",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z",
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199100319875/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 7d2467a9fe8c7226288a2960003d860a",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z",
           "compStats": {
             "matches": 46,
             "wins": 18,
@@ -1549,7 +1549,7 @@
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -1608,13 +1608,13 @@
           "teamKills": 485,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199550212124/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 3c5f4483e0d133ea1303a4bb199ef923",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199550212124/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 720d93bb52e8e5b19e3c6ad83f76ba33",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -1664,13 +1664,13 @@
           "teamKills": 164,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199825097485/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 5172e108df8c5cfdc2f5e7c9e9042172",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561199825097485/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: a785546fae52e855aa0e34f48a4bc83b",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -1720,13 +1720,13 @@
           "teamKills": 261,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198077776075/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 3ad304b491536ea113705f5ba81a8d5d",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198077776075/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: f46708e6b92fef6b41bef5039883936f",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -1776,13 +1776,13 @@
           "teamKills": 3177,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198144102997/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: 020f9af3fbcc2b2c0028c6908dd028c7",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561198144102997/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: 0e5b338d3ed0c5b3817915cb8ce4235c",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1875,13 +1875,13 @@
           "teamKills": 249,
           "level": null,
           "hours": null,
-          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561197988287619/matches?comp=only; title=403 Forbidden; html=1142; tr=0; body=403 Forbidden Request ID: e95a388867e70e9c59ff0b843155ed05",
-          "lastFailedAt": "2026-12-22T03:32:03.883Z"
+          "lastError": "HLLRecords-Comp-Abfrage ohne Match-Zeilen; url=https://hllrecords.com/profiles/76561197988287619/matches?comp=only; title=Establishing a secure connection ...; html=2150; tr=0; body=Establishing a secure connection ... Submitting... Please enable JavaScript to continue. Request ID: d53406a063a76ecc5716d019854ac8d4",
+          "lastFailedAt": "2026-12-22T10:40:53.575Z"
         },
-        "_lastRefresh": "2026-12-22T03:32:03.883Z"
+        "_lastRefresh": "2026-12-22T10:40:53.575Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-22T03:32:03.883Z"
+      "updatedAt": "2026-12-22T10:40:53.575Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
