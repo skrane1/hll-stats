@@ -3098,6 +3098,13 @@
       "username": "GWSM | Mark",
       "value": 3,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-23T19:53:53.265Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 1,
+      "source": "ocr"
     }
   ],
   "alchemist": [
