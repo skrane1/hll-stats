@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:51:12.026Z",
+  "updatedAt": "2026-12-24T15:08:58.399Z",
   "players": {
     "404": {
       "id": "404",
@@ -95,7 +95,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198025077857",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": 23,
           "winRate": null,
           "kills": 18057,
@@ -123,10 +123,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -152,7 +152,7 @@
         "dpm": 0.35,
         "wins": null,
         "losses": null,
-        "matches": 23,
+        "matches": null,
         "playtimeHours": null,
         "winrate": null,
         "teamKills": 1451,
@@ -189,8 +189,8 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198140989441",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
-          "totalMatches": 23,
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
+          "totalMatches": null,
           "winRate": null,
           "kills": 72880,
           "deaths": 42810,
@@ -217,10 +217,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -246,7 +246,7 @@
         "dpm": 0.27,
         "wins": null,
         "losses": null,
-        "matches": null,
+        "matches": 21,
         "playtimeHours": null,
         "winrate": null,
         "teamKills": 74,
@@ -283,8 +283,8 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198143837048",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
-          "totalMatches": null,
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
+          "totalMatches": 21,
           "winRate": null,
           "kills": 5705,
           "deaths": 5492,
@@ -311,10 +311,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -372,9 +372,9 @@
         "sniperwizard": 435,
         "headhunter": 14,
         "officer-down": 13,
-        "kills": 23495,
-        "deaths": 16611,
-        "kd": 1.41,
+        "kills": 23533,
+        "deaths": 16631,
+        "kd": 1.42,
         "kpm": 0.47,
         "dpm": 0.33,
         "wins": null,
@@ -416,12 +416,12 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199102486666",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": null,
           "winRate": null,
-          "kills": 23495,
-          "deaths": 16611,
-          "kdr": 1.41,
+          "kills": 23533,
+          "deaths": 16631,
+          "kdr": 1.42,
           "kpm": 0.47,
           "dpm": 0.33,
           "teamKills": 605,
@@ -444,10 +444,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -463,14 +463,14 @@
         "alchemist": 5,
         "headhunter": 4,
         "officer-down": 6,
-        "kills": 14581,
-        "deaths": 14612,
+        "kills": 14598,
+        "deaths": 14632,
         "kd": 1,
         "kpm": 0.25,
         "dpm": 0.25,
         "wins": null,
         "losses": null,
-        "matches": 23,
+        "matches": null,
         "playtimeHours": null,
         "winrate": null,
         "teamKills": 516,
@@ -507,11 +507,11 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198834967317",
-          "fetchedAt": "2026-12-24T01:39:17.767Z",
-          "totalMatches": 23,
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
+          "totalMatches": null,
           "winRate": null,
-          "kills": 14581,
-          "deaths": 14612,
+          "kills": 14598,
+          "deaths": 14632,
           "kdr": 1,
           "kpm": 0.25,
           "dpm": 0.25,
@@ -533,14 +533,12 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": [],
-          "lastError": "HLLRecords-Profil ohne verwertbare Statistiken",
-          "lastFailedAt": "2026-12-24T07:51:12.026Z"
+          "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -603,7 +601,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198053767250",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 16324,
@@ -631,10 +629,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -700,7 +698,7 @@
         "dpm": 0.38,
         "wins": null,
         "losses": null,
-        "matches": 10,
+        "matches": null,
         "playtimeHours": null,
         "winrate": null,
         "teamKills": 44,
@@ -737,8 +735,8 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199121789698",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
-          "totalMatches": 10,
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
+          "totalMatches": null,
           "winRate": null,
           "kills": 5293,
           "deaths": 4362,
@@ -765,10 +763,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -783,8 +781,8 @@
         "garry-grounder": 7,
         "headhunter": 7,
         "officer-down": 13,
-        "kills": 33768,
-        "deaths": 23416,
+        "kills": 33804,
+        "deaths": 23442,
         "kd": 1.44,
         "kpm": 0.47,
         "dpm": 0.33,
@@ -827,11 +825,11 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198057529227",
-          "fetchedAt": "2026-12-24T01:39:17.767Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": null,
           "winRate": null,
-          "kills": 33768,
-          "deaths": 23416,
+          "kills": 33804,
+          "deaths": 23442,
           "kdr": 1.44,
           "kpm": 0.47,
           "dpm": 0.33,
@@ -853,14 +851,12 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": [],
-          "lastError": "HLLRecords-Profil ohne verwertbare Statistiken",
-          "lastFailedAt": "2026-12-24T07:51:12.026Z"
+          "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -915,11 +911,11 @@
       },
       "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-24T07:51:12.026Z",
+        "_lastRefresh": "2026-12-24T15:08:58.399Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
-          "fetchedAt": "2026-12-24T01:39:17.767Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 16117,
@@ -945,13 +941,11 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": [],
-          "lastError": "The operation was aborted due to timeout",
-          "lastFailedAt": "2026-12-24T07:51:12.026Z"
+          "compMatches": []
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -1013,7 +1007,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199550212124",
-          "fetchedAt": "2026-12-24T01:39:17.767Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": 23,
           "winRate": null,
           "kills": 31774,
@@ -1039,14 +1033,12 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": [],
-          "lastError": "HLLRecords-Profil ohne verwertbare Statistiken",
-          "lastFailedAt": "2026-12-24T07:51:12.026Z"
+          "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -1099,7 +1091,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199825097485",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": 6,
           "winRate": null,
           "kills": 5851,
@@ -1127,10 +1119,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -1183,7 +1175,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198077776075",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": null,
           "winRate": null,
           "kills": 4343,
@@ -1211,10 +1203,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -1267,7 +1259,7 @@
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561198144102997",
-          "fetchedAt": "2026-12-24T07:51:12.026Z",
+          "fetchedAt": "2026-12-24T15:08:58.399Z",
           "totalMatches": 23,
           "winRate": null,
           "kills": 94248,
@@ -1295,10 +1287,10 @@
           },
           "compMatches": []
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1421,13 +1413,13 @@
             "scorePerMin": null
           },
           "compMatches": [],
-          "lastError": "HLLRecords-Profil ohne verwertbare Statistiken",
-          "lastFailedAt": "2026-12-24T07:51:12.026Z"
+          "lastError": "HTTP 503",
+          "lastFailedAt": "2026-12-24T15:08:58.399Z"
         },
-        "_lastRefresh": "2026-12-24T07:51:12.026Z"
+        "_lastRefresh": "2026-12-24T15:08:58.399Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-24T07:51:12.026Z"
+      "updatedAt": "2026-12-24T15:08:58.399Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
