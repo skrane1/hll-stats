@@ -848,3 +848,41 @@ main:before{display:none}
 .player-mode-content.active{display:block}
 .player-mode-content[data-mode-content="comp"]{min-height:300px;padding:12px 0}
 .player-mode-content[data-mode-content="comp"] .stats-panel{margin:12px 0;border:1px solid #303632;background:linear-gradient(145deg,#141918,#0c1010)}
+
+
+/* Challenge medals and weekly evaluation */
+.challenge-awards-panel{overflow:hidden}
+.challenge-global-actions{display:flex;gap:10px;align-items:center}
+.challenge-mythos-summary{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.challenge-mythos-card,.challenge-gold-total{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--border);background:var(--panel2);min-height:64px}
+.challenge-medal-icon{font-size:25px;color:#d7b45b}
+.challenge-gold-total{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:170px}
+.challenge-gold-total b{font-size:22px;color:#d7b45b}
+.challenge-gold-total span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.challenge-list{display:grid;gap:16px}
+.challenge-card{border:1px solid var(--border);background:var(--panel);padding:18px}
+.challenge-card-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:16px}
+.challenge-card-head h3{margin:6px 0;font-size:19px}
+.challenge-card-meta{display:flex;flex-direction:column;gap:5px;text-align:right;color:var(--muted);font-size:11px}
+.challenge-thresholds{display:flex;align-items:end;gap:12px;flex-wrap:wrap;padding:14px;background:var(--panel3);border:1px solid var(--border);margin-bottom:14px}
+.threshold-field{display:flex;flex-direction:column;gap:6px;min-width:130px;flex:1}
+.threshold-field span{font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+.threshold-field input,.challenge-history-form input{background:#0b0f10;border:1px solid var(--border2);color:var(--text);padding:10px 11px;min-width:0;width:100%;font:inherit}
+.gold-field span{color:#d8b45d}.silver-field span{color:#c6cbd0}.bronze-field span{color:#bd8c63}
+.challenge-board-wrap{overflow-x:auto}
+.challenge-board{width:100%;border-collapse:collapse}
+.challenge-board th,.challenge-board td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;font-size:12px}
+.challenge-board th{color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.13em}
+.challenge-medal{display:inline-flex;padding:4px 8px;border:1px solid var(--border);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.challenge-medal.gold{color:#e1bd62;border-color:#80672d;background:#302817}
+.challenge-medal.silber{color:#d0d5da;border-color:#657078;background:#202629}
+.challenge-medal.bronze{color:#c89168;border-color:#79543b;background:#2c211b}
+.challenge-mythos-tag{display:inline-block;margin-left:5px;color:#d7b45b;font-size:9px;font-weight:800;letter-spacing:.08em}
+.challenge-history-add{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.challenge-history-add>b{font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.challenge-history-form{display:grid;grid-template-columns:1.2fr 1.2fr .8fr .9fr auto;gap:8px;margin-top:10px}
+.challenge-card-foot{font-size:10px;color:var(--muted);margin-top:12px}
+.challenge-export{margin-top:20px;padding:16px;border:1px solid var(--border);background:var(--panel3);display:grid;gap:12px}
+.challenge-discord-preview{white-space:pre-wrap;overflow:auto;max-height:300px;background:#080b0c;border:1px solid var(--border);padding:14px;color:var(--text);font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+#challenge-copy-export:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:760px){.challenge-card-head{flex-direction:column}.challenge-card-meta{text-align:left}.challenge-history-form{grid-template-columns:1fr 1fr}.challenge-thresholds{align-items:stretch}.challenge-global-actions{width:100%}}
