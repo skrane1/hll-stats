@@ -55,10 +55,15 @@
       "gold": 50,
       "silver": 25,
       "bronze": 10
+    },
+    "category:headhunter": {
+      "gold": 120,
+      "silver": 100,
+      "bronze": 80
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:14:23.733Z"
+  "updatedAt": "2026-12-25T21:14:47.582Z"
 }
