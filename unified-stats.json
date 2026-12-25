@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:40:12.342Z",
+  "updatedAt": "2026-12-25T06:57:36.348Z",
   "players": {
     "404": {
       "id": "404",
@@ -121,12 +121,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -215,12 +217,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -309,12 +313,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -442,12 +448,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -533,12 +541,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -627,12 +637,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -761,12 +773,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -851,12 +865,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -911,7 +927,7 @@
       },
       "matches": [],
       "external": {
-        "_lastRefresh": "2026-12-25T00:40:12.342Z",
+        "_lastRefresh": "2026-12-25T06:57:36.348Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -941,11 +957,13 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -1033,12 +1051,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -1117,12 +1137,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -1201,12 +1223,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -1285,12 +1309,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1412,12 +1438,14 @@
             "duelStrength": null,
             "scorePerMin": null
           },
-          "compMatches": []
+          "compMatches": [],
+          "lastError": "HTTP 401",
+          "lastFailedAt": "2026-12-25T06:57:36.348Z"
         },
-        "_lastRefresh": "2026-12-25T00:40:12.342Z"
+        "_lastRefresh": "2026-12-25T06:57:36.348Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2026-12-25T00:40:12.342Z"
+      "updatedAt": "2026-12-25T06:57:36.348Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",

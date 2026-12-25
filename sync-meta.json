@@ -35,6 +35,11 @@
   "duplicates": 0,
   "logs": [
     {
+      "time": "2026-12-25T06:57:36.348Z",
+      "level": "info",
+      "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 14 HLLRecords-Abfragen erfolgreich."
+    },
+    {
       "time": "2026-12-25T00:40:12.342Z",
       "level": "info",
       "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 14 HLLRecords-Abfragen erfolgreich."
@@ -276,11 +281,6 @@
     },
     {
       "time": "2026-12-18T19:33:57.234Z",
-      "level": "info",
-      "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 0 externe Spielerabfragen erfolgreich."
-    },
-    {
-      "time": "2026-12-18T14:59:27.696Z",
       "level": "info",
       "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 0 externe Spielerabfragen erfolgreich."
     }
