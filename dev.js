@@ -714,6 +714,25 @@ $("#challenge-list")?.addEventListener("click", async event => {
     setStatus(error.message, false);
   }
 });
+
+// Medal threshold cards live in #challenge-medal-settings, not #challenge-list.
+$("#challenge-medal-settings")?.addEventListener("click", async event => {
+  const button = event.target.closest("button.challenge-save-category");
+  if (!button) return;
+  const card = button.closest("[data-category-key]");
+  if (!card) return;
+  button.disabled = true;
+  const originalLabel = button.textContent;
+  button.textContent = "Speichert …";
+  try {
+    await saveChallengeLimits(card);
+  } catch (error) {
+    setStatus("Medaillenwerte konnten nicht gespeichert werden: " + error.message, false);
+  } finally {
+    button.disabled = false;
+    button.textContent = originalLabel;
+  }
+});
 $("#challenge-evaluate")?.addEventListener("click", async () => {
   try {
     if (!confirm("Aktuelle Challenge-Leaderboards für diese Woche auswerten und Gold-Auszeichnungen dauerhaft speichern?")) return;
