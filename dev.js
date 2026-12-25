@@ -482,8 +482,15 @@ async function evaluateChallengeWeek() {
 
 async function loadChallengeAwards() {
   challengeRows = await getJson("challenges.json", []);
-  challengeAwards = await getJson("challenge-awards.json", {
-    version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: []
+  // Challenge awards are persisted by the backend, not served from the static repository snapshot.
+  // Always reload the authoritative API value.
+  if (!API_BASE) throw new Error("Backend-Adresse fehlt in config.js.");
+  challengeAwards = await fetch(API_BASE + "/api/challenge-awards?t=" + Date.now(), {
+    cache: "no-store"
+  }).then(async response => {
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error || "HTTP " + response.status);
+    return data;
   });
   challengeAwards.settings ||= {};
   challengeAwards.goldHistory ||= [];
