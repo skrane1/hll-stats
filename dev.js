@@ -748,26 +748,23 @@ $("#player-username")?.addEventListener("keydown", event => {
 });
 $("#dev-search")?.addEventListener("input", renderPlayers);
 
-if ($("#admin-key")) $("#admin-key").value = GITHUB_TOKEN || ADMIN_KEY;
 if ($("#admin-key")) {
-  $("#admin-key").placeholder = "Admin-Key / GitHub-Token";
+  $("#admin-key").value = ADMIN_KEY;
+  $("#admin-key").placeholder = "Backend Admin-Key (GWSM_ADMIN_KEY)";
   $("#admin-key").addEventListener("change", async () => {
-    const value = $("#admin-key").value.trim();
-    if (/^(ghp_|github_pat_)/.test(value)) {
-      GITHUB_TOKEN = value;
-      sessionStorage.setItem("gwsm_github_token", value);
-      setStatus("GitHub-Zugriff wird geprüft …");
-      try {
-        await githubFile("players.json");
-        setStatus("GitHub verbunden – Spielerverwaltung aktiv");
-        await migrateLocalPlayers();
-        await load();
-      } catch (error) {
-        setStatus(`GitHub-Token ungültig: ${error.message}`, false);
-      }
-    } else {
-      ADMIN_KEY = value;
-      sessionStorage.setItem("gwsm_admin_key", value);
+    ADMIN_KEY = $("#admin-key").value.trim();
+    if (ADMIN_KEY) sessionStorage.setItem("gwsm_admin_key", ADMIN_KEY);
+    else sessionStorage.removeItem("gwsm_admin_key");
+    if (!ADMIN_KEY) {
+      setStatus("Bitte den Backend Admin-Key eingeben.", false);
+      return;
+    }
+    setStatus("Backend-Zugriff wird geprüft …");
+    try {
+      await apiJson(API_BASE + "/api/admin/challenge-awards");
+      setStatus("Backend verbunden – Medaillenwerte können gespeichert werden");
+    } catch (error) {
+      setStatus("Backend-Zugriff fehlgeschlagen: " + error.message, false);
     }
   });
 }
