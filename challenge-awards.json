@@ -40,10 +40,15 @@
       "gold": 50,
       "silver": 35,
       "bronze": 20
+    },
+    "category:thanatos": {
+      "gold": 80,
+      "silver": 60,
+      "bronze": 40
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:13:08.741Z"
+  "updatedAt": "2026-12-25T21:13:46.611Z"
 }
