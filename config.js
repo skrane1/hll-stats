@@ -1,4 +1,3 @@
 // GWSM Stats backend configuration.
-// Set this to the public URL where backend/server.js is running.
-// Keep GitHub tokens and other secrets out of this file.
-window.GWSM_STATS_API = "";
+// Public API URL; admin credentials stay in the Dev dashboard session.
+window.GWSM_STATS_API = "https://hll-stats-eight.vercel.app";
