@@ -10,10 +10,15 @@
       "gold": 20,
       "silver": 15,
       "bronze": 10
+    },
+    "category:you-shall-not-pass": {
+      "gold": 35,
+      "silver": 25,
+      "bronze": 15
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:05:11.351Z"
+  "updatedAt": "2026-12-25T21:11:41.209Z"
 }
