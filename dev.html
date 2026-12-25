@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GWSM Dev – HLL Stats</title>
-<link rel="stylesheet" href="./style.css?v=4">
+<link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
 <div id="dev-lock" class="dev-lock" style="display:grid !important;">
@@ -25,7 +25,8 @@
   <aside class="sidebar">
     <div class="brand"><div class="brand-mark">HLL</div><div><b>GWSM DEV</b><small>Stats Control Center</small></div></div>
     <nav>
-      <a class="nav active" href="./dev.html">⚙ <span>Stats Sync</span></a>
+      <button class="nav dev-tab active" data-dev-tab="players">♙ <span>Spielerverwaltung</span></button>
+      <button class="nav dev-tab" data-dev-tab="challenges">🏅 <span>Challenge-Auswertung</span></button>
       <a class="nav" href="./index.html">↗ <span>Öffentliche Seite</span></a>
     </nav>
     <div class="sidebar-bottom"><span class="status-dot"></span><span id="dev-status">Bereit</span></div>
@@ -67,6 +68,7 @@
       </article>
     </section>
 
+    <div class="dev-tab-panel active" data-dev-panel="players">
     <section class="section dev-panel">
       <div class="section-head">
         <div><h2>Spielerverwaltung</h2><div class="muted">GWSM-Spieler zentral verwalten. Die automatische Synchronisierung läuft serverlos über GitHub Actions.</div></div>
@@ -98,6 +100,8 @@
       <div id="dev-players"></div>
     </section>
 
+    </div>
+    <div class="dev-tab-panel" data-dev-panel="challenges">
     <section class="section dev-panel challenge-awards-panel">
       <div class="section-head">
         <div><h2>Challenge-Leaderboards & Medaillen</h2><div class="muted">Gold-, Silber- und Bronzegrenzen je Challenge. Gold wird dauerhaft protokolliert und zählt für den Mythos-Rang.</div></div>
@@ -106,7 +110,11 @@
         </div>
       </div>
       <div id="challenge-mythos-summary" class="challenge-mythos-summary"></div>
+      <h3 class="challenge-section-title">Laufende Challenges</h3>
       <div id="challenge-list" class="challenge-list"><div class="empty">Challenges werden geladen …</div></div>
+      <h3 class="challenge-section-title">Medaillenwerte für alle Kategorien</h3>
+      <p class="muted">Diese Grenzwerte gelten unabhängig davon, ob eine Challenge aktuell läuft. Aktive Challenges übernehmen automatisch die Werte ihrer Kategorie.</p>
+      <div id="challenge-medal-settings" class="challenge-medal-settings"></div>
       <div class="challenge-export">
         <div><b>Discord-Auswertung (Vorbereitung)</b><div class="muted">Erstellt einen gespeicherten Export für den späteren Bot-Anschluss. Der Discord-Bot wird dabei nicht verändert.</div></div>
         <pre id="challenge-discord-preview" class="challenge-discord-preview">Noch keine Wochenauswertung erstellt.</pre>
@@ -115,6 +123,7 @@
       <div class="muted admin-note">Zum Speichern ist derselbe GitHub-Token wie bei der Spielerverwaltung erforderlich. Historische Gold-Auszeichnungen können pro Challenge manuell nachgetragen werden.</div>
     </section>
 
+    </div>
     <section class="section dev-panel">
       <div class="section-head"><div><h2>Sync-Protokoll</h2><div class="muted">Letzte Läufe und Fehler</div></div></div>
       <div id="sync-log" class="log-list"><div class="empty">Noch keine Sync-Informationen.</div></div>
@@ -145,6 +154,6 @@
   });
 })();
 </script>
-<script src="./dev.js?v=12"></script>
+<script src="./dev.js?v=13"></script>
 </body>
 </html>
