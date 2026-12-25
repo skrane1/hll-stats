@@ -35,10 +35,15 @@
       "gold": 400,
       "silver": 300,
       "bronze": 200
+    },
+    "category:Oppenheimer": {
+      "gold": 50,
+      "silver": 35,
+      "bronze": 20
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:12:52.641Z"
+  "updatedAt": "2026-12-25T21:13:08.741Z"
 }
