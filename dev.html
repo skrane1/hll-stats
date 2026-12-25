@@ -98,6 +98,23 @@
       <div id="dev-players"></div>
     </section>
 
+    <section class="section dev-panel challenge-awards-panel">
+      <div class="section-head">
+        <div><h2>Challenge-Leaderboards & Medaillen</h2><div class="muted">Gold-, Silber- und Bronzegrenzen je Challenge. Gold wird dauerhaft protokolliert und zählt für den Mythos-Rang.</div></div>
+        <div class="challenge-global-actions">
+          <button id="challenge-evaluate" class="refresh">Woche auswerten</button>
+        </div>
+      </div>
+      <div id="challenge-mythos-summary" class="challenge-mythos-summary"></div>
+      <div id="challenge-list" class="challenge-list"><div class="empty">Challenges werden geladen …</div></div>
+      <div class="challenge-export">
+        <div><b>Discord-Auswertung (Vorbereitung)</b><div class="muted">Erstellt einen gespeicherten Export für den späteren Bot-Anschluss. Der Discord-Bot wird dabei nicht verändert.</div></div>
+        <pre id="challenge-discord-preview" class="challenge-discord-preview">Noch keine Wochenauswertung erstellt.</pre>
+        <button id="challenge-copy-export" class="refresh" disabled>Export kopieren</button>
+      </div>
+      <div class="muted admin-note">Zum Speichern ist derselbe GitHub-Token wie bei der Spielerverwaltung erforderlich. Historische Gold-Auszeichnungen können pro Challenge manuell nachgetragen werden.</div>
+    </section>
+
     <section class="section dev-panel">
       <div class="section-head"><div><h2>Sync-Protokoll</h2><div class="muted">Letzte Läufe und Fehler</div></div></div>
       <div id="sync-log" class="log-list"><div class="empty">Noch keine Sync-Informationen.</div></div>
