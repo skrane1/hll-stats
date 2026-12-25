@@ -441,7 +441,7 @@ async function evaluateChallengeWeek() {
   }
 
   const evaluated = challengeRows.map(challenge => {
-    const limits = challengeAwards.settings?.[challenge.id] || {};
+    const limits = challengeAwards.settings?.["category:" + challenge.category] || challengeAwards.settings?.[challenge.id] || {};
     const leaderboard = [...(challenge.leaderboard || [])]
       .sort((a,b) => Number(b.value || 0) - Number(a.value || 0))
       .map(player => ({ playerId: String(player.playerId || ""), username: player.username || player.playerId, value: Number(player.value || 0), medal: medalFor(player.value, limits) }));
