@@ -93,7 +93,8 @@ function buildUnified(stats, registry) {
     for (const [key, value] of Object.entries(raw || {})) {
       if (["username","discordId","steamId","epicId"].includes(key)) continue;
       if (typeof value === "number" && Number.isFinite(value)) values[key] = value;
-    }\n    const totalKills = Object.entries(values)
+    }
+    const totalKills = Object.entries(values)
       .filter(([k]) => /kill|absch|t[oö]t|counter|thanatos|mage|op|garry|alchemist|kettenblitz|sniperwizard/i.test(k))
       .reduce((n, [, v]) => n + Number(v || 0), 0);
     players[managed.steamId || managed.epicId || discordId] = {
