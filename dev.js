@@ -307,24 +307,27 @@ function medalFor(value, limits = {}) {
 }
 
 function mythosCounts() {
+  // Mythos is earned separately for each challenge/category.
   const counts = {};
   for (const entry of challengeAwards.goldHistory || []) {
     const id = String(entry.playerId || "");
-    if (!id) continue;
-    counts[id] ||= { username: entry.username || id, gold: 0 };
-    counts[id].gold++;
-    if (entry.username) counts[id].username = entry.username;
+    const category = String(entry.category || "");
+    if (!id || !category) continue;
+    const key = id + "|" + category;
+    counts[key] ||= { playerId: id, category, username: entry.username || id, gold: 0 };
+    counts[key].gold++;
+    if (entry.username) counts[key].username = entry.username;
   }
   return counts;
 }
 
 function renderChallengeAwards() {
   const counts = mythosCounts();
-  const mythos = Object.entries(counts).filter(([, p]) => p.gold >= 3)
-    .sort((a, b) => b[1].gold - a[1].gold || a[1].username.localeCompare(b[1].username, "de"));
+  const mythos = Object.values(counts).filter(p => p.gold >= 3)
+    .sort((a, b) => a.category.localeCompare(b.category, "de") || b.gold - a.gold || a.username.localeCompare(b.username, "de"));
   $("#challenge-mythos-summary").innerHTML =
     '<div class="challenge-mythos-card"><span class="challenge-medal-icon">✦</span><div><b>MYTHOS · 3× GOLD</b><div class="muted">' +
-    (mythos.length ? mythos.map(([id,p]) => esc(p.username) + " (" + p.gold + "×)").join(" · ") : "Noch niemand hat 3 Gold-Auszeichnungen erreicht.") +
+    (mythos.length ? mythos.map(p => esc(p.username) + " – " + esc(p.category) + " (" + p.gold + "×)").join(" · ") : "Noch niemand hat 3 Gold-Auszeichnungen erreicht.") +
     '</div></div></div><div class="challenge-gold-total"><b>' + (challengeAwards.goldHistory || []).length +
     '</b><span>gespeicherte Gold-Auszeichnungen</span></div>';
 
@@ -340,7 +343,7 @@ function renderChallengeAwards() {
     const leaderboard = [...(challenge.leaderboard || [])].sort((a,b) => Number(b.value || 0) - Number(a.value || 0));
     const boardRows = leaderboard.map((player, index) => {
       const medal = medalFor(player.value, limits);
-      const pGold = counts[String(player.playerId)]?.gold || 0;
+      const pGold = counts[String(player.playerId) + "|" + String(challenge.category || "")]?.gold || 0;
       return '<tr><td>' + (index + 1) + '</td><td><b>' + esc(player.username || player.playerId) +
         '</b></td><td>' + Number(player.value || 0).toLocaleString("de-DE") + '</td><td><span class="challenge-medal ' +
         medal.toLowerCase() + '">' + esc(medal) + '</span></td><td>' + pGold + '/3 ' +
@@ -469,7 +472,7 @@ async function evaluateChallengeWeek() {
         : "Keine Medaillen erreicht.");
     }).join("\n\n"),
     challenges: evaluated,
-    mythos: Object.entries(mythosCounts()).filter(([,p]) => p.gold >= 3).map(([playerId,p]) => ({ playerId, username: p.username, gold: p.gold, title: "MYTHOS" }))
+    mythos: Object.values(mythosCounts()).filter(p => p.gold >= 3).map(p => ({ playerId: p.playerId, username: p.username, category: p.category, gold: p.gold, title: "MYTHOS" }))
   };
   challengeAwards.weeklyEvaluations ||= [];
   challengeAwards.weeklyEvaluations.push({ weekKey, evaluatedAt: payload.evaluatedAt, challenges: evaluated });
