@@ -25,10 +25,15 @@
       "gold": 21,
       "silver": 15,
       "bronze": 9
+    },
+    "category:kettenblitz": {
+      "gold": 90,
+      "silver": 70,
+      "bronze": 50
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:12:19.200Z"
+  "updatedAt": "2026-12-25T21:12:40.131Z"
 }
