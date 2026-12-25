@@ -151,6 +151,30 @@ async function syncAll() {
 
 app.get("/health", (_req, res) => res.json({ ok: true, service: "gwsm-hll-stats-backend" }));
 
+app.get("/api/admin/challenge-awards", auth, async (_req, res) => {
+  try {
+    const file = await githubFile("challenge-awards.json");
+    res.json(file.value || { version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: [] });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+app.put("/api/admin/challenge-awards", auth, async (req, res) => {
+  try {
+    const value = req.body || {};
+    if (Number(value.version) !== 1 || !value.settings || !Array.isArray(value.goldHistory) ||
+        !Array.isArray(value.weeklyEvaluations) || !Array.isArray(value.discordOutbox)) {
+      return res.status(400).json({ error: "Invalid challenge-awards payload." });
+    }
+    const file = await githubFile("challenge-awards.json");
+    await putGithubFile("challenge-awards.json", value, file.sha, "Update GWSM challenge awards");
+    res.json({ ok: true, updatedAt: value.updatedAt || new Date().toISOString() });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
 app.get("/api/admin/players", auth, async (_req, res) => {
   try {
     const file = await githubFile("players.json");
