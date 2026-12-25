@@ -20,10 +20,15 @@
       "gold": 15,
       "silver": 10,
       "bronze": 5
+    },
+    "category:alchemist": {
+      "gold": 21,
+      "silver": 15,
+      "bronze": 9
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:11:58.790Z"
+  "updatedAt": "2026-12-25T21:12:19.200Z"
 }
