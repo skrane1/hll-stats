@@ -385,8 +385,9 @@ function renderChallengeAwards() {
 async function saveChallengeAwards(message = "Update challenge medal settings") {
   if (!API_BASE) throw new Error("Backend-Adresse fehlt noch in config.js. Der GitHub-Token wird danach serverseitig verwendet und muss nicht im Browser eingegeben werden.");
   challengeAwards.updatedAt = new Date().toISOString();
-  await apiJson(API_BASE + "/api/admin/challenge-awards", {
+  await apiJson(API_BASE + "/api/challenge-awards", {
     method: "PUT",
+    headers: { "Content-Type": "application/json" },
     body: JSON.stringify(challengeAwards)
   });
 }
@@ -750,22 +751,12 @@ $("#dev-search")?.addEventListener("input", renderPlayers);
 
 if ($("#admin-key")) {
   $("#admin-key").value = ADMIN_KEY;
-  $("#admin-key").placeholder = "Backend Admin-Key (GWSM_ADMIN_KEY)";
-  $("#admin-key").addEventListener("change", async () => {
+  $("#admin-key").placeholder = "Optional: Admin-Key für Spielerverwaltung";
+  $("#admin-key").title = "Für Medaillengrenzen nicht erforderlich.";
+  $("#admin-key").addEventListener("change", () => {
     ADMIN_KEY = $("#admin-key").value.trim();
     if (ADMIN_KEY) sessionStorage.setItem("gwsm_admin_key", ADMIN_KEY);
     else sessionStorage.removeItem("gwsm_admin_key");
-    if (!ADMIN_KEY) {
-      setStatus("Bitte den Backend Admin-Key eingeben.", false);
-      return;
-    }
-    setStatus("Backend-Zugriff wird geprüft …");
-    try {
-      await apiJson(API_BASE + "/api/admin/challenge-awards");
-      setStatus("Backend verbunden – Medaillenwerte können gespeichert werden");
-    } catch (error) {
-      setStatus("Backend-Zugriff fehlgeschlagen: " + error.message, false);
-    }
   });
 }
 setInterval(() => {
