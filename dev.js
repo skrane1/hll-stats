@@ -444,6 +444,10 @@ async function evaluateChallengeWeek() {
     challengeAwards.weeklyEvaluations = challengeAwards.weeklyEvaluations.filter(x => x.weekKey !== weekKey);
   }
 
+  // Snapshot cumulative gold counts before this week's awards.
+  // Manual history entries (source: manual-backfill) are included automatically.
+  const goldBefore = mythosCounts();
+
   const evaluated = challengeRows.map(challenge => {
     const limits = challengeAwards.settings?.["category:" + challenge.category] || challengeAwards.settings?.[challenge.id] || {};
     const leaderboard = [...(challenge.leaderboard || [])]
@@ -472,7 +476,11 @@ async function evaluateChallengeWeek() {
         : "Keine Medaillen erreicht.");
     }).join("\n\n"),
     challenges: evaluated,
-    mythos: Object.values(mythosCounts()).filter(p => p.gold >= 3).map(p => ({ playerId: p.playerId, username: p.username, category: p.category, gold: p.gold, title: "MYTHOS" }))
+    // Announce only players who cross the 3-Gold threshold in this evaluation,
+    // separately for each category. Existing Mythos holders are not repeated.
+    mythos: Object.values(mythosCounts())
+      .filter(p => p.gold >= 3 && (goldBefore[String(p.playerId) + "|" + String(p.category)]?.gold || 0) < 3)
+      .map(p => ({ playerId: p.playerId, username: p.username, category: p.category, gold: p.gold, title: "MYTHOS" }))
   };
   challengeAwards.weeklyEvaluations ||= [];
   challengeAwards.weeklyEvaluations.push({ weekKey, evaluatedAt: payload.evaluatedAt, challenges: evaluated });
