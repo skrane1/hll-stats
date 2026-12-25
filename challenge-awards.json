@@ -45,10 +45,15 @@
       "gold": 80,
       "silver": 60,
       "bronze": 40
+    },
+    "category:officer-down": {
+      "gold": 160,
+      "silver": 130,
+      "bronze": 100
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:13:46.611Z"
+  "updatedAt": "2026-12-25T21:14:11.231Z"
 }
