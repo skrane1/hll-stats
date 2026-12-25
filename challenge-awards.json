@@ -50,10 +50,15 @@
       "gold": 160,
       "silver": 130,
       "bronze": 100
+    },
+    "category:WO OP?": {
+      "gold": 50,
+      "silver": 25,
+      "bronze": 10
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:14:11.231Z"
+  "updatedAt": "2026-12-25T21:14:23.733Z"
 }
