@@ -1085,7 +1085,7 @@
   "weeklyEvaluations": [
     {
       "weekKey": "2026-W52",
-      "evaluatedAt": "2026-12-25T23:29:48.200Z",
+      "evaluatedAt": "2026-12-25T23:30:28.630Z",
       "challenges": [
         {
           "challengeId": "1586158874690457743",
@@ -1762,7 +1762,148 @@
         ],
         "mythos": []
       }
+    },
+    {
+      "id": "2026-W52-1798241428630",
+      "weekKey": "2026-W52",
+      "createdAt": "2026-12-25T23:30:28.630Z",
+      "status": "prepared-for-bot",
+      "payload": {
+        "title": "GWSM Challenge-Auswertung · 2026-W52",
+        "weekKey": "2026-W52",
+        "evaluatedAt": "2026-12-25T23:30:28.630Z",
+        "content": "**Testlauf – meele-mage**\n🥈 GWSM | skrane1: 13\n\n**SNUS – garry-grounder**\nKeine Medaillen erreicht.\n\n**SNUS – alchemist**\nKeine Medaillen erreicht.",
+        "challenges": [
+          {
+            "challengeId": "1586158874690457743",
+            "name": "Testlauf",
+            "category": "meele-mage",
+            "limits": {
+              "gold": 15,
+              "silver": 10,
+              "bronze": 5
+            },
+            "leaderboard": [
+              {
+                "playerId": "504270081946157057",
+                "username": "GWSM | skrane1",
+                "value": 13,
+                "medal": "Silber"
+              },
+              {
+                "playerId": "1235652648305299536",
+                "username": "GWSM | Mark",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "487369746040356873",
+                "username": "GWSM | Offi",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "731267516881567745",
+                "username": "GWSM | Weinÿ",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "392243796076658689",
+                "username": "GWSM | jæger.X",
+                "value": 0,
+                "medal": "—"
+              }
+            ]
+          },
+          {
+            "challengeId": "1584300404227965088",
+            "name": "SNUS",
+            "category": "garry-grounder",
+            "limits": {
+              "gold": 20,
+              "silver": 15,
+              "bronze": 10
+            },
+            "leaderboard": [
+              {
+                "playerId": "1235652648305299536",
+                "username": "GWSM | Mark",
+                "value": 8,
+                "medal": "—"
+              },
+              {
+                "playerId": "392243796076658689",
+                "username": "GWSM | jæger.X",
+                "value": 6,
+                "medal": "—"
+              },
+              {
+                "playerId": "731267516881567745",
+                "username": "GWSM | Weinÿ",
+                "value": 5,
+                "medal": "—"
+              },
+              {
+                "playerId": "487369746040356873",
+                "username": "GWSM | Offi",
+                "value": 1,
+                "medal": "—"
+              },
+              {
+                "playerId": "504270081946157057",
+                "username": "GWSM | skrane1",
+                "value": 0,
+                "medal": "—"
+              }
+            ]
+          },
+          {
+            "challengeId": "1584300357985632308",
+            "name": "SNUS",
+            "category": "alchemist",
+            "limits": {
+              "gold": 21,
+              "silver": 15,
+              "bronze": 9
+            },
+            "leaderboard": [
+              {
+                "playerId": "1235652648305299536",
+                "username": "GWSM | Mark",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "487369746040356873",
+                "username": "GWSM | Offi",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "731267516881567745",
+                "username": "GWSM | Weinÿ",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "392243796076658689",
+                "username": "GWSM | jæger.X",
+                "value": 0,
+                "medal": "—"
+              },
+              {
+                "playerId": "504270081946157057",
+                "username": "GWSM | skrane1",
+                "value": 0,
+                "medal": "—"
+              }
+            ]
+          }
+        ],
+        "mythos": []
+      }
     }
   ],
-  "updatedAt": "2026-12-25T23:29:48.200Z"
+  "updatedAt": "2026-12-25T23:30:28.630Z"
 }
