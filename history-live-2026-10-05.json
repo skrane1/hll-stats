@@ -2578,6 +2578,13 @@
       "username": "GWSM | Offi",
       "value": 1,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-25T23:09:25.227Z",
+      "playerId": "504270081946157057",
+      "username": "GWSM | skrane1",
+      "value": 13,
+      "source": "setstat"
     }
   ],
   "garry-grounder": [
