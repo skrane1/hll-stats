@@ -359,10 +359,12 @@ function renderChallengeAwards() {
 }
 
 async function saveChallengeAwards(message = "Update challenge medal settings") {
-  if (!GITHUB_TOKEN) throw new Error("Bitte zuerst im Feld Admin-Key einen GitHub-Token mit Contents: Read and write hinterlegen.");
-  const file = await githubFile("challenge-awards.json");
+  if (!API_BASE) throw new Error("Backend-Adresse fehlt noch in config.js. Der GitHub-Token wird danach serverseitig verwendet und muss nicht im Browser eingegeben werden.");
   challengeAwards.updatedAt = new Date().toISOString();
-  await githubWriteFile("challenge-awards.json", JSON.stringify(challengeAwards, null, 2) + "\n", file.sha, message);
+  await apiJson(API_BASE + "/api/admin/challenge-awards", {
+    method: "PUT",
+    body: JSON.stringify(challengeAwards)
+  });
 }
 
 async function saveChallengeLimits(card) {
