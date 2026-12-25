@@ -152,7 +152,7 @@ async function syncAll() {
 
 app.get("/health", (_req, res) => res.json({ ok: true, service: "gwsm-hll-stats-backend" }));
 
-app.get("/api/admin/challenge-awards", auth, async (_req, res) => {
+app.get("/api/challenge-awards", async (_req, res) => {
   try {
     const file = await githubFile("challenge-awards.json");
     res.json(file.value || { version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: [] });
@@ -161,7 +161,7 @@ app.get("/api/admin/challenge-awards", auth, async (_req, res) => {
   }
 });
 
-app.put("/api/admin/challenge-awards", auth, async (req, res) => {
+app.put("/api/challenge-awards", async (req, res) => {
   try {
     const value = req.body || {};
     if (Number(value.version) !== 1 || !value.settings || !Array.isArray(value.goldHistory) ||
