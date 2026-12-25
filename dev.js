@@ -271,6 +271,23 @@ let challengeRows = [];
 let challengeAwards = { version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: [] };
 let challengeExportText = "";
 
+const CHALLENGE_CATALOG = [
+  ["commander-counter", "COMMANDER CREMATOR – Kommandantenabschüsse"],
+  ["you-shall-not-pass", "YOU SHALL NOT PASS – Zerstörte Fahrzeuge"],
+  ["meele-mage", "MEELE-MAGE – Nahkampftötungen"],
+  ["garry-grounder", "GARRY GROUNDER – Zerstörte Garnisonen"],
+  ["alchemist", "ALCHEMIST – Gebaute Knotenpunkte"],
+  ["kettenblitz", "KETTENBLITZ – Tötungen aus Fahrzeug"],
+  ["sniperwizard", "SNIPERWIZARD – Längster Kopfschuss"],
+  ["Oppenheimer", "OPPENHEIMER – Sprengstofftötungen"],
+  ["arcan-commando", "ARCANE-COMMANDO – Infanterieabschüsse"],
+  ["NECROMANCER", "NECROMANCER – Wiederbelebungen"],
+  ["WO OP?", "WO OP? – Zerstörte Außenposten"],
+  ["headhunter", "HEADHUNTER"],
+  ["officer-down", "OFFICER DOWN"],
+  ["thanatos", "THANATOS"]
+];
+
 function challengeWeekKey(date = new Date()) {
   const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
   const day = d.getUTCDay() || 7;
@@ -319,7 +336,7 @@ function renderChallengeAwards() {
   }
 
   list.innerHTML = challengeRows.map(challenge => {
-    const limits = challengeAwards.settings?.[challenge.id] || {};
+    const limits = challengeAwards.settings?.["category:" + challenge.category] || challengeAwards.settings?.[challenge.id] || {};
     const leaderboard = [...(challenge.leaderboard || [])].sort((a,b) => Number(b.value || 0) - Number(a.value || 0));
     const boardRows = leaderboard.map((player, index) => {
       const medal = medalFor(player.value, limits);
@@ -335,11 +352,7 @@ function renderChallengeAwards() {
       '</span><h3>' + esc(challenge.name || "Challenge") + '</h3><div class="muted">' +
       esc(challenge.description || challenge.categoryLabel || '') + '</div></div><div class="challenge-card-meta"><span>' +
       leaderboard.length + ' Spieler</span><span>ID ' + esc(challenge.id) + '</span></div></div>' +
-      '<div class="challenge-thresholds">' +
-      '<label class="threshold-field gold-field"><span>Gold ab</span><input type="number" step="any" data-medal-limit="gold" value="' + (limits.gold ?? '') + '" placeholder="Wert"></label>' +
-      '<label class="threshold-field silver-field"><span>Silber ab</span><input type="number" step="any" data-medal-limit="silver" value="' + (limits.silver ?? '') + '" placeholder="Wert"></label>' +
-      '<label class="threshold-field bronze-field"><span>Bronze ab</span><input type="number" step="any" data-medal-limit="bronze" value="' + (limits.bronze ?? '') + '" placeholder="Wert"></label>' +
-      '<button class="refresh challenge-save-limits">Grenzen speichern</button></div>' +
+
       '<div class="challenge-board-wrap"><table class="challenge-board"><thead><tr><th>#</th><th>Spieler</th><th>Wert</th><th>Medaille</th><th>Gold / Mythos</th></tr></thead><tbody>' +
       (boardRows || '<tr><td colspan="5" class="muted">Noch keine Leaderboard-Einträge.</td></tr>') + '</tbody></table></div>' +
       '<div class="challenge-history-add"><b>Historische Gold-Auszeichnung nachtragen</b><div class="challenge-history-form">' +
@@ -348,6 +361,17 @@ function renderChallengeAwards() {
       new Date().toISOString().slice(0,10) + '"><button class="refresh challenge-add-history">Gold nachtragen</button></div></div>' +
       '<div class="challenge-card-foot">Dauerhaft gespeicherte Golds für diese Challenge: ' +
       (challengeAwards.goldHistory || []).filter(x => String(x.challengeId) === String(challenge.id)).length + '</div></article>';
+  }).join("");
+
+  const settingsHost = $("#challenge-medal-settings");
+  if (settingsHost) settingsHost.innerHTML = CHALLENGE_CATALOG.map(([key, name]) => {
+    const limits = challengeAwards.settings?.["category:" + key] || {};
+    return '<article class="challenge-setting-card" data-category-key="' + esc(key) + '">' +
+      '<h4>' + esc(name) + '</h4><div class="challenge-thresholds">' +
+      '<label class="threshold-field gold-field"><span>Gold ab</span><input type="number" step="any" data-medal-limit="gold" value="' + (limits.gold ?? '') + '" placeholder="Wert"></label>' +
+      '<label class="threshold-field silver-field"><span>Silber ab</span><input type="number" step="any" data-medal-limit="silver" value="' + (limits.silver ?? '') + '" placeholder="Wert"></label>' +
+      '<label class="threshold-field bronze-field"><span>Bronze ab</span><input type="number" step="any" data-medal-limit="bronze" value="' + (limits.bronze ?? '') + '" placeholder="Wert"></label>' +
+      '<button class="refresh challenge-save-category">Speichern</button></div></article>';
   }).join("");
 
   const latest = (challengeAwards.discordOutbox || []).slice(-1)[0];
@@ -368,7 +392,7 @@ async function saveChallengeAwards(message = "Update challenge medal settings") 
 }
 
 async function saveChallengeLimits(card) {
-  const id = card.dataset.challengeId;
+  const key = card.dataset.categoryKey;
   const limits = {};
   card.querySelectorAll("[data-medal-limit]").forEach(input => {
     const value = input.value.trim();
@@ -381,10 +405,10 @@ async function saveChallengeLimits(card) {
   if (limits.gold != null && limits.silver != null && limits.gold < limits.silver) throw new Error("Gold-Grenze muss mindestens so hoch wie Silber sein.");
   if (limits.silver != null && limits.bronze != null && limits.silver < limits.bronze) throw new Error("Silber-Grenze muss mindestens so hoch wie Bronze sein.");
   challengeAwards.settings ||= {};
-  challengeAwards.settings[id] = limits;
-  await saveChallengeAwards("Set medal thresholds for challenge " + id);
+  challengeAwards.settings["category:" + key] = limits;
+  await saveChallengeAwards("Set medal thresholds for category " + key);
   renderChallengeAwards();
-  setStatus("Medaillen-Grenzen dauerhaft gespeichert");
+  setStatus("Medaillenwerte für " + key + " gespeichert");
 }
 
 async function addHistoricalGold(card) {
@@ -680,10 +704,10 @@ async function triggerSync() {
 $("#challenge-list")?.addEventListener("click", async event => {
   const button = event.target.closest("button");
   if (!button) return;
-  const card = button.closest("[data-challenge-id]");
+  const card = button.closest("[data-category-key], [data-challenge-id]");
   if (!card) return;
   try {
-    if (button.classList.contains("challenge-save-limits")) await saveChallengeLimits(card);
+    if (button.classList.contains("challenge-save-category")) await saveChallengeLimits(card);
     if (button.classList.contains("challenge-add-history")) await addHistoricalGold(card);
   } catch (error) {
     setStatus(error.message, false);
@@ -691,13 +715,18 @@ $("#challenge-list")?.addEventListener("click", async event => {
 });
 $("#challenge-evaluate")?.addEventListener("click", async () => {
   try {
-    if (!GITHUB_TOKEN) throw new Error("Bitte zuerst den GitHub-Token im Admin-Key-Feld hinterlegen.");
     if (!confirm("Aktuelle Challenge-Leaderboards für diese Woche auswerten und Gold-Auszeichnungen dauerhaft speichern?")) return;
     await evaluateChallengeWeek();
   } catch (error) {
     setStatus("Auswertung fehlgeschlagen: " + error.message, false);
   }
 });
+document.querySelectorAll("[data-dev-tab]").forEach(button => button.addEventListener("click", () => {
+  const tab = button.dataset.devTab;
+  document.querySelectorAll("[data-dev-tab]").forEach(item => item.classList.toggle("active", item === button));
+  document.querySelectorAll("[data-dev-panel]").forEach(panel => panel.classList.toggle("active", panel.dataset.devPanel === tab));
+}));
+
 $("#challenge-copy-export")?.addEventListener("click", async () => {
   if (!challengeExportText) return;
   try {
