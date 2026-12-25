@@ -266,6 +266,205 @@ function renderLogs() {
     : `<div class="empty">Noch keine Sync-Informationen.</div>`;
 }
 
+
+let challengeRows = [];
+let challengeAwards = { version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: [] };
+let challengeExportText = "";
+
+function challengeWeekKey(date = new Date()) {
+  const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+  const day = d.getUTCDay() || 7;
+  d.setUTCDate(d.getUTCDate() + 4 - day);
+  const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+  const week = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+  return d.getUTCFullYear() + "-W" + String(week).padStart(2, "0");
+}
+
+function medalFor(value, limits = {}) {
+  const n = Number(value);
+  if (!Number.isFinite(n)) return "—";
+  if (limits.gold != null && limits.gold !== "" && n >= Number(limits.gold)) return "Gold";
+  if (limits.silver != null && limits.silver !== "" && n >= Number(limits.silver)) return "Silber";
+  if (limits.bronze != null && limits.bronze !== "" && n >= Number(limits.bronze)) return "Bronze";
+  return "—";
+}
+
+function mythosCounts() {
+  const counts = {};
+  for (const entry of challengeAwards.goldHistory || []) {
+    const id = String(entry.playerId || "");
+    if (!id) continue;
+    counts[id] ||= { username: entry.username || id, gold: 0 };
+    counts[id].gold++;
+    if (entry.username) counts[id].username = entry.username;
+  }
+  return counts;
+}
+
+function renderChallengeAwards() {
+  const counts = mythosCounts();
+  const mythos = Object.entries(counts).filter(([, p]) => p.gold >= 3)
+    .sort((a, b) => b[1].gold - a[1].gold || a[1].username.localeCompare(b[1].username, "de"));
+  $("#challenge-mythos-summary").innerHTML =
+    '<div class="challenge-mythos-card"><span class="challenge-medal-icon">✦</span><div><b>MYTHOS · 3× GOLD</b><div class="muted">' +
+    (mythos.length ? mythos.map(([id,p]) => esc(p.username) + " (" + p.gold + "×)").join(" · ") : "Noch niemand hat 3 Gold-Auszeichnungen erreicht.") +
+    '</div></div></div><div class="challenge-gold-total"><b>' + (challengeAwards.goldHistory || []).length +
+    '</b><span>gespeicherte Gold-Auszeichnungen</span></div>';
+
+  const list = $("#challenge-list");
+  if (!list) return;
+  if (!challengeRows.length) {
+    list.innerHTML = '<div class="empty">Keine Challenges in challenges.json gefunden.</div>';
+    return;
+  }
+
+  list.innerHTML = challengeRows.map(challenge => {
+    const limits = challengeAwards.settings?.[challenge.id] || {};
+    const leaderboard = [...(challenge.leaderboard || [])].sort((a,b) => Number(b.value || 0) - Number(a.value || 0));
+    const boardRows = leaderboard.map((player, index) => {
+      const medal = medalFor(player.value, limits);
+      const pGold = counts[String(player.playerId)]?.gold || 0;
+      return '<tr><td>' + (index + 1) + '</td><td><b>' + esc(player.username || player.playerId) +
+        '</b></td><td>' + Number(player.value || 0).toLocaleString("de-DE") + '</td><td><span class="challenge-medal ' +
+        medal.toLowerCase() + '">' + esc(medal) + '</span></td><td>' + pGold + '/3 ' +
+        (pGold >= 3 ? '<span class="challenge-mythos-tag">MYTHOS</span>' : '') + '</td></tr>';
+    }).join("");
+
+    return '<article class="challenge-card" data-challenge-id="' + esc(challenge.id) + '">' +
+      '<div class="challenge-card-head"><div><span class="eyebrow">CHALLENGE · ' + esc(challenge.category || '') +
+      '</span><h3>' + esc(challenge.name || "Challenge") + '</h3><div class="muted">' +
+      esc(challenge.description || challenge.categoryLabel || '') + '</div></div><div class="challenge-card-meta"><span>' +
+      leaderboard.length + ' Spieler</span><span>ID ' + esc(challenge.id) + '</span></div></div>' +
+      '<div class="challenge-thresholds">' +
+      '<label class="threshold-field gold-field"><span>Gold ab</span><input type="number" step="any" data-medal-limit="gold" value="' + (limits.gold ?? '') + '" placeholder="Wert"></label>' +
+      '<label class="threshold-field silver-field"><span>Silber ab</span><input type="number" step="any" data-medal-limit="silver" value="' + (limits.silver ?? '') + '" placeholder="Wert"></label>' +
+      '<label class="threshold-field bronze-field"><span>Bronze ab</span><input type="number" step="any" data-medal-limit="bronze" value="' + (limits.bronze ?? '') + '" placeholder="Wert"></label>' +
+      '<button class="refresh challenge-save-limits">Grenzen speichern</button></div>' +
+      '<div class="challenge-board-wrap"><table class="challenge-board"><thead><tr><th>#</th><th>Spieler</th><th>Wert</th><th>Medaille</th><th>Gold / Mythos</th></tr></thead><tbody>' +
+      (boardRows || '<tr><td colspan="5" class="muted">Noch keine Leaderboard-Einträge.</td></tr>') + '</tbody></table></div>' +
+      '<div class="challenge-history-add"><b>Historische Gold-Auszeichnung nachtragen</b><div class="challenge-history-form">' +
+      '<input type="text" data-history-player placeholder="Spielername"><input type="text" data-history-id placeholder="Discord-Spieler-ID">' +
+      '<input type="number" step="any" data-history-value placeholder="Gold-Wert"><input type="date" data-history-date value="' +
+      new Date().toISOString().slice(0,10) + '"><button class="refresh challenge-add-history">Gold nachtragen</button></div></div>' +
+      '<div class="challenge-card-foot">Dauerhaft gespeicherte Golds für diese Challenge: ' +
+      (challengeAwards.goldHistory || []).filter(x => String(x.challengeId) === String(challenge.id)).length + '</div></article>';
+  }).join("");
+
+  const latest = (challengeAwards.discordOutbox || []).slice(-1)[0];
+  challengeExportText = latest ? JSON.stringify(latest.payload, null, 2) : "";
+  $("#challenge-discord-preview").textContent = latest
+    ? (latest.payload.title || "Wochenauswertung") + "\n\n" + (latest.payload.content || "") + "\n\nJSON:\n" + challengeExportText
+    : "Noch keine Wochenauswertung erstellt.";
+  $("#challenge-copy-export").disabled = !latest;
+}
+
+async function saveChallengeAwards(message = "Update challenge medal settings") {
+  if (!GITHUB_TOKEN) throw new Error("Bitte zuerst im Feld Admin-Key einen GitHub-Token mit Contents: Read and write hinterlegen.");
+  const file = await githubFile("challenge-awards.json");
+  challengeAwards.updatedAt = new Date().toISOString();
+  await githubWriteFile("challenge-awards.json", JSON.stringify(challengeAwards, null, 2) + "\n", file.sha, message);
+}
+
+async function saveChallengeLimits(card) {
+  const id = card.dataset.challengeId;
+  const limits = {};
+  card.querySelectorAll("[data-medal-limit]").forEach(input => {
+    const value = input.value.trim();
+    if (value !== "") {
+      const number = Number(value);
+      if (!Number.isFinite(number) || number < 0) throw new Error("Medaillen-Grenzen müssen gültige Werte ab 0 sein.");
+      limits[input.dataset.medalLimit] = number;
+    }
+  });
+  if (limits.gold != null && limits.silver != null && limits.gold < limits.silver) throw new Error("Gold-Grenze muss mindestens so hoch wie Silber sein.");
+  if (limits.silver != null && limits.bronze != null && limits.silver < limits.bronze) throw new Error("Silber-Grenze muss mindestens so hoch wie Bronze sein.");
+  challengeAwards.settings ||= {};
+  challengeAwards.settings[id] = limits;
+  await saveChallengeAwards("Set medal thresholds for challenge " + id);
+  renderChallengeAwards();
+  setStatus("Medaillen-Grenzen dauerhaft gespeichert");
+}
+
+async function addHistoricalGold(card) {
+  const challenge = challengeRows.find(x => String(x.id) === String(card.dataset.challengeId));
+  const username = card.querySelector("[data-history-player]").value.trim();
+  const playerId = card.querySelector("[data-history-id]").value.trim();
+  const value = Number(card.querySelector("[data-history-value]").value);
+  const date = card.querySelector("[data-history-date]").value;
+  if (!username || !playerId || !date || !Number.isFinite(value)) throw new Error("Bitte Spielername, Discord-ID, Gold-Wert und Datum ausfüllen.");
+  challengeAwards.goldHistory ||= [];
+  challengeAwards.goldHistory.push({
+    challengeId: challenge.id, challengeName: challenge.name, category: challenge.category,
+    playerId, username, value, date: new Date(date + "T12:00:00Z").toISOString(),
+    weekKey: challengeWeekKey(new Date(date + "T12:00:00Z")), source: "manual-backfill"
+  });
+  await saveChallengeAwards("Backfill historical Gold for " + username);
+  renderChallengeAwards();
+  setStatus("Historisches Gold für " + username + " nachgetragen");
+}
+
+async function evaluateChallengeWeek() {
+  const weekKey = challengeWeekKey();
+  const already = (challengeAwards.weeklyEvaluations || []).find(x => x.weekKey === weekKey);
+  if (already && !confirm("Die Woche " + weekKey + " wurde bereits ausgewertet. Nochmals auswerten und vorhandene Ergebnisse ersetzen?")) return;
+  if (already) {
+    const oldGoldIds = new Set((already.challenges || []).flatMap(c => (c.leaderboard || []).filter(p => p.medal === "Gold").map(p => c.challengeId + ":" + p.playerId + ":" + weekKey)));
+    challengeAwards.goldHistory = (challengeAwards.goldHistory || []).filter(x =>
+      !(x.weekKey === weekKey && x.source === "weekly-evaluation" && oldGoldIds.has(x.challengeId + ":" + x.playerId + ":" + weekKey)));
+    challengeAwards.weeklyEvaluations = challengeAwards.weeklyEvaluations.filter(x => x.weekKey !== weekKey);
+  }
+
+  const evaluated = challengeRows.map(challenge => {
+    const limits = challengeAwards.settings?.[challenge.id] || {};
+    const leaderboard = [...(challenge.leaderboard || [])]
+      .sort((a,b) => Number(b.value || 0) - Number(a.value || 0))
+      .map(player => ({ playerId: String(player.playerId || ""), username: player.username || player.playerId, value: Number(player.value || 0), medal: medalFor(player.value, limits) }));
+    for (const player of leaderboard) {
+      if (player.medal !== "Gold" || !player.playerId) continue;
+      const duplicate = (challengeAwards.goldHistory || []).some(x => x.weekKey === weekKey && String(x.challengeId) === String(challenge.id) && String(x.playerId) === player.playerId);
+      if (!duplicate) challengeAwards.goldHistory.push({
+        challengeId: challenge.id, challengeName: challenge.name, category: challenge.category,
+        playerId: player.playerId, username: player.username, value: player.value,
+        date: new Date().toISOString(), weekKey, source: "weekly-evaluation"
+      });
+    }
+    return { challengeId: challenge.id, name: challenge.name, category: challenge.category, limits, leaderboard };
+  });
+
+  const payload = {
+    title: "GWSM Challenge-Auswertung · " + weekKey,
+    weekKey,
+    evaluatedAt: new Date().toISOString(),
+    content: evaluated.map(challenge => {
+      const rows = challenge.leaderboard.filter(p => p.medal !== "—");
+      return "**" + challenge.name + " – " + challenge.category + "**\n" + (rows.length
+        ? rows.map(p => (p.medal === "Gold" ? "🥇" : p.medal === "Silber" ? "🥈" : "🥉") + " " + p.username + ": " + p.value).join("\n")
+        : "Keine Medaillen erreicht.");
+    }).join("\n\n"),
+    challenges: evaluated,
+    mythos: Object.entries(mythosCounts()).filter(([,p]) => p.gold >= 3).map(([playerId,p]) => ({ playerId, username: p.username, gold: p.gold, title: "MYTHOS" }))
+  };
+  challengeAwards.weeklyEvaluations ||= [];
+  challengeAwards.weeklyEvaluations.push({ weekKey, evaluatedAt: payload.evaluatedAt, challenges: evaluated });
+  challengeAwards.discordOutbox ||= [];
+  challengeAwards.discordOutbox.push({ id: weekKey + "-" + Date.now(), weekKey, createdAt: payload.evaluatedAt, status: "prepared-for-bot", payload });
+  await saveChallengeAwards("Evaluate GWSM challenges " + weekKey);
+  renderChallengeAwards();
+  setStatus("Woche " + weekKey + " ausgewertet · Discord-Export vorbereitet");
+}
+
+async function loadChallengeAwards() {
+  challengeRows = await getJson("challenges.json", []);
+  challengeAwards = await getJson("challenge-awards.json", {
+    version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: []
+  });
+  challengeAwards.settings ||= {};
+  challengeAwards.goldHistory ||= [];
+  challengeAwards.weeklyEvaluations ||= [];
+  challengeAwards.discordOutbox ||= [];
+  renderChallengeAwards();
+}
+
 async function load() {
   // Repository data is the source of truth. Browser localStorage never
   // replaces synchronized repository data.
@@ -273,6 +472,7 @@ async function load() {
   syncMeta = await getJson("sync-meta.json", {
     sources: {}, matches: 0, duplicates: 0, logs: []
   });
+  await loadChallengeAwards();
 
   $("#last-sync").textContent = unified.updatedAt ? dateLabel(unified.updatedAt) : "—";
   $("#player-count").textContent = Object.keys(unified.players || {}).length.toLocaleString("de-DE");
@@ -473,6 +673,38 @@ async function triggerSync() {
     setStatus(`Sync-Status konnte nicht geladen werden: ${error.message}`, false);
   }
 }
+
+
+$("#challenge-list")?.addEventListener("click", async event => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const card = button.closest("[data-challenge-id]");
+  if (!card) return;
+  try {
+    if (button.classList.contains("challenge-save-limits")) await saveChallengeLimits(card);
+    if (button.classList.contains("challenge-add-history")) await addHistoricalGold(card);
+  } catch (error) {
+    setStatus(error.message, false);
+  }
+});
+$("#challenge-evaluate")?.addEventListener("click", async () => {
+  try {
+    if (!GITHUB_TOKEN) throw new Error("Bitte zuerst den GitHub-Token im Admin-Key-Feld hinterlegen.");
+    if (!confirm("Aktuelle Challenge-Leaderboards für diese Woche auswerten und Gold-Auszeichnungen dauerhaft speichern?")) return;
+    await evaluateChallengeWeek();
+  } catch (error) {
+    setStatus("Auswertung fehlgeschlagen: " + error.message, false);
+  }
+});
+$("#challenge-copy-export")?.addEventListener("click", async () => {
+  if (!challengeExportText) return;
+  try {
+    await navigator.clipboard.writeText(challengeExportText);
+    setStatus("Discord-Export in die Zwischenablage kopiert");
+  } catch (_) {
+    setStatus("Kopieren nicht möglich – JSON kann aus dem Exportfeld markiert werden.", false);
+  }
+});
 
 $("#sync-all")?.addEventListener("click", triggerSync);
 $("#sync-selected")?.addEventListener("click", triggerSync);
