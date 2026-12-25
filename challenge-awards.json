@@ -30,10 +30,15 @@
       "gold": 90,
       "silver": 70,
       "bronze": 50
+    },
+    "category:sniperwizard": {
+      "gold": 400,
+      "silver": 300,
+      "bronze": 200
     }
   },
   "goldHistory": [],
   "weeklyEvaluations": [],
   "discordOutbox": [],
-  "updatedAt": "2026-12-25T21:12:40.131Z"
+  "updatedAt": "2026-12-25T21:12:52.641Z"
 }
