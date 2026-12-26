@@ -2807,7 +2807,7 @@
       "id": "2026-W52-1798302675565",
       "weekKey": "2026-W52",
       "createdAt": "2026-12-26T16:31:15.565Z",
-      "status": "pending",
+      "status": "prepared-for-bot",
       "attempts": 0,
       "payload": {
         "id": "2026-W52-1798302675565",
@@ -2948,5 +2948,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T16:31:15.566Z"
+  "updatedAt": "2026-12-26T16:32:53.682Z"
 }
