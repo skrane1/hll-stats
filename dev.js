@@ -566,7 +566,7 @@ async function evaluateChallengeWeek() {
     id: evaluationId,
     weekKey,
     createdAt: evaluatedAt,
-    status: "pending",
+    status: "prepared-for-bot",
     attempts: 0,
     payload
   });
