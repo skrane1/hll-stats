@@ -1,5 +1,40 @@
 [
   {
+    "id": "1586418337791877292",
+    "name": "Testlauf",
+    "description": "MEELE-MAGE - Nahkampftötungen",
+    "category": "meele-mage",
+    "categoryLabel": "MEELE-MAGE - Nahkampftötungen",
+    "leaderboard": [
+      {
+        "playerId": "504270081946157057",
+        "username": "GWSM | skrane1",
+        "value": 13
+      },
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 11
+      },
+      {
+        "playerId": "731267516881567745",
+        "username": "GWSM | Weinÿ",
+        "value": 8
+      },
+      {
+        "playerId": "487369746040356873",
+        "username": "GWSM | Offi",
+        "value": 6
+      },
+      {
+        "playerId": "392243796076658689",
+        "username": "GWSM | jæger.X",
+        "value": 3
+      }
+    ],
+    "createdAt": "2026-12-26T16:20:05.957Z"
+  },
+  {
     "id": "1584300404227965088",
     "name": "SNUS",
     "description": "GARRY GROUNDER - Zerstörte Garnisonen",
