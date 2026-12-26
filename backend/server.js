@@ -169,6 +169,18 @@ app.put("/api/challenge-awards", async (req, res) => {
         !Array.isArray(value.weeklyEvaluations) || !Array.isArray(value.discordOutbox)) {
       return res.status(400).json({ error: "Invalid challenge-awards payload." });
     }
+    // Normalize pending entries from cached/older dashboard clients.
+    // Only evaluations with real medal awards are exposed as bot-ready.
+    for (const entry of value.discordOutbox) {
+      if (entry?.status !== "pending") continue;
+      const challenges = entry?.payload?.challenges;
+      const hasMedal = Array.isArray(challenges) && challenges.some(challenge =>
+        Array.isArray(challenge?.leaderboard) && challenge.leaderboard.some(player =>
+          ["Gold", "Silber", "Bronze"].includes(String(player?.medal || "").trim())
+        )
+      );
+      entry.status = hasMedal ? "prepared-for-bot" : "no-medals";
+    }
     const file = await githubFile("challenge-awards.json");
     await putGithubFile("challenge-awards.json", value, file.sha, "Update GWSM challenge awards");
     res.json({ ok: true, updatedAt: value.updatedAt || new Date().toISOString() });
