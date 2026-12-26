@@ -435,60 +435,140 @@ async function addHistoricalGold(card) {
 
 async function evaluateChallengeWeek() {
   const weekKey = challengeWeekKey();
-  const already = (challengeAwards.weeklyEvaluations || []).find(x => x.weekKey === weekKey);
-  if (already && !confirm("Die Woche " + weekKey + " wurde bereits ausgewertet. Nochmals auswerten und vorhandene Ergebnisse ersetzen?")) return;
-  if (already) {
-    const oldGoldIds = new Set((already.challenges || []).flatMap(c => (c.leaderboard || []).filter(p => p.medal === "Gold").map(p => c.challengeId + ":" + p.playerId + ":" + weekKey)));
-    challengeAwards.goldHistory = (challengeAwards.goldHistory || []).filter(x =>
-      !(x.weekKey === weekKey && x.source === "weekly-evaluation" && oldGoldIds.has(x.challengeId + ":" + x.playerId + ":" + weekKey)));
-    challengeAwards.weeklyEvaluations = challengeAwards.weeklyEvaluations.filter(x => x.weekKey !== weekKey);
+  const evaluatedAt = new Date().toISOString();
+  const evaluationId = weekKey + "-" + Date.now();
+
+  // The challenge-specific leaderboard in challenges.json is the sole
+  // source for medal evaluation. Never substitute unified lifetime stats.
+  if (!Array.isArray(challengeRows) || !challengeRows.length) {
+    throw new Error("Keine Challenge-Leaderboards aus challenges.json geladen.");
   }
 
-  // Snapshot cumulative gold counts before this week's awards.
-  // Manual history entries (source: manual-backfill) are included automatically.
+  const invalid = challengeRows.filter(challenge =>
+    !Array.isArray(challenge.leaderboard) ||
+    challenge.leaderboard.some(player =>
+      player.value == null || !Number.isFinite(Number(player.value))
+    )
+  );
+  if (invalid.length) {
+    throw new Error(
+      "Ungültige oder fehlende Challenge-Werte: " +
+      invalid.map(x => x.name || x.id).join(", ")
+    );
+  }
+
+  // Snapshot before this run. Historical/manual Gold remains untouched.
   const goldBefore = mythosCounts();
 
   const evaluated = challengeRows.map(challenge => {
-    const limits = challengeAwards.settings?.["category:" + challenge.category] || challengeAwards.settings?.[challenge.id] || {};
-    const leaderboard = [...(challenge.leaderboard || [])]
-      .sort((a,b) => Number(b.value || 0) - Number(a.value || 0))
-      .map(player => ({ playerId: String(player.playerId || ""), username: player.username || player.playerId, value: Number(player.value || 0), medal: medalFor(player.value, limits) }));
+    const category = String(challenge.category || "");
+    const limits = challengeAwards.settings?.["category:" + category] ||
+      challengeAwards.settings?.[challenge.id] || {};
+    const leaderboard = [...challenge.leaderboard]
+      .sort((a, b) => Number(b.value) - Number(a.value))
+      .map(player => ({
+        playerId: String(player.playerId || ""),
+        username: player.username || player.playerId || "Unbekannt",
+        value: Number(player.value),
+        medal: medalFor(player.value, limits)
+      }));
+
+    // A player can receive at most one weekly Gold per challenge/category.
+    // Re-running the evaluation creates a new snapshot, but never deletes
+    // or duplicates a historical Gold award.
     for (const player of leaderboard) {
       if (player.medal !== "Gold" || !player.playerId) continue;
-      const duplicate = (challengeAwards.goldHistory || []).some(x => x.weekKey === weekKey && String(x.challengeId) === String(challenge.id) && String(x.playerId) === player.playerId);
-      if (!duplicate) challengeAwards.goldHistory.push({
-        challengeId: challenge.id, challengeName: challenge.name, category: challenge.category,
-        playerId: player.playerId, username: player.username, value: player.value,
-        date: new Date().toISOString(), weekKey, source: "weekly-evaluation"
-      });
+      const exists = (challengeAwards.goldHistory || []).some(entry =>
+        entry.weekKey === weekKey &&
+        String(entry.challengeId) === String(challenge.id) &&
+        String(entry.playerId) === player.playerId &&
+        entry.source === "weekly-evaluation"
+      );
+      if (!exists) {
+        challengeAwards.goldHistory.push({
+          id: evaluationId + ":" + challenge.id + ":" + player.playerId,
+          challengeId: challenge.id,
+          challengeName: challenge.name,
+          category,
+          playerId: player.playerId,
+          username: player.username,
+          value: player.value,
+          date: evaluatedAt,
+          weekKey,
+          source: "weekly-evaluation",
+          evaluationId
+        });
+      }
     }
-    return { challengeId: challenge.id, name: challenge.name, category: challenge.category, limits, leaderboard };
+
+    return {
+      challengeId: challenge.id,
+      name: challenge.name,
+      category,
+      limits: { ...limits },
+      leaderboard
+    };
   });
 
+  const goldAfter = mythosCounts();
+  const newlyReachedMythos = Object.values(goldAfter)
+    .filter(player =>
+      player.gold >= 3 &&
+      (goldBefore[String(player.playerId) + "|" + String(player.category)]?.gold || 0) < 3 &&
+      !["headhunter", "officer-down"].includes(String(player.category).toLowerCase())
+    )
+    .map(player => ({
+      playerId: player.playerId,
+      username: player.username,
+      category: player.category,
+      gold: player.gold,
+      title: "MYTHOS"
+    }));
+
   const payload = {
+    id: evaluationId,
     title: "GWSM Challenge-Auswertung · " + weekKey,
     weekKey,
-    evaluatedAt: new Date().toISOString(),
+    evaluatedAt,
+    dataSource: "challenges.json",
     content: evaluated.map(challenge => {
-      const rows = challenge.leaderboard.filter(p => p.medal !== "—");
-      return "**" + challenge.name + " – " + challenge.category + "**\n" + (rows.length
-        ? rows.map(p => (p.medal === "Gold" ? "🥇" : p.medal === "Silber" ? "🥈" : "🥉") + " " + p.username + ": " + p.value).join("\n")
-        : "Keine Medaillen erreicht.");
-    }).join("\n\n"),
+      const rows = challenge.leaderboard.filter(player => player.medal !== "—");
+      return "**" + challenge.name + " – " + challenge.category + "**\\n" +
+        (rows.length
+          ? rows.map(player =>
+              (player.medal === "Gold" ? "🥇" : player.medal === "Silber" ? "🥈" : "🥉") +
+              " " + player.username + ": " + player.value
+            ).join("\\n")
+          : "Keine Medaillen erreicht.");
+    }).join("\\n\\n"),
     challenges: evaluated,
-    // Announce only players who cross the 3-Gold threshold in this evaluation,
-    // separately for each category. Existing Mythos holders are not repeated.
-    mythos: Object.values(mythosCounts())
-      .filter(p => p.gold >= 3 && (goldBefore[String(p.playerId) + "|" + String(p.category)]?.gold || 0) < 3)
-      .map(p => ({ playerId: p.playerId, username: p.username, category: p.category, gold: p.gold, title: "MYTHOS" }))
+    mythos: newlyReachedMythos
   };
+
   challengeAwards.weeklyEvaluations ||= [];
-  challengeAwards.weeklyEvaluations.push({ weekKey, evaluatedAt: payload.evaluatedAt, challenges: evaluated });
+  // Append-only: previous runs of the same week remain archived.
+  challengeAwards.weeklyEvaluations.push({
+    id: evaluationId,
+    weekKey,
+    evaluatedAt,
+    dataSource: "challenges.json",
+    challenges: evaluated,
+    mythos: newlyReachedMythos
+  });
+
   challengeAwards.discordOutbox ||= [];
-  challengeAwards.discordOutbox.push({ id: weekKey + "-" + Date.now(), weekKey, createdAt: payload.evaluatedAt, status: "prepared-for-bot", payload });
-  await saveChallengeAwards("Evaluate GWSM challenges " + weekKey);
+  challengeAwards.discordOutbox.push({
+    id: evaluationId,
+    weekKey,
+    createdAt: evaluatedAt,
+    status: "pending",
+    attempts: 0,
+    payload
+  });
+
+  await saveChallengeAwards("Archive challenge evaluation " + evaluationId);
   renderChallengeAwards();
-  setStatus("Woche " + weekKey + " ausgewertet · Discord-Export vorbereitet");
+  setStatus("Auswertung " + evaluationId + " gespeichert · Discord-Versand ausstehend");
 }
 
 async function loadChallengeAwards() {
