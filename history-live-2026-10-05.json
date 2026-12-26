@@ -3231,6 +3231,13 @@
       "username": "GWSM | Offi",
       "value": 3,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-26T21:55:09.159Z",
+      "playerId": "504270081946157057",
+      "username": "GWSM | skrane1",
+      "value": 3,
+      "source": "setstat"
     }
   ],
   "alchemist": [
