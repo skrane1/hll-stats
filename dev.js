@@ -465,7 +465,7 @@ async function evaluateChallengeWeek() {
     // The challenge codeword (e.g. "SNUS") is not the display name.
     // Prefer the actual challenge title stored in categoryLabel/description.
     const displayName = String(
-      challenge.categoryLabel || challenge.description || challenge.name || category
+      challenge.categoryLabel || challenge.description || category || challenge.name
     );
     const limits = challengeAwards.settings?.["category:" + category] ||
       challengeAwards.settings?.[challenge.id] || {};
