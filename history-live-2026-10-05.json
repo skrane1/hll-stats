@@ -3245,6 +3245,13 @@
       "username": "GWSM | Mark",
       "value": 1,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-26T23:07:54.374Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 1,
+      "source": "ocr"
     }
   ],
   "alchemist": [
@@ -3435,6 +3442,13 @@
       "playerId": "157888469522186240",
       "username": "GWSM | Knoblauch / Holger",
       "value": 0,
+      "source": "ocr"
+    },
+    {
+      "date": "2026-12-26T23:07:55.558Z",
+      "playerId": "1235652648305299536",
+      "username": "GWSM | Mark",
+      "value": 3,
       "source": "ocr"
     }
   ],
