@@ -2606,6 +2606,13 @@
       "username": "GWSM | Mark",
       "value": 11,
       "source": "setstat"
+    },
+    {
+      "date": "2026-12-26T15:32:06.130Z",
+      "playerId": "487369746040356873",
+      "username": "GWSM | Offi",
+      "value": 6,
+      "source": "setstat"
     }
   ],
   "garry-grounder": [
