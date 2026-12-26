@@ -424,7 +424,7 @@ async function addHistoricalGold(card) {
   if (!username || !playerId || !date || !Number.isFinite(value)) throw new Error("Bitte Spielername, Discord-ID, Gold-Wert und Datum ausfüllen.");
   challengeAwards.goldHistory ||= [];
   challengeAwards.goldHistory.push({
-    challengeId: challenge.id, challengeName: challenge.name, category: challenge.category,
+    challengeId: challenge.id, challengeName: displayName, category: challenge.category,
     playerId, username, value, date: new Date(date + "T12:00:00Z").toISOString(),
     weekKey: challengeWeekKey(new Date(date + "T12:00:00Z")), source: "manual-backfill"
   });
@@ -462,6 +462,11 @@ async function evaluateChallengeWeek() {
 
   const evaluated = challengeRows.map(challenge => {
     const category = String(challenge.category || "");
+    // The challenge codeword (e.g. "SNUS") is not the display name.
+    // Prefer the actual challenge title stored in categoryLabel/description.
+    const displayName = String(
+      challenge.categoryLabel || challenge.description || challenge.name || category
+    );
     const limits = challengeAwards.settings?.["category:" + category] ||
       challengeAwards.settings?.[challenge.id] || {};
     const leaderboard = [...challenge.leaderboard]
@@ -503,7 +508,7 @@ async function evaluateChallengeWeek() {
 
     return {
       challengeId: challenge.id,
-      name: challenge.name,
+      name: displayName,
       category,
       limits: { ...limits },
       leaderboard
