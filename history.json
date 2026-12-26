@@ -2592,6 +2592,13 @@
       "username": "GWSM | skrane1",
       "value": 0,
       "source": "ocr"
+    },
+    {
+      "date": "2026-12-26T15:31:24.294Z",
+      "playerId": "504270081946157057",
+      "username": "GWSM | skrane1",
+      "value": 13,
+      "source": "setstat"
     }
   ],
   "garry-grounder": [
