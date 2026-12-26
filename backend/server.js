@@ -4,11 +4,12 @@ import cors from "cors";
 import fetch from "node-fetch";
 
 const app = express();
-app.use(cors({ origin: true, methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"], allowedHeaders: ["Content-Type", "x-gwsm-admin-key"] }));
+app.use(cors({ origin: true, methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"], allowedHeaders: ["Content-Type", "x-gwsm-admin-key", "x-gwsm-bot-key"] }));
 app.use(express.json({ limit: "1mb" }));
 
 const PORT = Number(process.env.PORT || 8787);
 const ADMIN_KEY = process.env.GWSM_ADMIN_KEY || "";
+const CHALLENGE_BOT_KEY = process.env.CHALLENGE_BOT_KEY || "";
 const OWNER = process.env.GITHUB_OWNER || "skrane1";
 const REPO = process.env.GITHUB_REPO || "hll-stats";
 const BRANCH = process.env.GITHUB_BRANCH || "main";
@@ -171,6 +172,40 @@ app.put("/api/challenge-awards", async (req, res) => {
     const file = await githubFile("challenge-awards.json");
     await putGithubFile("challenge-awards.json", value, file.sha, "Update GWSM challenge awards");
     res.json({ ok: true, updatedAt: value.updatedAt || new Date().toISOString() });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// Bot acknowledgement: mark an outbox item as sent only after Discord accepted it.
+app.post("/api/challenge-outbox/:id/sent", async (req, res) => {
+  try {
+    if (!CHALLENGE_BOT_KEY) {
+      return res.status(503).json({ error: "CHALLENGE_BOT_KEY is not configured." });
+    }
+    if (req.get("x-gwsm-bot-key") !== CHALLENGE_BOT_KEY) {
+      return res.status(401).json({ error: "Unauthorized" });
+    }
+
+    const file = await githubFile("challenge-awards.json");
+    const awards = file.value || {
+      version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: []
+    };
+    const entry = (awards.discordOutbox || []).find(item => String(item.id) === String(req.params.id));
+    if (!entry) return res.status(404).json({ error: "Outbox entry not found." });
+
+    entry.status = "sent";
+    entry.sentAt = new Date().toISOString();
+    entry.discordMessageId = req.body?.discordMessageId || null;
+    awards.updatedAt = entry.sentAt;
+
+    await putGithubFile(
+      "challenge-awards.json",
+      awards,
+      file.sha,
+      "Mark challenge evaluation as sent: " + entry.id
+    );
+    res.json({ ok: true, id: entry.id, status: entry.status, sentAt: entry.sentAt });
   } catch (e) {
     res.status(500).json({ error: e.message });
   }
