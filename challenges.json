@@ -5,7 +5,13 @@
     "description": "SNIPERWIZARD - Längster Kopfschuss",
     "category": "sniperwizard",
     "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
-    "leaderboard": [],
+    "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 0
+      }
+    ],
     "createdAt": "2026-12-27T19:04:07.373Z"
   },
   {
@@ -14,7 +20,13 @@
     "description": "OPPENHEIMER - Sprengstofftötungen",
     "category": "Oppenheimer",
     "categoryLabel": "OPPENHEIMER - Sprengstofftötungen",
-    "leaderboard": [],
+    "leaderboard": [
+      {
+        "playerId": "1235652648305299536",
+        "username": "GWSM | Mark",
+        "value": 13
+      }
+    ],
     "createdAt": "2026-12-27T19:04:23.382Z"
   }
 ]
