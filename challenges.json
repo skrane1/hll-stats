@@ -5,68 +5,25 @@
     "description": "GARRY GROUNDER - Zerstörte Garnisonen",
     "category": "garry-grounder",
     "categoryLabel": "GARRY GROUNDER - Zerstörte Garnisonen",
-    "leaderboard": [
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 10
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 6
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 5
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 5
-      },
-      {
-        "playerId": "504270081946157057",
-        "username": "GWSM | skrane1",
-        "value": 4
-      }
-    ],
+    "leaderboard": [],
     "createdAt": "2026-12-20T20:04:11.246Z"
   },
   {
-    "id": "1584300357985632308",
-    "name": "SNUS",
-    "description": "ALCHEMIST - Gebaute Knotenpunkte",
-    "category": "alchemist",
-    "categoryLabel": "ALCHEMIST - Gebaute Knotenpunkte",
-    "leaderboard": [
-      {
-        "playerId": "1235652648305299536",
-        "username": "GWSM | Mark",
-        "value": 3
-      },
-      {
-        "playerId": "487369746040356873",
-        "username": "GWSM | Offi",
-        "value": 0
-      },
-      {
-        "playerId": "731267516881567745",
-        "username": "GWSM | Weinÿ",
-        "value": 0
-      },
-      {
-        "playerId": "392243796076658689",
-        "username": "GWSM | jæger.X",
-        "value": 0
-      },
-      {
-        "playerId": "504270081946157057",
-        "username": "GWSM | skrane1",
-        "value": 0
-      }
-    ],
-    "createdAt": "2026-12-20T20:04:00.221Z"
+    "id": "1586822003548098832",
+    "name": "HUHN",
+    "description": "SNIPERWIZARD - Längster Kopfschuss",
+    "category": "sniperwizard",
+    "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
+    "leaderboard": [],
+    "createdAt": "2026-12-27T19:04:07.373Z"
+  },
+  {
+    "id": "1586822070694580345",
+    "name": "HUHN",
+    "description": "OPPENHEIMER - Sprengstofftötungen",
+    "category": "Oppenheimer",
+    "categoryLabel": "OPPENHEIMER - Sprengstofftötungen",
+    "leaderboard": [],
+    "createdAt": "2026-12-27T19:04:23.382Z"
   }
 ]
