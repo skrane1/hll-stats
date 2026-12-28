@@ -153,6 +153,191 @@ async function syncAll() {
 
 app.get("/health", (_req, res) => res.json({ ok: true, service: "gwsm-hll-stats-backend" }));
 
+function challengeWeekKey(date = new Date()) {
+  const d = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
+  const day = d.getUTCDay() || 7;
+  d.setUTCDate(d.getUTCDate() + 4 - day);
+  const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+  const week = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+  return d.getUTCFullYear() + "-W" + String(week).padStart(2, "0");
+}
+
+function challengeMedalFor(value, limits = {}) {
+  const n = Number(value);
+  if (!Number.isFinite(n)) return "—";
+  if (limits.gold != null && limits.gold !== "" && n >= Number(limits.gold)) return "Gold";
+  if (limits.silver != null && limits.silver !== "" && n >= Number(limits.silver)) return "Silber";
+  if (limits.bronze != null && limits.bronze !== "" && n >= Number(limits.bronze)) return "Bronze";
+  return "—";
+}
+
+function challengeMythosCounts(goldHistory = []) {
+  const counts = {};
+  for (const entry of goldHistory) {
+    const playerId = String(entry.playerId || "");
+    const category = String(entry.category || "");
+    if (!playerId || !category) continue;
+    const key = playerId + "|" + category;
+    counts[key] ||= { playerId, category, username: entry.username || playerId, gold: 0 };
+    counts[key].gold++;
+    if (entry.username) counts[key].username = entry.username;
+  }
+  return counts;
+}
+
+async function createFreshChallengeEvaluation() {
+  const [challengesFile, awardsFile] = await Promise.all([
+    githubFile("challenges.json"),
+    githubFile("challenge-awards.json")
+  ]);
+  const challengeRows = challengesFile.value;
+  if (!Array.isArray(challengeRows) || !challengeRows.length) {
+    throw new Error("Keine Challenge-Leaderboards aus challenges.json geladen.");
+  }
+
+  const awards = awardsFile.value || {
+    version: 1, settings: {}, goldHistory: [], weeklyEvaluations: [], discordOutbox: []
+  };
+  awards.settings ||= {};
+  awards.goldHistory ||= [];
+  awards.weeklyEvaluations ||= [];
+  awards.discordOutbox ||= [];
+
+  const invalid = challengeRows.filter(challenge =>
+    !Array.isArray(challenge.leaderboard) ||
+    challenge.leaderboard.some(player =>
+      player.value == null || !Number.isFinite(Number(player.value))
+    )
+  );
+  if (invalid.length) {
+    throw new Error("Ungültige oder fehlende Challenge-Werte: " +
+      invalid.map(x => x.name || x.id).join(", "));
+  }
+
+  const weekKey = challengeWeekKey();
+  const evaluatedAt = new Date().toISOString();
+  const evaluationId = weekKey + "-" + Date.now();
+  const goldBefore = challengeMythosCounts(awards.goldHistory);
+
+  const evaluated = challengeRows.map(challenge => {
+    const category = String(challenge.category || "");
+    const displayName = String(
+      challenge.categoryLabel || challenge.description || category || challenge.name
+    );
+    const limits = awards.settings["category:" + category] ||
+      awards.settings[challenge.id] || {};
+    const leaderboard = [...challenge.leaderboard]
+      .sort((a, b) => Number(b.value) - Number(a.value))
+      .map(player => ({
+        playerId: String(player.playerId || ""),
+        username: player.username || player.playerId || "Unbekannt",
+        value: Number(player.value),
+        medal: challengeMedalFor(player.value, limits)
+      }));
+
+    for (const player of leaderboard) {
+      if (player.medal !== "Gold" || !player.playerId) continue;
+      const exists = awards.goldHistory.some(entry =>
+        entry.weekKey === weekKey &&
+        String(entry.challengeId) === String(challenge.id) &&
+        String(entry.playerId) === player.playerId &&
+        entry.source === "weekly-evaluation"
+      );
+      if (!exists) {
+        awards.goldHistory.push({
+          id: evaluationId + ":" + challenge.id + ":" + player.playerId,
+          challengeId: challenge.id,
+          challengeName: challenge.name,
+          category,
+          playerId: player.playerId,
+          username: player.username,
+          value: player.value,
+          date: evaluatedAt,
+          weekKey,
+          source: "weekly-evaluation",
+          evaluationId
+        });
+      }
+    }
+
+    return {
+      challengeId: challenge.id,
+      name: displayName,
+      category,
+      limits: { ...limits },
+      leaderboard
+    };
+  });
+
+  const goldAfter = challengeMythosCounts(awards.goldHistory);
+  const newlyReachedMythos = Object.values(goldAfter)
+    .filter(player =>
+      player.gold >= 3 &&
+      (goldBefore[String(player.playerId) + "|" + String(player.category)]?.gold || 0) < 3 &&
+      !["headhunter", "officer-down"].includes(String(player.category).toLowerCase())
+    )
+    .map(player => ({
+      playerId: player.playerId,
+      username: player.username,
+      category: player.category,
+      gold: player.gold,
+      title: "MYTHOS"
+    }));
+
+  const payload = {
+    id: evaluationId,
+    title: "GWSM Challenge-Auswertung · " + weekKey,
+    weekKey,
+    evaluatedAt,
+    dataSource: "challenges.json",
+    content: evaluated.map(challenge => {
+      const rows = challenge.leaderboard.filter(player => player.medal !== "—");
+      return "**" + challenge.name + " – " + challenge.category + "**\\n" +
+        (rows.length
+          ? rows.map(player =>
+              (player.medal === "Gold" ? "🥇" : player.medal === "Silber" ? "🥈" : "🥉") +
+              " " + player.username + ": " + player.value
+            ).join("\\n")
+          : "Keine Medaillen erreicht.");
+    }).join("\\n\\n"),
+    challenges: evaluated,
+    mythos: newlyReachedMythos
+  };
+
+  awards.weeklyEvaluations.push({
+    id: evaluationId, weekKey, evaluatedAt, dataSource: "challenges.json",
+    challenges: evaluated, mythos: newlyReachedMythos
+  });
+  const entry = {
+    id: evaluationId, weekKey, createdAt: evaluatedAt,
+    status: "prepared-for-bot", attempts: 0, payload
+  };
+  awards.discordOutbox.push(entry);
+
+  await putGithubFile(
+    "challenge-awards.json",
+    awards,
+    awardsFile.sha,
+    "Create fresh challenge evaluation " + evaluationId
+  );
+  return { evaluationId, entry };
+}
+
+app.post("/api/challenge-awards/evaluate", async (req, res) => {
+  try {
+    if (!CHALLENGE_BOT_KEY) {
+      return res.status(503).json({ error: "CHALLENGE_BOT_KEY is not configured." });
+    }
+    if (req.get("x-gwsm-bot-key") !== CHALLENGE_BOT_KEY) {
+      return res.status(401).json({ error: "Unauthorized" });
+    }
+    const result = await createFreshChallengeEvaluation();
+    res.json({ ok: true, ...result });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
 app.get("/api/challenge-awards", async (_req, res) => {
   try {
     const file = await githubFile("challenge-awards.json");
