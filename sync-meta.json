@@ -17,12 +17,12 @@
     },
     "hllrecords": {
       "status": "ok",
-      "updatedAt": "2026-12-28T17:41:41.050Z",
+      "updatedAt": "2026-12-29T01:15:57.405Z",
       "matches": 14
     },
     "crcon": {
       "status": "über HLL Records",
-      "updatedAt": "2026-12-28T17:41:41.050Z",
+      "updatedAt": "2026-12-29T01:15:57.405Z",
       "matches": 14
     },
     "frostbite": {
@@ -34,6 +34,11 @@
   "matches": 0,
   "duplicates": 0,
   "logs": [
+    {
+      "time": "2026-12-29T01:15:57.405Z",
+      "level": "info",
+      "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 14 HLLRecords-Abfragen erfolgreich."
+    },
     {
       "time": "2026-12-28T17:41:41.050Z",
       "level": "info",
@@ -276,11 +281,6 @@
     },
     {
       "time": "2026-12-21T20:31:30.968Z",
-      "level": "info",
-      "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 0 externe Spielerabfragen erfolgreich."
-    },
-    {
-      "time": "2026-12-21T15:46:48.568Z",
       "level": "info",
       "message": "Automatischer GWSM-Sync: 19 Spieler, 14 mit SteamID64, 0 externe Spielerabfragen erfolgreich."
     }
