@@ -7,6 +7,11 @@
     "categoryLabel": "SNIPERWIZARD - Längster Kopfschuss",
     "leaderboard": [
       {
+        "playerId": "715968363351769208",
+        "username": "GWSM | LEER",
+        "value": 306
+      },
+      {
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 0
@@ -25,6 +30,11 @@
         "playerId": "1235652648305299536",
         "username": "GWSM | Mark",
         "value": 13
+      },
+      {
+        "playerId": "715968363351769208",
+        "username": "GWSM | LEER",
+        "value": 0
       }
     ],
     "createdAt": "2026-12-27T19:04:23.382Z"
