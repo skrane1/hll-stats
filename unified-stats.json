@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:59:49.787Z",
+  "updatedAt": "2027-01-01T12:19:04.722Z",
   "players": {
     "404": {
       "id": "404",
@@ -123,12 +123,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198140989441": {
       "id": "76561198140989441",
@@ -219,12 +219,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198143837048": {
       "id": "76561198143837048",
@@ -315,12 +315,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "260097039654846464": {
       "id": "260097039654846464",
@@ -450,12 +450,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198834967317": {
       "id": "76561198834967317",
@@ -543,12 +543,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198053767250": {
       "id": "76561198053767250",
@@ -639,12 +639,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "d6ce2568401dd7526d8f9c3f20972c1c": {
       "id": "d6ce2568401dd7526d8f9c3f20972c1c",
@@ -775,12 +775,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198057529227": {
       "id": "76561198057529227",
@@ -867,12 +867,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561199100319875": {
       "id": "76561199100319875",
@@ -927,7 +927,7 @@
       },
       "matches": [],
       "external": {
-        "_lastRefresh": "2027-01-01T03:59:49.787Z",
+        "_lastRefresh": "2027-01-01T12:19:04.722Z",
         "hllrecords": {
           "provider": "hllrecords",
           "url": "https://hllrecords.com/profiles/76561199100319875",
@@ -959,11 +959,11 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         }
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561199550212124": {
       "id": "76561199550212124",
@@ -1053,12 +1053,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561199825097485": {
       "id": "76561199825097485",
@@ -1139,12 +1139,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198077776075": {
       "id": "76561198077776075",
@@ -1225,12 +1225,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "76561198144102997": {
       "id": "76561198144102997",
@@ -1311,12 +1311,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "392243796076658689": {
       "id": "392243796076658689",
@@ -1440,12 +1440,12 @@
           },
           "compMatches": [],
           "lastError": "HTTP 401",
-          "lastFailedAt": "2027-01-01T03:59:49.787Z"
+          "lastFailedAt": "2027-01-01T12:19:04.722Z"
         },
-        "_lastRefresh": "2027-01-01T03:59:49.787Z"
+        "_lastRefresh": "2027-01-01T12:19:04.722Z"
       },
       "coverage": "Discord + Steam + externe Stats",
-      "updatedAt": "2027-01-01T03:59:49.787Z"
+      "updatedAt": "2027-01-01T12:19:04.722Z"
     },
     "1137789792474648646": {
       "id": "1137789792474648646",
